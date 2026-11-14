@@ -1,66 +1,128 @@
-import pandas as pd
+from __future__ import annotations
+
 import numpy as np
-from db_setup import get_dw_engine
+import pandas as pd
 
-dw_engine = get_dw_engine()
+from db_setup import get_dw_engine, get_sql_server_engine
 
-# 1. Extract
-df_orders     = pd.read_sql_table("stg_sales_orders", con=dw_engine, schema="staging")
-df_items      = pd.read_sql_table("stg_sales_order_items", con=dw_engine, schema="staging")
-dim_store     = pd.read_sql("SELECT store_id, store_dim_id FROM dw.dim_store WHERE is_current = TRUE", dw_engine)
-dim_product   = pd.read_sql("SELECT product_id, product_dim_id FROM dw.dim_product WHERE is_current = TRUE", dw_engine)
-dim_customer  = pd.read_sql("SELECT customer_id, customer_dim_id, member_level FROM dw.dim_customer WHERE is_current = TRUE", dw_engine)
-dim_promotion = pd.read_sql("SELECT promotion_id, promotion_dim_id FROM dw.dim_promotion", dw_engine)
 
-# 2. Transform
-df_sales = df_items.merge(
-    df_orders[["order_id", "customer_id", "store_id", "channel", "order_datetime", "order_status"]],
-    on="order_id",
-    how="inner"
-)
-df_sales["order_ts"] = pd.to_datetime(df_sales["order_datetime"])
+def build_fact_sales_transaction() -> pd.DataFrame:
+    sql_engine = get_sql_server_engine("multichannel_sales")
+    dw_engine = get_dw_engine()
 
-# 3. Join
-df_sales_joined = (
-    df_sales
-    .merge(dim_store, on="store_id", how="left")
-    .merge(dim_product, on="product_id", how="left")
-    .merge(dim_customer, on="customer_id", how="left")
-    .merge(dim_promotion, on="promotion_id", how="left")
-)
+    orders = pd.read_sql(
+        """
+        SELECT
+            order_id,
+            customer_id,
+            store_id,
+            channel,
+            order_datetime,
+            order_status,
+            gross_amount,
+            discount_amount,
+            net_amount
+        FROM sales_orders
+        """,
+        sql_engine,
+    )
+    items = pd.read_sql(
+        """
+        SELECT
+            order_item_id,
+            order_id,
+            product_id,
+            promotion_id,
+            quantity,
+            unit_price,
+            gross_amount,
+            discount_amount,
+            tax_amount,
+            cost_amount,
+            line_amount
+        FROM sales_order_items
+        """,
+        sql_engine,
+    )
 
-# 4. Build Fact
-fact_sales_transaction_final = pd.DataFrame({
-    "date_dim_id":       df_sales_joined["order_ts"].dt.strftime("%Y%m%d").astype(int),
-    "time_dim_id":       df_sales_joined["order_ts"].dt.strftime("%H%M").astype(int),
-    "store_dim_id":      df_sales_joined["store_dim_id"].fillna(-1).astype(int),
-    "customer_dim_id":   df_sales_joined["customer_dim_id"].fillna(-1).astype(int),
-    "product_dim_id":    df_sales_joined["product_dim_id"].fillna(-1).astype(int),
-    "promotion_dim_id":  df_sales_joined["promotion_dim_id"].fillna(-1).astype(int),
-    "sales_order_id":    df_sales_joined["order_id"].astype(str),
-    "channel":           df_sales_joined["channel"].astype(str),
-    "quantity":          df_sales_joined["quantity"].astype(float).round(2),
-    "unit_price":        df_sales_joined["unit_price"].astype(float).round(2),
-    "discount_amount":   df_sales_joined["discount_amount"].fillna(0).astype(float).round(2),
-    "line_total_amount": df_sales_joined["line_amount"].astype(float).round(2),
-    "line_cost_amount":  df_sales_joined["cost_amount"].astype(float).round(2),
-    "line_gross_profit": (df_sales_joined["line_amount"] - df_sales_joined["cost_amount"]).astype(float).round(2),
-    "is_cancelled":      np.where(df_sales_joined["order_status"].isin(["CANCELLED", "RETURNED"]), 1, 0),
-    "is_win_member":     np.where(df_sales_joined["member_level"].notna() & (df_sales_joined["member_level"] != "STANDARD"), 1, 0)
-})
+    dim_store = pd.read_sql(
+        "SELECT DISTINCT store_id, store_dim_id FROM dw.dim_store",
+        dw_engine,
+    )
+    dim_product = pd.read_sql(
+        "SELECT DISTINCT product_id, product_dim_id FROM dw.dim_product",
+        dw_engine,
+    )
+    dim_customer = pd.read_sql(
+        "SELECT DISTINCT customer_id, customer_dim_id, member_level FROM dw.dim_customer",
+        dw_engine,
+    )
+    dim_promotion = pd.read_sql(
+        "SELECT DISTINCT promotion_id, promotion_dim_id FROM dw.dim_promotion",
+        dw_engine,
+    )
 
-# 5. Load
-fact_sales_transaction_final.to_sql(
-    name="fact_sales_transaction",
-    con=dw_engine,
-    schema="dw",
-    if_exists="replace",
-    index=False,
-    chunksize=1000,
-    method="multi"
-)
+    sales = items.merge(
+        orders[["order_id", "customer_id", "store_id", "channel", "order_datetime", "order_status"]],
+        on="order_id",
+        how="inner",
+    )
+    sales["order_ts"] = pd.to_datetime(sales["order_datetime"], errors="coerce")
+    sales = sales.dropna(subset=["order_ts"]).copy()
+
+    sales_joined = (
+        sales.merge(dim_store, on="store_id", how="left")
+        .merge(dim_product, on="product_id", how="left")
+        .merge(dim_customer, on="customer_id", how="left")
+        .merge(dim_promotion, on="promotion_id", how="left")
+    )
+
+    fact = pd.DataFrame(
+        {
+            "date_dim_id": sales_joined["order_ts"].dt.strftime("%Y%m%d").astype("Int64"),
+            "time_dim_id": sales_joined["order_ts"].dt.strftime("%H%M").astype("Int64"),
+            "store_dim_id": sales_joined["store_dim_id"].fillna(-1).astype(int),
+            "customer_dim_id": sales_joined["customer_dim_id"].fillna(-1).astype(int),
+            "product_dim_id": sales_joined["product_dim_id"].fillna(-1).astype(int),
+            "promotion_dim_id": sales_joined["promotion_dim_id"].fillna(-1).astype(int),
+            "sales_order_id": sales_joined["order_id"].astype(str),
+            "channel": sales_joined["channel"].fillna("UNKNOWN").astype(str),
+            "quantity": sales_joined["quantity"].fillna(0).astype(float).round(3),
+            "unit_price": sales_joined["unit_price"].fillna(0).astype(float).round(2),
+            "discount_amount": sales_joined["discount_amount"].fillna(0).astype(float).round(2),
+            "line_total_amount": sales_joined["line_amount"].fillna(0).astype(float).round(2),
+            "line_cost_amount": sales_joined["cost_amount"].fillna(0).astype(float).round(2),
+            "line_gross_profit": (
+                sales_joined["line_amount"].fillna(0) - sales_joined["cost_amount"].fillna(0)
+            ).astype(float).round(2),
+            "is_cancelled": np.where(
+                sales_joined["order_status"].isin(["CANCELLED", "RETURNED"]) , 1, 0
+            ),
+            "is_win_member": np.where(
+                sales_joined["member_level"].notna() & (sales_joined["member_level"] != "STANDARD"), 1, 0
+            ),
+        }
+    )
+    return fact
+
+
+def main() -> None:
+    fact = build_fact_sales_transaction()
+    dw_engine = get_dw_engine()
+    fact.to_sql(
+        name="fact_sales_transaction",
+        con=dw_engine,
+        schema="dw",
+        if_exists="replace",
+        index=False,
+        chunksize=1000,
+        method="multi",
+    )
+
+    df_check = pd.read_sql("SELECT * FROM dw.fact_sales_transaction LIMIT 15", dw_engine)
+    print(f"Đã đổ thành công {len(fact)} dòng vào dw.fact_sales_transaction:")
+    print(df_check.to_string(index=False))
+
 
 if __name__ == "__main__":
-    df_check = pd.read_sql("SELECT * FROM dw.fact_sales_transaction LIMIT 15", dw_engine)
-    print(f"Đã đổ thành công {len(fact_sales_transaction_final)} dòng vào dw.fact_sales_transaction:")
-    print(df_check.to_string(index=False))
+    main()
