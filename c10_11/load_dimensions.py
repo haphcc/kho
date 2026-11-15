@@ -81,7 +81,7 @@ def get_postgres_engine(db_name: str = SOURCE_PG_DATABASE) -> Engine:
 DIMENSION_DDL = (
     """
     CREATE TABLE IF NOT EXISTS dw.dim_date (
-        date_dim_id VARCHAR(10) PRIMARY KEY,
+        date_dim_id INT PRIMARY KEY,
         full_date DATE NOT NULL UNIQUE,
         day SMALLINT NOT NULL,
         day_of_week SMALLINT NOT NULL,
@@ -95,7 +95,7 @@ DIMENSION_DDL = (
     """,
     """
     CREATE TABLE IF NOT EXISTS dw.dim_time (
-        time_dim_id VARCHAR(10) PRIMARY KEY,
+        time_dim_id INT PRIMARY KEY,
         hour SMALLINT NOT NULL,
         minute SMALLINT NOT NULL,
         time_label VARCHAR(10) NOT NULL,
@@ -279,7 +279,7 @@ def load_dim_date(dw_eng: Engine) -> int:
 
     while curr <= end:
         records.append({
-            "date_dim_id": curr.strftime("%y/%m/%d"),
+            "date_dim_id": int(curr.strftime("%Y%m%d")),
             "full_date": curr,
             "day": curr.day,
             "day_of_week": curr.isoweekday(),
@@ -314,7 +314,7 @@ def load_dim_time(dw_eng: Engine) -> int:
                 period = "Night"
                 
             records.append({
-                "time_dim_id": lbl,
+                "time_dim_id": h * 100 + m,
                 "hour": h,
                 "minute": m,
                 "time_label": lbl,

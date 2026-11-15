@@ -1,4 +1,11 @@
-cE = os.getenv("SOURCE_PG_DATABASE", "logistics_purchasing")
+import os
+import urllib.parse
+import sqlalchemy as sa
+from sqlalchemy.engine import Engine
+
+DW_DATABASE = os.getenv("DW_DATABASE", "wincommerce_dw")
+SOURCE_PG_DATABASE = os.getenv("SOURCE_PG_DATABASE", "logistics_purchasing")
+SQL_SERVER_DATABASE = os.getenv("SQL_SERVER_DATABASE", "multichannel_sales")
 
 SQL_SERVER_INSTANCE = os.getenv("SQL_SERVER_INSTANCE", ".")
 ODBC_DRIVER = os.getenv("ODBC_DRIVER", "ODBC Driver 18 for SQL Server")
