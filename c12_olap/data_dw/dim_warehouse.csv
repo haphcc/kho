@@ -1,0 +1,101 @@
+﻿warehouse_dim_id,warehouse_id,warehouse_code,warehouse_name,region,address,province,status,warehouse_type
+1,1,WH-001,Kho tổng Kon Tum 1,CENTRAL,76 Khu công nghiệp Tân Bình,Kon Tum,ACTIVE,CENTRAL
+2,2,WH-002,Kho tổng Vĩnh Phúc 2,NORTH,2 Khu công nghiệp Sóng Thần,Vĩnh Phúc,ACTIVE,NORTH
+3,3,WH-003,Kho tổng TP. Hồ Chí Minh 3,SOUTH,76 Khu công nghiệp Amata,TP. Hồ Chí Minh,ACTIVE,SOUTH
+4,4,WH-004,Kho tổng Bến Tre 4,SOUTH,56 Khu công nghiệp Sóng Thần,Bến Tre,ACTIVE,SOUTH
+5,5,WH-005,Kho tổng Cần Thơ 5,SOUTH,49 Khu công nghiệp Tân Bình,Cần Thơ,ACTIVE,SOUTH
+6,6,WH-006,Kho tổng Tuyên Quang 6,NORTH,27 Khu công nghiệp Bắc Thăng Long,Tuyên Quang,ACTIVE,NORTH
+7,7,WH-007,Kho tổng Vĩnh Long 7,SOUTH,26 Khu công nghiệp Tân Bình,Vĩnh Long,ACTIVE,SOUTH
+8,8,WH-008,Kho tổng Hải Dương 8,NORTH,15 Khu công nghiệp VSIP,Hải Dương,ACTIVE,NORTH
+9,9,WH-009,Kho tổng Bạc Liêu 9,SOUTH,62 Khu công nghiệp Amata,Bạc Liêu,ACTIVE,SOUTH
+10,10,WH-010,Kho tổng Bắc Kạn 10,NORTH,25 Khu công nghiệp VSIP,Bắc Kạn,ACTIVE,NORTH
+11,11,WH-011,Kho tổng Bình Thuận 11,CENTRAL,13 Khu công nghiệp Bắc Thăng Long,Bình Thuận,ACTIVE,CENTRAL
+12,12,WH-012,Kho tổng Lâm Đồng 12,CENTRAL,96 Khu công nghiệp Sóng Thần,Lâm Đồng,ACTIVE,CENTRAL
+13,13,WH-013,Kho tổng Quảng Trị 13,CENTRAL,58 Khu công nghiệp Sóng Thần,Quảng Trị,ACTIVE,CENTRAL
+14,14,WH-014,Kho tổng Bến Tre 14,SOUTH,31 Khu công nghiệp VSIP,Bến Tre,INACTIVE,SOUTH
+15,15,WH-015,Kho tổng Vĩnh Long 15,SOUTH,58 Khu công nghiệp Sóng Thần,Vĩnh Long,ACTIVE,SOUTH
+16,16,WH-016,Kho tổng Hà Tĩnh 16,CENTRAL,57 Khu công nghiệp Amata,Hà Tĩnh,ACTIVE,CENTRAL
+17,17,WH-017,Kho tổng Trà Vinh 17,SOUTH,9 Khu công nghiệp VSIP,Trà Vinh,ACTIVE,SOUTH
+18,18,WH-018,Kho tổng Vĩnh Phúc 18,NORTH,15 Khu công nghiệp Amata,Vĩnh Phúc,ACTIVE,NORTH
+19,19,WH-019,Kho tổng Bắc Ninh 19,NORTH,66 Khu công nghiệp Sóng Thần,Bắc Ninh,ACTIVE,NORTH
+20,20,WH-020,Kho tổng Bình Định 20,CENTRAL,93 Khu công nghiệp Bắc Thăng Long,Bình Định,ACTIVE,CENTRAL
+21,21,WH-021,Kho tổng Bình Phước 21,SOUTH,99 Khu công nghiệp Bắc Thăng Long,Bình Phước,INACTIVE,SOUTH
+22,22,WH-022,Kho tổng Thái Nguyên 22,NORTH,21 Khu công nghiệp Sóng Thần,Thái Nguyên,ACTIVE,NORTH
+23,23,WH-023,Kho tổng Hà Tĩnh 23,CENTRAL,87 Khu công nghiệp Amata,Hà Tĩnh,ACTIVE,CENTRAL
+24,24,WH-024,Kho tổng Nam Định 24,NORTH,3 Khu công nghiệp Amata,Nam Định,ACTIVE,NORTH
+25,25,WH-025,Kho tổng Long An 25,SOUTH,18 Khu công nghiệp Amata,Long An,INACTIVE,SOUTH
+26,26,WH-026,Kho tổng Hà Nam 26,NORTH,58 Khu công nghiệp Amata,Hà Nam,ACTIVE,NORTH
+27,27,WH-027,Kho tổng Sóc Trăng 27,SOUTH,86 Khu công nghiệp VSIP,Sóc Trăng,ACTIVE,SOUTH
+28,28,WH-028,Kho tổng Kon Tum 28,CENTRAL,11 Khu công nghiệp Amata,Kon Tum,INACTIVE,CENTRAL
+29,29,WH-029,Kho tổng Bạc Liêu 29,SOUTH,80 Khu công nghiệp Bắc Thăng Long,Bạc Liêu,ACTIVE,SOUTH
+30,30,WH-030,Kho tổng Ninh Thuận 30,CENTRAL,23 Khu công nghiệp Bắc Thăng Long,Ninh Thuận,ACTIVE,CENTRAL
+31,31,WH-031,Kho tổng Bến Tre 31,SOUTH,92 Khu công nghiệp Tân Bình,Bến Tre,ACTIVE,SOUTH
+32,32,WH-032,Kho tổng Sơn La 32,NORTH,44 Khu công nghiệp VSIP,Sơn La,INACTIVE,NORTH
+33,33,WH-033,Kho tổng Hải Phòng 33,NORTH,48 Khu công nghiệp Sóng Thần,Hải Phòng,ACTIVE,NORTH
+34,34,WH-034,Kho tổng Ninh Bình 34,NORTH,59 Khu công nghiệp Tân Bình,Ninh Bình,ACTIVE,NORTH
+35,35,WH-035,Kho tổng Hải Phòng 35,NORTH,2 Khu công nghiệp Sóng Thần,Hải Phòng,INACTIVE,NORTH
+36,36,WH-036,Kho tổng Thanh Hóa 36,CENTRAL,37 Khu công nghiệp Tân Bình,Thanh Hóa,ACTIVE,CENTRAL
+37,37,WH-037,Kho tổng Hà Nam 37,NORTH,49 Khu công nghiệp Bắc Thăng Long,Hà Nam,ACTIVE,NORTH
+38,38,WH-038,Kho tổng Bình Thuận 38,CENTRAL,63 Khu công nghiệp Tân Bình,Bình Thuận,ACTIVE,CENTRAL
+39,39,WH-039,Kho tổng Đắk Nông 39,CENTRAL,35 Khu công nghiệp Sóng Thần,Đắk Nông,ACTIVE,CENTRAL
+40,40,WH-040,Kho tổng Phú Yên 40,CENTRAL,94 Khu công nghiệp VSIP,Phú Yên,ACTIVE,CENTRAL
+41,41,WH-041,Kho tổng Cần Thơ 41,SOUTH,10 Khu công nghiệp Tân Bình,Cần Thơ,INACTIVE,SOUTH
+42,42,WH-042,Kho tổng Quảng Trị 42,CENTRAL,54 Khu công nghiệp Tân Bình,Quảng Trị,ACTIVE,CENTRAL
+43,43,WH-043,Kho tổng Bạc Liêu 43,SOUTH,99 Khu công nghiệp VSIP,Bạc Liêu,ACTIVE,SOUTH
+44,44,WH-044,Kho tổng Đà Nẵng 44,CENTRAL,85 Khu công nghiệp Amata,Đà Nẵng,ACTIVE,CENTRAL
+45,45,WH-045,Kho tổng Quảng Ngãi 45,CENTRAL,38 Khu công nghiệp Tân Bình,Quảng Ngãi,ACTIVE,CENTRAL
+46,46,WH-046,Kho tổng Hòa Bình 46,NORTH,2 Khu công nghiệp VSIP,Hòa Bình,ACTIVE,NORTH
+47,47,WH-047,Kho tổng Lạng Sơn 47,NORTH,91 Khu công nghiệp VSIP,Lạng Sơn,ACTIVE,NORTH
+48,48,WH-048,Kho tổng Bình Thuận 48,CENTRAL,70 Khu công nghiệp Amata,Bình Thuận,ACTIVE,CENTRAL
+49,49,WH-049,Kho tổng Vĩnh Phúc 49,NORTH,87 Khu công nghiệp VSIP,Vĩnh Phúc,ACTIVE,NORTH
+50,50,WH-050,Kho tổng Hải Phòng 50,NORTH,13 Khu công nghiệp Sóng Thần,Hải Phòng,ACTIVE,NORTH
+51,51,WH-051,Kho tổng Đắk Lắk 51,CENTRAL,75 Khu công nghiệp Tân Bình,Đắk Lắk,INACTIVE,CENTRAL
+52,52,WH-052,Kho tổng Hòa Bình 52,NORTH,8 Khu công nghiệp Amata,Hòa Bình,ACTIVE,NORTH
+53,53,WH-053,Kho tổng Đồng Nai 53,SOUTH,32 Khu công nghiệp Sóng Thần,Đồng Nai,ACTIVE,SOUTH
+54,54,WH-054,Kho tổng Bạc Liêu 54,SOUTH,54 Khu công nghiệp Sóng Thần,Bạc Liêu,ACTIVE,SOUTH
+55,55,WH-055,Kho tổng Bình Dương 55,SOUTH,68 Khu công nghiệp Amata,Bình Dương,ACTIVE,SOUTH
+56,56,WH-056,Kho tổng Hà Giang 56,NORTH,11 Khu công nghiệp VSIP,Hà Giang,ACTIVE,NORTH
+57,57,WH-057,Kho tổng Cao Bằng 57,NORTH,23 Khu công nghiệp Tân Bình,Cao Bằng,ACTIVE,NORTH
+58,58,WH-058,Kho tổng Cao Bằng 58,NORTH,57 Khu công nghiệp Tân Bình,Cao Bằng,INACTIVE,NORTH
+59,59,WH-059,Kho tổng Hà Tĩnh 59,CENTRAL,30 Khu công nghiệp Tân Bình,Hà Tĩnh,ACTIVE,CENTRAL
+60,60,WH-060,Kho tổng Đồng Tháp 60,SOUTH,84 Khu công nghiệp Tân Bình,Đồng Tháp,ACTIVE,SOUTH
+61,61,WH-061,Kho tổng Thanh Hóa 61,CENTRAL,61 Khu công nghiệp VSIP,Thanh Hóa,ACTIVE,CENTRAL
+62,62,WH-062,Kho tổng Nghệ An 62,CENTRAL,57 Khu công nghiệp Bắc Thăng Long,Nghệ An,ACTIVE,CENTRAL
+63,63,WH-063,Kho tổng Điện Biên 63,NORTH,90 Khu công nghiệp Bắc Thăng Long,Điện Biên,ACTIVE,NORTH
+64,64,WH-064,Kho tổng Đồng Tháp 64,SOUTH,53 Khu công nghiệp Tân Bình,Đồng Tháp,ACTIVE,SOUTH
+65,65,WH-065,Kho tổng Tây Ninh 65,SOUTH,47 Khu công nghiệp Tân Bình,Tây Ninh,ACTIVE,SOUTH
+66,66,WH-066,Kho tổng Bình Phước 66,SOUTH,4 Khu công nghiệp Sóng Thần,Bình Phước,ACTIVE,SOUTH
+67,67,WH-067,Kho tổng Yên Bái 67,NORTH,51 Khu công nghiệp Tân Bình,Yên Bái,ACTIVE,NORTH
+68,68,WH-068,Kho tổng Quảng Ninh 68,NORTH,27 Khu công nghiệp Tân Bình,Quảng Ninh,ACTIVE,NORTH
+69,69,WH-069,Kho tổng Thanh Hóa 69,CENTRAL,77 Khu công nghiệp Bắc Thăng Long,Thanh Hóa,ACTIVE,CENTRAL
+70,70,WH-070,Kho tổng Đà Nẵng 70,CENTRAL,20 Khu công nghiệp Bắc Thăng Long,Đà Nẵng,ACTIVE,CENTRAL
+71,71,WH-071,Kho tổng Cao Bằng 71,NORTH,61 Khu công nghiệp Sóng Thần,Cao Bằng,ACTIVE,NORTH
+72,72,WH-072,Kho tổng Đắk Nông 72,CENTRAL,53 Khu công nghiệp Tân Bình,Đắk Nông,ACTIVE,CENTRAL
+73,73,WH-073,Kho tổng Bình Phước 73,SOUTH,40 Khu công nghiệp VSIP,Bình Phước,ACTIVE,SOUTH
+74,74,WH-074,Kho tổng Hòa Bình 74,NORTH,95 Khu công nghiệp Bắc Thăng Long,Hòa Bình,ACTIVE,NORTH
+75,75,WH-075,Kho tổng Đắk Nông 75,CENTRAL,92 Khu công nghiệp Sóng Thần,Đắk Nông,ACTIVE,CENTRAL
+76,76,WH-076,Kho tổng Hòa Bình 76,NORTH,49 Khu công nghiệp VSIP,Hòa Bình,ACTIVE,NORTH
+77,77,WH-077,Kho tổng Sơn La 77,NORTH,54 Khu công nghiệp Amata,Sơn La,ACTIVE,NORTH
+78,78,WH-078,Kho tổng Khánh Hòa 78,CENTRAL,31 Khu công nghiệp Bắc Thăng Long,Khánh Hòa,INACTIVE,CENTRAL
+79,79,WH-079,Kho tổng Hà Nam 79,NORTH,2 Khu công nghiệp Sóng Thần,Hà Nam,INACTIVE,NORTH
+80,80,WH-080,Kho tổng Cao Bằng 80,NORTH,2 Khu công nghiệp Amata,Cao Bằng,ACTIVE,NORTH
+81,81,WH-081,Kho tổng Thanh Hóa 81,CENTRAL,66 Khu công nghiệp Amata,Thanh Hóa,ACTIVE,CENTRAL
+82,82,WH-082,Kho tổng Đà Nẵng 82,CENTRAL,28 Khu công nghiệp VSIP,Đà Nẵng,ACTIVE,CENTRAL
+83,83,WH-083,Kho tổng Bến Tre 83,SOUTH,76 Khu công nghiệp Bắc Thăng Long,Bến Tre,ACTIVE,SOUTH
+84,84,WH-084,Kho tổng Lâm Đồng 84,CENTRAL,83 Khu công nghiệp Amata,Lâm Đồng,ACTIVE,CENTRAL
+85,85,WH-085,Kho tổng Cao Bằng 85,NORTH,56 Khu công nghiệp Sóng Thần,Cao Bằng,ACTIVE,NORTH
+86,86,WH-086,Kho tổng Hòa Bình 86,NORTH,6 Khu công nghiệp Tân Bình,Hòa Bình,ACTIVE,NORTH
+87,87,WH-087,Kho tổng Điện Biên 87,NORTH,11 Khu công nghiệp VSIP,Điện Biên,ACTIVE,NORTH
+88,88,WH-088,Kho tổng Bình Phước 88,SOUTH,6 Khu công nghiệp Amata,Bình Phước,ACTIVE,SOUTH
+89,89,WH-089,Kho tổng Hòa Bình 89,NORTH,69 Khu công nghiệp Sóng Thần,Hòa Bình,ACTIVE,NORTH
+90,90,WH-090,Kho tổng Quảng Bình 90,CENTRAL,24 Khu công nghiệp Sóng Thần,Quảng Bình,ACTIVE,CENTRAL
+91,91,WH-091,Kho tổng Hà Nội 91,NORTH,20 Khu công nghiệp Amata,Hà Nội,ACTIVE,NORTH
+92,92,WH-092,Kho tổng Thái Nguyên 92,NORTH,30 Khu công nghiệp Amata,Thái Nguyên,ACTIVE,NORTH
+93,93,WH-093,Kho tổng Yên Bái 93,NORTH,98 Khu công nghiệp Tân Bình,Yên Bái,ACTIVE,NORTH
+94,94,WH-094,Kho tổng Thanh Hóa 94,CENTRAL,39 Khu công nghiệp VSIP,Thanh Hóa,ACTIVE,CENTRAL
+95,95,WH-095,Kho tổng Vĩnh Phúc 95,NORTH,54 Khu công nghiệp Tân Bình,Vĩnh Phúc,ACTIVE,NORTH
+96,96,WH-096,Kho tổng Hà Nội 96,NORTH,55 Khu công nghiệp Sóng Thần,Hà Nội,ACTIVE,NORTH
+97,97,WH-097,Kho tổng Quảng Ninh 97,NORTH,71 Khu công nghiệp Amata,Quảng Ninh,ACTIVE,NORTH
+98,98,WH-098,Kho tổng Bắc Giang 98,NORTH,50 Khu công nghiệp VSIP,Bắc Giang,ACTIVE,NORTH
+99,99,WH-099,Kho tổng Đồng Nai 99,SOUTH,83 Khu công nghiệp Amata,Đồng Nai,ACTIVE,SOUTH
+100,100,WH-100,Kho tổng Phú Thọ 100,NORTH,88 Khu công nghiệp VSIP,Phú Thọ,ACTIVE,NORTH

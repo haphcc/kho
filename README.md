@@ -15,6 +15,11 @@ Dự án triển khai kho dữ liệu phân tích cho chuỗi bán lẻ WinComme
   - **Câu 11**: Quy trình ETL nạp dữ liệu vào các bảng Fact (`dw.fact_*`) tra cứu Surrogate Key theo thời gian giao dịch.
   - Hướng dẫn & Báo cáo: [c10_11/README_FACT_DIM_DWH.md](c10_11/README_FACT_DIM_DWH.md)
 
+- **`c12_olap/` (Câu 12)**: Thiết kế báo cáo phân tích thống kê & thao tác OLAP trên Power BI
+  - Bộ 8 hình ảnh báo cáo phân tích bán hàng, sản phẩm, tồn kho, nhà cung cấp và minh họa 4 thao tác `Roll-Up`, `Drill-Down`, `Slice`, `Dice` từ dữ liệu thực tế `wincommerce_dw`.
+  - Dự án Power BI tương tác (`WinCommerce_C12.pbip`) kết nối trực tiếp PostgreSQL `wincommerce_dw` (hỗ trợ chuyển sang CSV cho máy chưa cài DB).
+  - Hướng dẫn mở Power BI & nạp dữ liệu: [c12_olap/README.md](c12_olap/README.md)
+
 - **`database/`**: Kịch bản DDL và dữ liệu mẫu của 2 CSDL nghiệp vụ nguồn OLTP:
   - `multichannel_sales`: Bán lẻ đa kênh (Microsoft SQL Server).
   - `logistics_purchasing`: Chuỗi cung ứng, kho vận và mua hàng (PostgreSQL).

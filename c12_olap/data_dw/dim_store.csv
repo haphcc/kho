@@ -1,0 +1,301 @@
+﻿store_dim_id,store_id,store_code,store_name,store_type,region_id,province,district,status,region_name,is_current
+1,1,ST-0001,WinMart+ Hải Dương 1,WINMART_PLUS,91,Hải Dương,Thị xã Sơn Tây,ACTIVE,Khu vực Hải Dương 2,True
+2,2,ST-0002,WinMart+ Bà Rịa - Vũng Tàu 2,WINMART_PLUS,7,Bà Rịa - Vũng Tàu,Quận Hai Bà Trưng,ACTIVE,Khu vực Bà Rịa - Vũng Tàu,True
+3,3,ST-0003,WinMart Sóc Trăng 3,WINMART,51,Sóc Trăng,Quận Thanh Khê,ACTIVE,Khu vực Sóc Trăng,True
+4,4,ST-0004,WinMart+ Đà Nẵng 4,WINMART_PLUS,67,Đà Nẵng,Quận Ninh Kiều,ACTIVE,Khu vực Đà Nẵng 2,True
+5,5,ST-0005,WinMart+ Quảng Nam 5,WINMART_PLUS,47,Quảng Nam,Quận Ninh Kiều,ACTIVE,Khu vực Quảng Nam,True
+6,6,ST-0006,WinMart+ Bắc Giang 6,WINMART_PLUS,8,Bắc Giang,Quận Hoàn Kiếm,ACTIVE,Khu vực Bắc Giang,True
+7,7,ST-0007,WinMart Điện Biên 7,WINMART,21,Điện Biên,Quận Tân Bình,ACTIVE,Khu vực Điện Biên,True
+8,8,ST-0008,WinMart Lai Châu 8,WINMART,35,Lai Châu,Quận 3,ACTIVE,Khu vực Lai Châu,True
+9,9,ST-0009,WinMart+ Bình Phước 9,WINMART_PLUS,15,Bình Phước,Quận Hoàn Kiếm,ACTIVE,Khu vực Bình Phước,True
+10,10,ST-0010,WinMart Phú Thọ 10,WINMART,44,Phú Thọ,Quận Hải Châu,ACTIVE,Khu vực Phú Thọ,True
+11,11,ST-0011,WinMart+ Kon Tum 11,WINMART_PLUS,34,Kon Tum,Quận Hải Châu,ACTIVE,Khu vực Kon Tum,True
+12,12,ST-0012,WinMart Hậu Giang 12,WINMART,29,Hậu Giang,Quận Đống Đa,ACTIVE,Khu vực Hậu Giang,True
+13,13,ST-0013,WinMart+ Thái Bình 13,WINMART_PLUS,54,Thái Bình,Quận Tân Bình,ACTIVE,Khu vực Thái Bình,True
+14,14,ST-0014,WinMart+ Hải Phòng 14,WINMART_PLUS,3,Hải Phòng,Quận Hải Châu,ACTIVE,Khu vực Hải Phòng,True
+15,15,ST-0015,WinMart Đồng Nai 15,WINMART,85,Đồng Nai,Thị xã Sơn Tây,ACTIVE,Khu vực Đồng Nai 2,True
+16,16,ST-0016,WinMart+ Điện Biên 16,WINMART_PLUS,84,Điện Biên,Quận 1,INACTIVE,Khu vực Điện Biên 2,True
+17,17,ST-0017,WinMart Nam Định 17,WINMART,40,Nam Định,Quận 2,ACTIVE,Khu vực Nam Định,True
+18,18,ST-0018,WinMart+ Nam Định 18,WINMART_PLUS,40,Nam Định,Quận Gò Vấp,ACTIVE,Khu vực Nam Định,True
+19,19,ST-0019,WinMart Điện Biên 19,WINMART,21,Điện Biên,Quận Đống Đa,ACTIVE,Khu vực Điện Biên,True
+20,20,ST-0020,WinMart+ Hà Nam 20,WINMART_PLUS,26,Hà Nam,Quận Bình Thạnh,ACTIVE,Khu vực Hà Nam,True
+21,21,ST-0021,WinMart+ Hà Giang 21,WINMART_PLUS,88,Hà Giang,Quận Bình Thạnh,ACTIVE,Khu vực Hà Giang 2,True
+22,22,ST-0022,WinMart+ Bắc Giang 22,WINMART_PLUS,71,Bắc Giang,Quận Tân Bình,ACTIVE,Khu vực Bắc Giang 2,True
+23,23,ST-0023,WinMart Hà Giang 23,WINMART,88,Hà Giang,Quận Hoàn Kiếm,ACTIVE,Khu vực Hà Giang 2,True
+24,24,ST-0024,WinMart Lạng Sơn 24,WINMART,100,Lạng Sơn,Quận Hoàn Kiếm,ACTIVE,Khu vực Lạng Sơn 2,True
+25,25,ST-0025,WinMart+ Bình Thuận 25,WINMART_PLUS,79,Bình Thuận,Quận Cầu Giấy,CLOSED,Khu vực Bình Thuận 2,True
+26,26,ST-0026,WinMart+ Tuyên Quang 26,WINMART_PLUS,60,Tuyên Quang,Thị xã Sơn Tây,ACTIVE,Khu vực Tuyên Quang,True
+27,27,ST-0027,WinMart+ Bình Thuận 27,WINMART_PLUS,16,Bình Thuận,Quận Đống Đa,ACTIVE,Khu vực Bình Thuận,True
+28,28,ST-0028,WIN Lào Cai 28,WIN,38,Lào Cai,Thị xã Sơn Tây,ACTIVE,Khu vực Lào Cai,True
+29,29,ST-0029,WinMart+ Đồng Tháp 29,WINMART_PLUS,86,Đồng Tháp,Quận 2,ACTIVE,Khu vực Đồng Tháp 2,True
+30,30,ST-0030,WinMart+ Cà Mau 30,WINMART_PLUS,80,Cà Mau,Quận Cầu Giấy,ACTIVE,Khu vực Cà Mau 2,True
+31,31,ST-0031,WinMart Đắk Nông 31,WINMART,20,Đắk Nông,Quận Hoàn Kiếm,ACTIVE,Khu vực Đắk Nông,True
+32,32,ST-0032,WinMart+ Cần Thơ 32,WINMART_PLUS,68,Cần Thơ,Quận Bình Thạnh,ACTIVE,Khu vực Cần Thơ 2,True
+33,33,ST-0033,WinMart+ Hà Tĩnh 33,WINMART_PLUS,27,Hà Tĩnh,Quận 2,ACTIVE,Khu vực Hà Tĩnh,True
+34,34,ST-0034,WinMart Lai Châu 34,WINMART,35,Lai Châu,Quận Hai Bà Trưng,ACTIVE,Khu vực Lai Châu,True
+35,35,ST-0035,WinMart+ Đồng Tháp 35,WINMART_PLUS,86,Đồng Tháp,Quận Hoàn Kiếm,ACTIVE,Khu vực Đồng Tháp 2,True
+36,36,ST-0036,WinMart+ Quảng Trị 36,WINMART_PLUS,50,Quảng Trị,Quận 3,ACTIVE,Khu vực Quảng Trị,True
+37,37,ST-0037,WinMart Bình Dương 37,WINMART,77,Bình Dương,Quận Bình Thạnh,ACTIVE,Khu vực Bình Dương 2,True
+38,38,ST-0038,WinMart+ An Giang 38,WINMART_PLUS,69,An Giang,Thị xã Sơn Tây,CLOSED,Khu vực An Giang 2,True
+39,39,ST-0039,WinMart Kiên Giang 39,WINMART,96,Kiên Giang,Quận Hoàn Kiếm,ACTIVE,Khu vực Kiên Giang 2,True
+40,40,ST-0040,WinMart+ Đắk Lắk 40,WINMART_PLUS,82,Đắk Lắk,Quận Thanh Khê,ACTIVE,Khu vực Đắk Lắk 2,True
+41,41,ST-0041,WinMart+ Cần Thơ 41,WINMART_PLUS,5,Cần Thơ,Quận Ninh Kiều,ACTIVE,Khu vực Cần Thơ,True
+42,42,ST-0042,WinMart+ Hưng Yên 42,WINMART_PLUS,94,Hưng Yên,Quận Ninh Kiều,ACTIVE,Khu vực Hưng Yên 2,True
+43,43,ST-0043,WinMart+ Sơn La 43,WINMART_PLUS,52,Sơn La,Quận Hải Châu,ACTIVE,Khu vực Sơn La,True
+44,44,ST-0044,WinMart+ TP. Hồ Chí Minh 44,WINMART_PLUS,2,TP. Hồ Chí Minh,Quận Hải Châu,ACTIVE,Khu vực TP. Hồ Chí Minh,True
+45,45,ST-0045,WinMart+ Đồng Tháp 45,WINMART_PLUS,23,Đồng Tháp,Huyện Nhà Bè,ACTIVE,Khu vực Đồng Tháp,True
+46,46,ST-0046,WinMart+ Thanh Hóa 46,WINMART_PLUS,56,Thanh Hóa,Quận 3,ACTIVE,Khu vực Thanh Hóa,True
+47,47,ST-0047,WinMart+ Bạc Liêu 47,WINMART_PLUS,73,Bạc Liêu,Quận 2,ACTIVE,Khu vực Bạc Liêu 2,True
+48,48,ST-0048,WinMart+ Sóc Trăng 48,WINMART_PLUS,51,Sóc Trăng,Quận Gò Vấp,ACTIVE,Khu vực Sóc Trăng,True
+49,49,ST-0049,WinMart+ Thái Bình 49,WINMART_PLUS,54,Thái Bình,Quận Đống Đa,ACTIVE,Khu vực Thái Bình,True
+50,50,ST-0050,WinMart+ Hà Giang 50,WINMART_PLUS,25,Hà Giang,Thị xã Sơn Tây,ACTIVE,Khu vực Hà Giang,True
+51,51,ST-0051,WinMart+ Bạc Liêu 51,WINMART_PLUS,73,Bạc Liêu,Quận 3,ACTIVE,Khu vực Bạc Liêu 2,True
+52,52,ST-0052,WinMart Yên Bái 52,WINMART,63,Yên Bái,Quận Hải Châu,ACTIVE,Khu vực Yên Bái,True
+53,53,ST-0053,WinMart Hải Dương 53,WINMART,91,Hải Dương,Quận Hoàn Kiếm,ACTIVE,Khu vực Hải Dương 2,True
+54,54,ST-0054,WinMart+ Đắk Nông 54,WINMART_PLUS,20,Đắk Nông,Quận 2,ACTIVE,Khu vực Đắk Nông,True
+55,55,ST-0055,WinMart+ Bình Dương 55,WINMART_PLUS,77,Bình Dương,Quận Hoàn Kiếm,ACTIVE,Khu vực Bình Dương 2,True
+56,56,ST-0056,WinMart+ Đắk Nông 56,WINMART_PLUS,83,Đắk Nông,Quận Thanh Khê,ACTIVE,Khu vực Đắk Nông 2,True
+57,57,ST-0057,WIN Hà Tĩnh 57,WIN,90,Hà Tĩnh,Quận Bình Thạnh,CLOSED,Khu vực Hà Tĩnh 2,True
+58,58,ST-0058,WinMart+ Đắk Nông 58,WINMART_PLUS,83,Đắk Nông,Quận Thanh Khê,INACTIVE,Khu vực Đắk Nông 2,True
+59,59,ST-0059,WinMart+ Gia Lai 59,WINMART_PLUS,24,Gia Lai,Quận Cầu Giấy,ACTIVE,Khu vực Gia Lai,True
+60,60,ST-0060,WinMart+ Bình Dương 60,WINMART_PLUS,14,Bình Dương,Quận 3,ACTIVE,Khu vực Bình Dương,True
+61,61,ST-0061,WinMart+ Lai Châu 61,WINMART_PLUS,98,Lai Châu,Quận 3,ACTIVE,Khu vực Lai Châu 2,True
+62,62,ST-0062,WinMart+ Đồng Tháp 62,WINMART_PLUS,23,Đồng Tháp,Thị xã Sơn Tây,ACTIVE,Khu vực Đồng Tháp,True
+63,63,ST-0063,WIN Đắk Nông 63,WIN,20,Đắk Nông,Quận 3,ACTIVE,Khu vực Đắk Nông,True
+64,64,ST-0064,WinMart+ Ninh Bình 64,WINMART_PLUS,42,Ninh Bình,Quận 3,INACTIVE,Khu vực Ninh Bình,True
+65,65,ST-0065,WinMart+ Bắc Giang 65,WINMART_PLUS,71,Bắc Giang,Quận 3,ACTIVE,Khu vực Bắc Giang 2,True
+66,66,ST-0066,WIN Quảng Ninh 66,WIN,49,Quảng Ninh,Quận Thanh Khê,ACTIVE,Khu vực Quảng Ninh,True
+67,67,ST-0067,WinMart+ Hòa Bình 67,WINMART_PLUS,93,Hòa Bình,Quận Tân Bình,ACTIVE,Khu vực Hòa Bình 2,True
+68,68,ST-0068,WinMart+ Quảng Trị 68,WINMART_PLUS,50,Quảng Trị,Quận 1,ACTIVE,Khu vực Quảng Trị,True
+69,69,ST-0069,WinMart+ TP. Hồ Chí Minh 69,WINMART_PLUS,2,TP. Hồ Chí Minh,Quận Thanh Khê,ACTIVE,Khu vực TP. Hồ Chí Minh,True
+70,70,ST-0070,WinMart+ Lạng Sơn 70,WINMART_PLUS,100,Lạng Sơn,Quận Bình Thạnh,ACTIVE,Khu vực Lạng Sơn 2,True
+71,71,ST-0071,WinMart+ Kon Tum 71,WINMART_PLUS,34,Kon Tum,Thị xã Sơn Tây,ACTIVE,Khu vực Kon Tum,True
+72,72,ST-0072,WIN Cao Bằng 72,WIN,18,Cao Bằng,Quận Bình Thạnh,ACTIVE,Khu vực Cao Bằng,True
+73,73,ST-0073,WinMart+ Bắc Kạn 73,WINMART_PLUS,9,Bắc Kạn,Quận Thanh Khê,ACTIVE,Khu vực Bắc Kạn,True
+74,74,ST-0074,WinMart+ Gia Lai 74,WINMART_PLUS,24,Gia Lai,Quận Tân Bình,ACTIVE,Khu vực Gia Lai,True
+75,75,ST-0075,WinMart+ Cao Bằng 75,WINMART_PLUS,81,Cao Bằng,Quận Ninh Kiều,INACTIVE,Khu vực Cao Bằng 2,True
+76,76,ST-0076,WinMart+ Hải Phòng 76,WINMART_PLUS,66,Hải Phòng,Quận 2,ACTIVE,Khu vực Hải Phòng 2,True
+77,77,ST-0077,WinMart Bạc Liêu 77,WINMART,10,Bạc Liêu,Huyện Nhà Bè,ACTIVE,Khu vực Bạc Liêu,True
+78,78,ST-0078,WinMart+ Hà Giang 78,WINMART_PLUS,25,Hà Giang,Quận Gò Vấp,ACTIVE,Khu vực Hà Giang,True
+79,79,ST-0079,WinMart+ Lai Châu 79,WINMART_PLUS,35,Lai Châu,Thị xã Sơn Tây,ACTIVE,Khu vực Lai Châu,True
+80,80,ST-0080,WinMart Đắk Lắk 80,WINMART,19,Đắk Lắk,Quận Hoàn Kiếm,ACTIVE,Khu vực Đắk Lắk,True
+81,81,ST-0081,WinMart+ Bắc Ninh 81,WINMART_PLUS,11,Bắc Ninh,Quận 2,ACTIVE,Khu vực Bắc Ninh,True
+82,82,ST-0082,WinMart+ An Giang 82,WINMART_PLUS,6,An Giang,Quận 1,ACTIVE,Khu vực An Giang,True
+83,83,ST-0083,WinMart+ Cần Thơ 83,WINMART_PLUS,5,Cần Thơ,Quận Hải Châu,ACTIVE,Khu vực Cần Thơ,True
+84,84,ST-0084,WinMart Hải Phòng 84,WINMART,3,Hải Phòng,Quận Hai Bà Trưng,ACTIVE,Khu vực Hải Phòng,True
+85,85,ST-0085,WinMart+ An Giang 85,WINMART_PLUS,69,An Giang,Quận Ninh Kiều,ACTIVE,Khu vực An Giang 2,True
+86,86,ST-0086,WinMart Hưng Yên 86,WINMART,31,Hưng Yên,Quận Ninh Kiều,ACTIVE,Khu vực Hưng Yên,True
+87,87,ST-0087,WinMart+ Long An 87,WINMART_PLUS,39,Long An,Quận Hoàn Kiếm,ACTIVE,Khu vực Long An,True
+88,88,ST-0088,WinMart+ Thái Bình 88,WINMART_PLUS,54,Thái Bình,Quận Hoàn Kiếm,ACTIVE,Khu vực Thái Bình,True
+89,89,ST-0089,WinMart+ Đắk Nông 89,WINMART_PLUS,20,Đắk Nông,Quận Thanh Khê,ACTIVE,Khu vực Đắk Nông,True
+90,90,ST-0090,WinMart+ Hậu Giang 90,WINMART_PLUS,29,Hậu Giang,Quận Hải Châu,ACTIVE,Khu vực Hậu Giang,True
+91,91,ST-0091,WinMart+ Khánh Hòa 91,WINMART_PLUS,95,Khánh Hòa,Huyện Nhà Bè,ACTIVE,Khu vực Khánh Hòa 2,True
+92,92,ST-0092,WinMart+ Bình Thuận 92,WINMART_PLUS,79,Bình Thuận,Quận Hoàn Kiếm,CLOSED,Khu vực Bình Thuận 2,True
+93,93,ST-0093,WinMart+ Ninh Thuận 93,WINMART_PLUS,43,Ninh Thuận,Quận Tân Bình,ACTIVE,Khu vực Ninh Thuận,True
+94,94,ST-0094,WinMart+ Gia Lai 94,WINMART_PLUS,87,Gia Lai,Thị xã Sơn Tây,ACTIVE,Khu vực Gia Lai 2,True
+95,95,ST-0095,WinMart+ Điện Biên 95,WINMART_PLUS,84,Điện Biên,Huyện Nhà Bè,INACTIVE,Khu vực Điện Biên 2,True
+96,96,ST-0096,WinMart+ Bắc Giang 96,WINMART_PLUS,8,Bắc Giang,Quận Thanh Khê,ACTIVE,Khu vực Bắc Giang,True
+97,97,ST-0097,WinMart+ Bắc Ninh 97,WINMART_PLUS,74,Bắc Ninh,Quận 1,ACTIVE,Khu vực Bắc Ninh 2,True
+98,98,ST-0098,WinMart+ Cao Bằng 98,WINMART_PLUS,81,Cao Bằng,Quận Thanh Khê,ACTIVE,Khu vực Cao Bằng 2,True
+99,99,ST-0099,WIN Nam Định 99,WIN,40,Nam Định,Huyện Nhà Bè,ACTIVE,Khu vực Nam Định,True
+100,100,ST-0100,WinMart An Giang 100,WINMART,6,An Giang,Quận Đống Đa,ACTIVE,Khu vực An Giang,True
+101,101,ST-0101,WinMart+ Kiên Giang 101,WINMART_PLUS,96,Kiên Giang,Quận Hải Châu,ACTIVE,Khu vực Kiên Giang 2,True
+102,102,ST-0102,WinMart+ Đắk Nông 102,WINMART_PLUS,20,Đắk Nông,Quận Ninh Kiều,ACTIVE,Khu vực Đắk Nông,True
+103,103,ST-0103,WinMart+ Thừa Thiên Huế 103,WINMART_PLUS,57,Thừa Thiên Huế,Quận Hai Bà Trưng,ACTIVE,Khu vực Thừa Thiên Huế,True
+104,104,ST-0104,WinMart Đồng Tháp 104,WINMART,23,Đồng Tháp,Quận Hoàn Kiếm,ACTIVE,Khu vực Đồng Tháp,True
+105,105,ST-0105,WinMart+ Gia Lai 105,WINMART_PLUS,24,Gia Lai,Quận Ninh Kiều,ACTIVE,Khu vực Gia Lai,True
+106,106,ST-0106,WinMart+ Lâm Đồng 106,WINMART_PLUS,99,Lâm Đồng,Quận Đống Đa,ACTIVE,Khu vực Lâm Đồng 2,True
+107,107,ST-0107,WinMart+ Hải Dương 107,WINMART_PLUS,28,Hải Dương,Quận Ninh Kiều,CLOSED,Khu vực Hải Dương,True
+108,108,ST-0108,WinMart+ Hà Nam 108,WINMART_PLUS,26,Hà Nam,Quận Thanh Khê,ACTIVE,Khu vực Hà Nam,True
+109,109,ST-0109,WinMart+ Kiên Giang 109,WINMART_PLUS,96,Kiên Giang,Quận Tân Bình,ACTIVE,Khu vực Kiên Giang 2,True
+110,110,ST-0110,WinMart+ TP. Hồ Chí Minh 110,WINMART_PLUS,2,TP. Hồ Chí Minh,Quận Đống Đa,ACTIVE,Khu vực TP. Hồ Chí Minh,True
+111,111,ST-0111,WinMart+ Kiên Giang 111,WINMART_PLUS,33,Kiên Giang,Quận 2,ACTIVE,Khu vực Kiên Giang,True
+112,112,ST-0112,WinMart+ Lai Châu 112,WINMART_PLUS,35,Lai Châu,Thị xã Sơn Tây,ACTIVE,Khu vực Lai Châu,True
+113,113,ST-0113,WinMart+ Lào Cai 113,WINMART_PLUS,38,Lào Cai,Quận 2,ACTIVE,Khu vực Lào Cai,True
+114,114,ST-0114,WinMart+ Vĩnh Long 114,WINMART_PLUS,61,Vĩnh Long,Thị xã Sơn Tây,ACTIVE,Khu vực Vĩnh Long,True
+115,115,ST-0115,WinMart+ Bình Thuận 115,WINMART_PLUS,79,Bình Thuận,Quận 3,ACTIVE,Khu vực Bình Thuận 2,True
+116,116,ST-0116,WinMart+ An Giang 116,WINMART_PLUS,69,An Giang,Quận Gò Vấp,INACTIVE,Khu vực An Giang 2,True
+117,117,ST-0117,WinMart+ Đồng Nai 117,WINMART_PLUS,85,Đồng Nai,Quận Đống Đa,ACTIVE,Khu vực Đồng Nai 2,True
+118,118,ST-0118,WinMart+ Thanh Hóa 118,WINMART_PLUS,56,Thanh Hóa,Quận Hải Châu,ACTIVE,Khu vực Thanh Hóa,True
+119,119,ST-0119,WinMart+ Bà Rịa - Vũng Tàu 119,WINMART_PLUS,70,Bà Rịa - Vũng Tàu,Thị xã Sơn Tây,ACTIVE,Khu vực Bà Rịa - Vũng Tàu 2,True
+120,120,ST-0120,WinMart+ Khánh Hòa 120,WINMART_PLUS,95,Khánh Hòa,Quận 1,ACTIVE,Khu vực Khánh Hòa 2,True
+121,121,ST-0121,WinMart Bắc Giang 121,WINMART,8,Bắc Giang,Quận Hoàn Kiếm,ACTIVE,Khu vực Bắc Giang,True
+122,122,ST-0122,WinMart+ Bình Dương 122,WINMART_PLUS,14,Bình Dương,Quận Hải Châu,INACTIVE,Khu vực Bình Dương,True
+123,123,ST-0123,WinMart+ Đồng Tháp 123,WINMART_PLUS,86,Đồng Tháp,Quận Cầu Giấy,ACTIVE,Khu vực Đồng Tháp 2,True
+124,124,ST-0124,WinMart Hải Dương 124,WINMART,91,Hải Dương,Quận Bình Thạnh,INACTIVE,Khu vực Hải Dương 2,True
+125,125,ST-0125,WinMart+ Điện Biên 125,WINMART_PLUS,84,Điện Biên,Quận Ninh Kiều,ACTIVE,Khu vực Điện Biên 2,True
+126,126,ST-0126,WinMart TP. Hồ Chí Minh 126,WINMART,65,TP. Hồ Chí Minh,Quận Hoàn Kiếm,ACTIVE,Khu vực TP. Hồ Chí Minh 2,True
+127,127,ST-0127,WinMart+ Quảng Ngãi 127,WINMART_PLUS,48,Quảng Ngãi,Quận Ninh Kiều,ACTIVE,Khu vực Quảng Ngãi,True
+128,128,ST-0128,WinMart+ Thái Bình 128,WINMART_PLUS,54,Thái Bình,Quận 1,ACTIVE,Khu vực Thái Bình,True
+129,129,ST-0129,WIN Đắk Nông 129,WIN,20,Đắk Nông,Quận Thanh Khê,ACTIVE,Khu vực Đắk Nông,True
+130,130,ST-0130,WinMart+ Bà Rịa - Vũng Tàu 130,WINMART_PLUS,7,Bà Rịa - Vũng Tàu,Quận Đống Đa,ACTIVE,Khu vực Bà Rịa - Vũng Tàu,True
+131,131,ST-0131,WinMart+ Hà Nội 131,WINMART_PLUS,64,Hà Nội,Quận Thanh Khê,ACTIVE,Khu vực Hà Nội 2,True
+132,132,ST-0132,WinMart+ Vĩnh Phúc 132,WINMART_PLUS,62,Vĩnh Phúc,Quận Đống Đa,ACTIVE,Khu vực Vĩnh Phúc,True
+133,133,ST-0133,WinMart+ Bắc Kạn 133,WINMART_PLUS,9,Bắc Kạn,Quận Đống Đa,ACTIVE,Khu vực Bắc Kạn,True
+134,134,ST-0134,WIN Hải Dương 134,WIN,28,Hải Dương,Quận 2,ACTIVE,Khu vực Hải Dương,True
+135,135,ST-0135,WinMart+ Ninh Thuận 135,WINMART_PLUS,43,Ninh Thuận,Quận Hoàn Kiếm,ACTIVE,Khu vực Ninh Thuận,True
+136,136,ST-0136,WinMart+ Bắc Kạn 136,WINMART_PLUS,72,Bắc Kạn,Quận Hải Châu,ACTIVE,Khu vực Bắc Kạn 2,True
+137,137,ST-0137,WinMart Bắc Kạn 137,WINMART,72,Bắc Kạn,Quận Hải Châu,ACTIVE,Khu vực Bắc Kạn 2,True
+138,138,ST-0138,WinMart+ Lai Châu 138,WINMART_PLUS,35,Lai Châu,Huyện Nhà Bè,CLOSED,Khu vực Lai Châu,True
+139,139,ST-0139,WinMart Bạc Liêu 139,WINMART,10,Bạc Liêu,Quận Tân Bình,ACTIVE,Khu vực Bạc Liêu,True
+140,140,ST-0140,WinMart Hưng Yên 140,WINMART,94,Hưng Yên,Quận Bình Thạnh,ACTIVE,Khu vực Hưng Yên 2,True
+141,141,ST-0141,WinMart+ Bến Tre 141,WINMART_PLUS,75,Bến Tre,Thị xã Sơn Tây,ACTIVE,Khu vực Bến Tre 2,True
+142,142,ST-0142,WIN Bến Tre 142,WIN,12,Bến Tre,Quận Hải Châu,ACTIVE,Khu vực Bến Tre,True
+143,143,ST-0143,WinMart+ TP. Hồ Chí Minh 143,WINMART_PLUS,2,TP. Hồ Chí Minh,Quận Gò Vấp,INACTIVE,Khu vực TP. Hồ Chí Minh,True
+144,144,ST-0144,WinMart+ Phú Yên 144,WINMART_PLUS,45,Phú Yên,Quận Tân Bình,ACTIVE,Khu vực Phú Yên,True
+145,145,ST-0145,WIN Lâm Đồng 145,WIN,99,Lâm Đồng,Quận Hai Bà Trưng,ACTIVE,Khu vực Lâm Đồng 2,True
+146,146,ST-0146,WinMart+ Phú Thọ 146,WINMART_PLUS,44,Phú Thọ,Quận 2,ACTIVE,Khu vực Phú Thọ,True
+147,147,ST-0147,WinMart+ Đồng Tháp 147,WINMART_PLUS,23,Đồng Tháp,Quận Bình Thạnh,ACTIVE,Khu vực Đồng Tháp,True
+148,148,ST-0148,WinMart+ Bình Dương 148,WINMART_PLUS,14,Bình Dương,Quận Hải Châu,ACTIVE,Khu vực Bình Dương,True
+149,149,ST-0149,WinMart+ Phú Yên 149,WINMART_PLUS,45,Phú Yên,Quận Gò Vấp,ACTIVE,Khu vực Phú Yên,True
+150,150,ST-0150,WinMart+ Bình Định 150,WINMART_PLUS,76,Bình Định,Quận Ninh Kiều,ACTIVE,Khu vực Bình Định 2,True
+151,151,ST-0151,WinMart+ Hậu Giang 151,WINMART_PLUS,29,Hậu Giang,Huyện Nhà Bè,ACTIVE,Khu vực Hậu Giang,True
+152,152,ST-0152,WinMart Bắc Giang 152,WINMART,71,Bắc Giang,Quận Ninh Kiều,ACTIVE,Khu vực Bắc Giang 2,True
+153,153,ST-0153,WinMart+ Hà Giang 153,WINMART_PLUS,25,Hà Giang,Quận Đống Đa,ACTIVE,Khu vực Hà Giang,True
+154,154,ST-0154,WinMart+ Quảng Ngãi 154,WINMART_PLUS,48,Quảng Ngãi,Quận 1,ACTIVE,Khu vực Quảng Ngãi,True
+155,155,ST-0155,WinMart+ Hưng Yên 155,WINMART_PLUS,94,Hưng Yên,Quận Gò Vấp,ACTIVE,Khu vực Hưng Yên 2,True
+156,156,ST-0156,WinMart+ Cần Thơ 156,WINMART_PLUS,5,Cần Thơ,Quận 3,ACTIVE,Khu vực Cần Thơ,True
+157,157,ST-0157,WinMart+ Lai Châu 157,WINMART_PLUS,98,Lai Châu,Quận 3,ACTIVE,Khu vực Lai Châu 2,True
+158,158,ST-0158,WinMart+ Đà Nẵng 158,WINMART_PLUS,67,Đà Nẵng,Quận Hoàn Kiếm,ACTIVE,Khu vực Đà Nẵng 2,True
+159,159,ST-0159,WIN Sóc Trăng 159,WIN,51,Sóc Trăng,Quận Bình Thạnh,ACTIVE,Khu vực Sóc Trăng,True
+160,160,ST-0160,WinMart+ Hòa Bình 160,WINMART_PLUS,30,Hòa Bình,Quận 3,ACTIVE,Khu vực Hòa Bình,True
+161,161,ST-0161,WinMart+ Đà Nẵng 161,WINMART_PLUS,4,Đà Nẵng,Quận 2,ACTIVE,Khu vực Đà Nẵng,True
+162,162,ST-0162,WIN Đồng Nai 162,WIN,22,Đồng Nai,Huyện Nhà Bè,ACTIVE,Khu vực Đồng Nai,True
+163,163,ST-0163,WinMart Lạng Sơn 163,WINMART,100,Lạng Sơn,Quận Hoàn Kiếm,ACTIVE,Khu vực Lạng Sơn 2,True
+164,164,ST-0164,WinMart+ Gia Lai 164,WINMART_PLUS,87,Gia Lai,Thị xã Sơn Tây,ACTIVE,Khu vực Gia Lai 2,True
+165,165,ST-0165,WinMart+ Vĩnh Phúc 165,WINMART_PLUS,62,Vĩnh Phúc,Quận 1,ACTIVE,Khu vực Vĩnh Phúc,True
+166,166,ST-0166,WinMart+ Đồng Nai 166,WINMART_PLUS,85,Đồng Nai,Thị xã Sơn Tây,ACTIVE,Khu vực Đồng Nai 2,True
+167,167,ST-0167,WIN Hải Phòng 167,WIN,3,Hải Phòng,Quận Cầu Giấy,ACTIVE,Khu vực Hải Phòng,True
+168,168,ST-0168,WinMart+ Lạng Sơn 168,WINMART_PLUS,37,Lạng Sơn,Thị xã Sơn Tây,ACTIVE,Khu vực Lạng Sơn,True
+169,169,ST-0169,WinMart+ Hà Nội 169,WINMART_PLUS,1,Hà Nội,Quận Hoàn Kiếm,ACTIVE,Khu vực Hà Nội,True
+170,170,ST-0170,WinMart+ Bình Phước 170,WINMART_PLUS,15,Bình Phước,Quận 3,ACTIVE,Khu vực Bình Phước,True
+171,171,ST-0171,WinMart+ Hà Nam 171,WINMART_PLUS,89,Hà Nam,Quận Hải Châu,ACTIVE,Khu vực Hà Nam 2,True
+172,172,ST-0172,WinMart+ Bắc Kạn 172,WINMART_PLUS,9,Bắc Kạn,Quận 3,ACTIVE,Khu vực Bắc Kạn,True
+173,173,ST-0173,WinMart+ Quảng Trị 173,WINMART_PLUS,50,Quảng Trị,Quận Hải Châu,ACTIVE,Khu vực Quảng Trị,True
+174,174,ST-0174,WinMart+ Hậu Giang 174,WINMART_PLUS,29,Hậu Giang,Quận 2,ACTIVE,Khu vực Hậu Giang,True
+175,175,ST-0175,WinMart+ Hà Nam 175,WINMART_PLUS,26,Hà Nam,Quận Đống Đa,ACTIVE,Khu vực Hà Nam,True
+176,176,ST-0176,WinMart+ Hà Tĩnh 176,WINMART_PLUS,90,Hà Tĩnh,Thị xã Sơn Tây,ACTIVE,Khu vực Hà Tĩnh 2,True
+177,177,ST-0177,WinMart Hòa Bình 177,WINMART,93,Hòa Bình,Quận Hoàn Kiếm,ACTIVE,Khu vực Hòa Bình 2,True
+178,178,ST-0178,WinMart+ Quảng Trị 178,WINMART_PLUS,50,Quảng Trị,Quận Bình Thạnh,ACTIVE,Khu vực Quảng Trị,True
+179,179,ST-0179,WinMart+ Bình Phước 179,WINMART_PLUS,15,Bình Phước,Quận Hải Châu,ACTIVE,Khu vực Bình Phước,True
+180,180,ST-0180,WinMart Long An 180,WINMART,39,Long An,Huyện Nhà Bè,ACTIVE,Khu vực Long An,True
+181,181,ST-0181,WinMart+ Bắc Giang 181,WINMART_PLUS,8,Bắc Giang,Thị xã Sơn Tây,ACTIVE,Khu vực Bắc Giang,True
+182,182,ST-0182,WinMart+ Bạc Liêu 182,WINMART_PLUS,73,Bạc Liêu,Quận Hai Bà Trưng,ACTIVE,Khu vực Bạc Liêu 2,True
+183,183,ST-0183,WinMart+ Bình Phước 183,WINMART_PLUS,15,Bình Phước,Huyện Nhà Bè,ACTIVE,Khu vực Bình Phước,True
+184,184,ST-0184,WinMart+ Lào Cai 184,WINMART_PLUS,38,Lào Cai,Quận Hoàn Kiếm,ACTIVE,Khu vực Lào Cai,True
+185,185,ST-0185,WinMart+ Tiền Giang 185,WINMART_PLUS,58,Tiền Giang,Quận Thanh Khê,ACTIVE,Khu vực Tiền Giang,True
+186,186,ST-0186,WinMart+ Cao Bằng 186,WINMART_PLUS,81,Cao Bằng,Quận Hai Bà Trưng,ACTIVE,Khu vực Cao Bằng 2,True
+187,187,ST-0187,WIN Thái Nguyên 187,WIN,55,Thái Nguyên,Quận Bình Thạnh,ACTIVE,Khu vực Thái Nguyên,True
+188,188,ST-0188,WinMart Gia Lai 188,WINMART,24,Gia Lai,Quận 3,ACTIVE,Khu vực Gia Lai,True
+189,189,ST-0189,WinMart+ Khánh Hòa 189,WINMART_PLUS,95,Khánh Hòa,Quận Hoàn Kiếm,INACTIVE,Khu vực Khánh Hòa 2,True
+190,190,ST-0190,WinMart+ Bến Tre 190,WINMART_PLUS,12,Bến Tre,Quận Hải Châu,ACTIVE,Khu vực Bến Tre,True
+191,191,ST-0191,WinMart+ Bình Định 191,WINMART_PLUS,76,Bình Định,Quận Ninh Kiều,ACTIVE,Khu vực Bình Định 2,True
+192,192,ST-0192,WinMart+ Tây Ninh 192,WINMART_PLUS,53,Tây Ninh,Quận Tân Bình,ACTIVE,Khu vực Tây Ninh,True
+193,193,ST-0193,WinMart+ Cần Thơ 193,WINMART_PLUS,68,Cần Thơ,Quận Thanh Khê,ACTIVE,Khu vực Cần Thơ 2,True
+194,194,ST-0194,WinMart+ Cà Mau 194,WINMART_PLUS,17,Cà Mau,Quận Tân Bình,ACTIVE,Khu vực Cà Mau,True
+195,195,ST-0195,WinMart+ Thái Nguyên 195,WINMART_PLUS,55,Thái Nguyên,Quận Hai Bà Trưng,ACTIVE,Khu vực Thái Nguyên,True
+196,196,ST-0196,WinMart+ Quảng Bình 196,WINMART_PLUS,46,Quảng Bình,Huyện Nhà Bè,ACTIVE,Khu vực Quảng Bình,True
+197,197,ST-0197,WinMart+ Phú Yên 197,WINMART_PLUS,45,Phú Yên,Quận 3,ACTIVE,Khu vực Phú Yên,True
+198,198,ST-0198,WinMart+ Khánh Hòa 198,WINMART_PLUS,32,Khánh Hòa,Thị xã Sơn Tây,ACTIVE,Khu vực Khánh Hòa,True
+199,199,ST-0199,WinMart+ Tuyên Quang 199,WINMART_PLUS,60,Tuyên Quang,Huyện Nhà Bè,ACTIVE,Khu vực Tuyên Quang,True
+200,200,ST-0200,WinMart+ Cao Bằng 200,WINMART_PLUS,18,Cao Bằng,Quận Cầu Giấy,INACTIVE,Khu vực Cao Bằng,True
+201,201,ST-0201,WinMart Hà Tĩnh 201,WINMART,90,Hà Tĩnh,Quận Hải Châu,ACTIVE,Khu vực Hà Tĩnh 2,True
+202,202,ST-0202,WinMart+ Gia Lai 202,WINMART_PLUS,87,Gia Lai,Quận Ninh Kiều,ACTIVE,Khu vực Gia Lai 2,True
+203,203,ST-0203,WinMart+ Gia Lai 203,WINMART_PLUS,87,Gia Lai,Quận Hoàn Kiếm,ACTIVE,Khu vực Gia Lai 2,True
+204,204,ST-0204,WinMart+ Bà Rịa - Vũng Tàu 204,WINMART_PLUS,70,Bà Rịa - Vũng Tàu,Quận 3,ACTIVE,Khu vực Bà Rịa - Vũng Tàu 2,True
+205,205,ST-0205,WinMart+ Lào Cai 205,WINMART_PLUS,38,Lào Cai,Quận Hoàn Kiếm,ACTIVE,Khu vực Lào Cai,True
+206,206,ST-0206,WIN TP. Hồ Chí Minh 206,WIN,2,TP. Hồ Chí Minh,Quận Tân Bình,ACTIVE,Khu vực TP. Hồ Chí Minh,True
+207,207,ST-0207,WinMart Cao Bằng 207,WINMART,18,Cao Bằng,Quận Ninh Kiều,ACTIVE,Khu vực Cao Bằng,True
+208,208,ST-0208,WIN Bà Rịa - Vũng Tàu 208,WIN,70,Bà Rịa - Vũng Tàu,Quận Bình Thạnh,ACTIVE,Khu vực Bà Rịa - Vũng Tàu 2,True
+209,209,ST-0209,WinMart+ Bạc Liêu 209,WINMART_PLUS,73,Bạc Liêu,Quận Thanh Khê,ACTIVE,Khu vực Bạc Liêu 2,True
+210,210,ST-0210,WinMart+ Bắc Giang 210,WINMART_PLUS,71,Bắc Giang,Thị xã Sơn Tây,ACTIVE,Khu vực Bắc Giang 2,True
+211,211,ST-0211,WIN Lai Châu 211,WIN,35,Lai Châu,Quận Gò Vấp,ACTIVE,Khu vực Lai Châu,True
+212,212,ST-0212,WinMart+ Thừa Thiên Huế 212,WINMART_PLUS,57,Thừa Thiên Huế,Quận Bình Thạnh,ACTIVE,Khu vực Thừa Thiên Huế,True
+213,213,ST-0213,WinMart+ Cần Thơ 213,WINMART_PLUS,5,Cần Thơ,Quận Cầu Giấy,ACTIVE,Khu vực Cần Thơ,True
+214,214,ST-0214,WinMart+ Đồng Tháp 214,WINMART_PLUS,86,Đồng Tháp,Quận 2,ACTIVE,Khu vực Đồng Tháp 2,True
+215,215,ST-0215,WinMart+ Ninh Thuận 215,WINMART_PLUS,43,Ninh Thuận,Quận Hoàn Kiếm,ACTIVE,Khu vực Ninh Thuận,True
+216,216,ST-0216,WinMart+ Thanh Hóa 216,WINMART_PLUS,56,Thanh Hóa,Quận Gò Vấp,ACTIVE,Khu vực Thanh Hóa,True
+217,217,ST-0217,WinMart+ Kon Tum 217,WINMART_PLUS,97,Kon Tum,Quận Tân Bình,ACTIVE,Khu vực Kon Tum 2,True
+218,218,ST-0218,WinMart Gia Lai 218,WINMART,87,Gia Lai,Quận Hải Châu,ACTIVE,Khu vực Gia Lai 2,True
+219,219,ST-0219,WinMart+ Gia Lai 219,WINMART_PLUS,87,Gia Lai,Quận Gò Vấp,ACTIVE,Khu vực Gia Lai 2,True
+220,220,ST-0220,WinMart+ Bạc Liêu 220,WINMART_PLUS,73,Bạc Liêu,Quận Ninh Kiều,ACTIVE,Khu vực Bạc Liêu 2,True
+221,221,ST-0221,WinMart+ Đồng Tháp 221,WINMART_PLUS,23,Đồng Tháp,Quận Thanh Khê,ACTIVE,Khu vực Đồng Tháp,True
+222,222,ST-0222,WinMart+ Thái Bình 222,WINMART_PLUS,54,Thái Bình,Quận Thanh Khê,ACTIVE,Khu vực Thái Bình,True
+223,223,ST-0223,WinMart+ Đồng Tháp 223,WINMART_PLUS,86,Đồng Tháp,Quận 3,ACTIVE,Khu vực Đồng Tháp 2,True
+224,224,ST-0224,WinMart+ Điện Biên 224,WINMART_PLUS,84,Điện Biên,Quận Hải Châu,ACTIVE,Khu vực Điện Biên 2,True
+225,225,ST-0225,WinMart+ Cà Mau 225,WINMART_PLUS,80,Cà Mau,Huyện Nhà Bè,INACTIVE,Khu vực Cà Mau 2,True
+226,226,ST-0226,WinMart+ Hà Tĩnh 226,WINMART_PLUS,90,Hà Tĩnh,Quận Hoàn Kiếm,ACTIVE,Khu vực Hà Tĩnh 2,True
+227,227,ST-0227,WinMart+ Đắk Lắk 227,WINMART_PLUS,82,Đắk Lắk,Thị xã Sơn Tây,ACTIVE,Khu vực Đắk Lắk 2,True
+228,228,ST-0228,WIN Cần Thơ 228,WIN,68,Cần Thơ,Huyện Nhà Bè,ACTIVE,Khu vực Cần Thơ 2,True
+229,229,ST-0229,WIN Hòa Bình 229,WIN,93,Hòa Bình,Quận 1,ACTIVE,Khu vực Hòa Bình 2,True
+230,230,ST-0230,WinMart+ Bình Dương 230,WINMART_PLUS,77,Bình Dương,Huyện Nhà Bè,INACTIVE,Khu vực Bình Dương 2,True
+231,231,ST-0231,WinMart+ Cao Bằng 231,WINMART_PLUS,18,Cao Bằng,Quận Đống Đa,INACTIVE,Khu vực Cao Bằng,True
+232,232,ST-0232,WinMart+ Cao Bằng 232,WINMART_PLUS,18,Cao Bằng,Thị xã Sơn Tây,ACTIVE,Khu vực Cao Bằng,True
+233,233,ST-0233,WinMart+ Lai Châu 233,WINMART_PLUS,98,Lai Châu,Quận Cầu Giấy,ACTIVE,Khu vực Lai Châu 2,True
+234,234,ST-0234,WinMart+ Bắc Ninh 234,WINMART_PLUS,74,Bắc Ninh,Quận Hải Châu,ACTIVE,Khu vực Bắc Ninh 2,True
+235,235,ST-0235,WinMart+ Bình Định 235,WINMART_PLUS,76,Bình Định,Quận 3,ACTIVE,Khu vực Bình Định 2,True
+236,236,ST-0236,WinMart+ Phú Thọ 236,WINMART_PLUS,44,Phú Thọ,Quận Hải Châu,ACTIVE,Khu vực Phú Thọ,True
+237,237,ST-0237,WinMart+ Nghệ An 237,WINMART_PLUS,41,Nghệ An,Quận Đống Đa,ACTIVE,Khu vực Nghệ An,True
+238,238,ST-0238,WIN Cà Mau 238,WIN,80,Cà Mau,Quận Tân Bình,INACTIVE,Khu vực Cà Mau 2,True
+239,239,ST-0239,WinMart+ Đắk Lắk 239,WINMART_PLUS,82,Đắk Lắk,Quận Hải Châu,ACTIVE,Khu vực Đắk Lắk 2,True
+240,240,ST-0240,WinMart+ Hải Dương 240,WINMART_PLUS,91,Hải Dương,Quận Ninh Kiều,CLOSED,Khu vực Hải Dương 2,True
+241,241,ST-0241,WinMart+ Bạc Liêu 241,WINMART_PLUS,10,Bạc Liêu,Quận Hải Châu,ACTIVE,Khu vực Bạc Liêu,True
+242,242,ST-0242,WinMart+ Hà Nội 242,WINMART_PLUS,64,Hà Nội,Quận Bình Thạnh,ACTIVE,Khu vực Hà Nội 2,True
+243,243,ST-0243,WinMart+ Đà Nẵng 243,WINMART_PLUS,67,Đà Nẵng,Quận Gò Vấp,ACTIVE,Khu vực Đà Nẵng 2,True
+244,244,ST-0244,WinMart+ An Giang 244,WINMART_PLUS,69,An Giang,Huyện Nhà Bè,ACTIVE,Khu vực An Giang 2,True
+245,245,ST-0245,WinMart Tuyên Quang 245,WINMART,60,Tuyên Quang,Quận Bình Thạnh,ACTIVE,Khu vực Tuyên Quang,True
+246,246,ST-0246,WinMart+ Bạc Liêu 246,WINMART_PLUS,73,Bạc Liêu,Huyện Nhà Bè,ACTIVE,Khu vực Bạc Liêu 2,True
+247,247,ST-0247,WinMart+ Hải Phòng 247,WINMART_PLUS,66,Hải Phòng,Quận 3,ACTIVE,Khu vực Hải Phòng 2,True
+248,248,ST-0248,WinMart+ Ninh Bình 248,WINMART_PLUS,42,Ninh Bình,Quận Hoàn Kiếm,INACTIVE,Khu vực Ninh Bình,True
+249,249,ST-0249,WinMart+ Thanh Hóa 249,WINMART_PLUS,56,Thanh Hóa,Quận Ninh Kiều,ACTIVE,Khu vực Thanh Hóa,True
+250,250,ST-0250,WinMart+ Ninh Thuận 250,WINMART_PLUS,43,Ninh Thuận,Quận Thanh Khê,ACTIVE,Khu vực Ninh Thuận,True
+251,251,ST-0251,WinMart+ Hải Phòng 251,WINMART_PLUS,66,Hải Phòng,Quận Ninh Kiều,ACTIVE,Khu vực Hải Phòng 2,True
+252,252,ST-0252,WinMart+ Yên Bái 252,WINMART_PLUS,63,Yên Bái,Quận Tân Bình,ACTIVE,Khu vực Yên Bái,True
+253,253,ST-0253,WinMart+ Bắc Giang 253,WINMART_PLUS,8,Bắc Giang,Quận Cầu Giấy,ACTIVE,Khu vực Bắc Giang,True
+254,254,ST-0254,WinMart+ Bắc Giang 254,WINMART_PLUS,8,Bắc Giang,Quận Gò Vấp,ACTIVE,Khu vực Bắc Giang,True
+255,255,ST-0255,WIN Sóc Trăng 255,WIN,51,Sóc Trăng,Thị xã Sơn Tây,ACTIVE,Khu vực Sóc Trăng,True
+256,256,ST-0256,WinMart+ Khánh Hòa 256,WINMART_PLUS,95,Khánh Hòa,Quận Hải Châu,ACTIVE,Khu vực Khánh Hòa 2,True
+257,257,ST-0257,WinMart+ Lai Châu 257,WINMART_PLUS,35,Lai Châu,Quận Đống Đa,ACTIVE,Khu vực Lai Châu,True
+258,258,ST-0258,WinMart+ Long An 258,WINMART_PLUS,39,Long An,Quận 3,ACTIVE,Khu vực Long An,True
+259,259,ST-0259,WinMart+ Quảng Trị 259,WINMART_PLUS,50,Quảng Trị,Quận Cầu Giấy,ACTIVE,Khu vực Quảng Trị,True
+260,260,ST-0260,WinMart+ Vĩnh Long 260,WINMART_PLUS,61,Vĩnh Long,Quận 2,ACTIVE,Khu vực Vĩnh Long,True
+261,261,ST-0261,WinMart+ Đà Nẵng 261,WINMART_PLUS,4,Đà Nẵng,Quận Ninh Kiều,INACTIVE,Khu vực Đà Nẵng,True
+262,262,ST-0262,WinMart+ Kiên Giang 262,WINMART_PLUS,96,Kiên Giang,Quận Cầu Giấy,ACTIVE,Khu vực Kiên Giang 2,True
+263,263,ST-0263,WinMart Điện Biên 263,WINMART,84,Điện Biên,Quận Đống Đa,ACTIVE,Khu vực Điện Biên 2,True
+264,264,ST-0264,WinMart+ Tiền Giang 264,WINMART_PLUS,58,Tiền Giang,Quận Cầu Giấy,ACTIVE,Khu vực Tiền Giang,True
+265,265,ST-0265,WinMart Điện Biên 265,WINMART,21,Điện Biên,Quận Tân Bình,ACTIVE,Khu vực Điện Biên,True
+266,266,ST-0266,WinMart+ Đồng Nai 266,WINMART_PLUS,85,Đồng Nai,Thị xã Sơn Tây,ACTIVE,Khu vực Đồng Nai 2,True
+267,267,ST-0267,WinMart+ Lạng Sơn 267,WINMART_PLUS,37,Lạng Sơn,Quận Gò Vấp,ACTIVE,Khu vực Lạng Sơn,True
+268,268,ST-0268,WinMart+ Bạc Liêu 268,WINMART_PLUS,73,Bạc Liêu,Quận Cầu Giấy,CLOSED,Khu vực Bạc Liêu 2,True
+269,269,ST-0269,WinMart+ Hà Giang 269,WINMART_PLUS,25,Hà Giang,Quận Tân Bình,ACTIVE,Khu vực Hà Giang,True
+270,270,ST-0270,WinMart Hòa Bình 270,WINMART,93,Hòa Bình,Quận Gò Vấp,ACTIVE,Khu vực Hòa Bình 2,True
+271,271,ST-0271,WinMart+ Bến Tre 271,WINMART_PLUS,75,Bến Tre,Quận Đống Đa,ACTIVE,Khu vực Bến Tre 2,True
+272,272,ST-0272,WinMart+ Long An 272,WINMART_PLUS,39,Long An,Quận Bình Thạnh,ACTIVE,Khu vực Long An,True
+273,273,ST-0273,WIN Hòa Bình 273,WIN,93,Hòa Bình,Quận Hai Bà Trưng,ACTIVE,Khu vực Hòa Bình 2,True
+274,274,ST-0274,WinMart+ Bình Thuận 274,WINMART_PLUS,16,Bình Thuận,Quận Đống Đa,ACTIVE,Khu vực Bình Thuận,True
+275,275,ST-0275,WinMart+ Cà Mau 275,WINMART_PLUS,80,Cà Mau,Quận Bình Thạnh,ACTIVE,Khu vực Cà Mau 2,True
+276,276,ST-0276,WinMart+ Đắk Nông 276,WINMART_PLUS,83,Đắk Nông,Quận Gò Vấp,ACTIVE,Khu vực Đắk Nông 2,True
+277,277,ST-0277,WinMart Cà Mau 277,WINMART,80,Cà Mau,Quận Hai Bà Trưng,ACTIVE,Khu vực Cà Mau 2,True
+278,278,ST-0278,WinMart+ Đắk Nông 278,WINMART_PLUS,83,Đắk Nông,Quận 1,ACTIVE,Khu vực Đắk Nông 2,True
+279,279,ST-0279,WinMart+ Hải Dương 279,WINMART_PLUS,91,Hải Dương,Quận 1,ACTIVE,Khu vực Hải Dương 2,True
+280,280,ST-0280,WinMart+ Bắc Kạn 280,WINMART_PLUS,9,Bắc Kạn,Quận 3,ACTIVE,Khu vực Bắc Kạn,True
+281,281,ST-0281,WinMart Bình Dương 281,WINMART,14,Bình Dương,Quận 3,ACTIVE,Khu vực Bình Dương,True
+282,282,ST-0282,WIN Quảng Nam 282,WIN,47,Quảng Nam,Quận Đống Đa,ACTIVE,Khu vực Quảng Nam,True
+283,283,ST-0283,WinMart+ TP. Hồ Chí Minh 283,WINMART_PLUS,2,TP. Hồ Chí Minh,Quận 1,ACTIVE,Khu vực TP. Hồ Chí Minh,True
+284,284,ST-0284,WinMart+ Hải Phòng 284,WINMART_PLUS,66,Hải Phòng,Quận 1,ACTIVE,Khu vực Hải Phòng 2,True
+285,285,ST-0285,WinMart+ Hậu Giang 285,WINMART_PLUS,29,Hậu Giang,Quận Tân Bình,ACTIVE,Khu vực Hậu Giang,True
+286,286,ST-0286,WinMart+ Đà Nẵng 286,WINMART_PLUS,4,Đà Nẵng,Quận Hai Bà Trưng,ACTIVE,Khu vực Đà Nẵng,True
+287,287,ST-0287,WinMart+ Điện Biên 287,WINMART_PLUS,21,Điện Biên,Quận Bình Thạnh,CLOSED,Khu vực Điện Biên,True
+288,288,ST-0288,WinMart+ Trà Vinh 288,WINMART_PLUS,59,Trà Vinh,Quận Thanh Khê,ACTIVE,Khu vực Trà Vinh,True
+289,289,ST-0289,WinMart+ Đắk Nông 289,WINMART_PLUS,20,Đắk Nông,Huyện Nhà Bè,ACTIVE,Khu vực Đắk Nông,True
+290,290,ST-0290,WIN Bắc Ninh 290,WIN,74,Bắc Ninh,Quận Thanh Khê,ACTIVE,Khu vực Bắc Ninh 2,True
+291,291,ST-0291,WinMart+ Nam Định 291,WINMART_PLUS,40,Nam Định,Quận Hai Bà Trưng,INACTIVE,Khu vực Nam Định,True
+292,292,ST-0292,WinMart+ Kiên Giang 292,WINMART_PLUS,96,Kiên Giang,Quận Ninh Kiều,ACTIVE,Khu vực Kiên Giang 2,True
+293,293,ST-0293,WinMart+ Ninh Thuận 293,WINMART_PLUS,43,Ninh Thuận,Quận Đống Đa,INACTIVE,Khu vực Ninh Thuận,True
+294,294,ST-0294,WinMart+ Cà Mau 294,WINMART_PLUS,17,Cà Mau,Quận 3,ACTIVE,Khu vực Cà Mau,True
+295,295,ST-0295,WinMart Sơn La 295,WINMART,52,Sơn La,Quận Bình Thạnh,ACTIVE,Khu vực Sơn La,True
+296,296,ST-0296,WinMart+ Bắc Giang 296,WINMART_PLUS,71,Bắc Giang,Quận 1,INACTIVE,Khu vực Bắc Giang 2,True
+297,297,ST-0297,WinMart+ Ninh Thuận 297,WINMART_PLUS,43,Ninh Thuận,Quận Bình Thạnh,ACTIVE,Khu vực Ninh Thuận,True
+298,298,ST-0298,WinMart+ Đồng Nai 298,WINMART_PLUS,22,Đồng Nai,Thị xã Sơn Tây,ACTIVE,Khu vực Đồng Nai,True
+299,299,ST-0299,WinMart+ Bắc Ninh 299,WINMART_PLUS,74,Bắc Ninh,Quận Hai Bà Trưng,ACTIVE,Khu vực Bắc Ninh 2,True
+300,300,ST-0300,WinMart+ Tây Ninh 300,WINMART_PLUS,53,Tây Ninh,Quận 3,ACTIVE,Khu vực Tây Ninh,True

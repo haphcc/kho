@@ -1,0 +1,1711 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"dim_date\", \"dim_time\", \"dim_store\", \"dim_warehouse\", \"dim_product\", \"dim_customer\", \"dim_promotion\", \"dim_supplier\", \"dim_batch\", \"fact_sales_transaction\", \"fact_retail_daily\", \"fact_goods_receipt_line\", \"fact_inventory_daily_snapshot\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "vi-VN",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "rel_sales_date",
+        "fromColumn": "date_dim_id",
+        "fromTable": "fact_sales_transaction",
+        "toColumn": "date_dim_id",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "rel_sales_time",
+        "fromColumn": "time_dim_id",
+        "fromTable": "fact_sales_transaction",
+        "toColumn": "time_dim_id",
+        "toTable": "dim_time"
+      },
+      {
+        "name": "rel_sales_store",
+        "fromColumn": "store_dim_id",
+        "fromTable": "fact_sales_transaction",
+        "toColumn": "store_dim_id",
+        "toTable": "dim_store"
+      },
+      {
+        "name": "rel_sales_customer",
+        "fromColumn": "customer_dim_id",
+        "fromTable": "fact_sales_transaction",
+        "toColumn": "customer_dim_id",
+        "toTable": "dim_customer"
+      },
+      {
+        "name": "rel_sales_product",
+        "fromColumn": "product_dim_id",
+        "fromTable": "fact_sales_transaction",
+        "toColumn": "product_dim_id",
+        "toTable": "dim_product"
+      },
+      {
+        "name": "rel_sales_promo",
+        "fromColumn": "promotion_dim_id",
+        "fromTable": "fact_sales_transaction",
+        "toColumn": "promotion_dim_id",
+        "toTable": "dim_promotion"
+      },
+      {
+        "name": "rel_daily_date",
+        "fromColumn": "date_dim_id",
+        "fromTable": "fact_retail_daily",
+        "toColumn": "date_dim_id",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "rel_daily_store",
+        "fromColumn": "store_dim_id",
+        "fromTable": "fact_retail_daily",
+        "toColumn": "store_dim_id",
+        "toTable": "dim_store"
+      },
+      {
+        "name": "rel_gr_date",
+        "fromColumn": "receipt_date_dim_id",
+        "fromTable": "fact_goods_receipt_line",
+        "toColumn": "date_dim_id",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "rel_gr_product",
+        "fromColumn": "product_dim_id",
+        "fromTable": "fact_goods_receipt_line",
+        "toColumn": "product_dim_id",
+        "toTable": "dim_product"
+      },
+      {
+        "name": "rel_gr_supplier",
+        "fromColumn": "supplier_dim_id",
+        "fromTable": "fact_goods_receipt_line",
+        "toColumn": "supplier_dim_id",
+        "toTable": "dim_supplier"
+      },
+      {
+        "name": "rel_gr_warehouse",
+        "fromColumn": "warehouse_dim_id",
+        "fromTable": "fact_goods_receipt_line",
+        "toColumn": "warehouse_dim_id",
+        "toTable": "dim_warehouse"
+      },
+      {
+        "name": "rel_gr_batch",
+        "fromColumn": "batch_dim_id",
+        "fromTable": "fact_goods_receipt_line",
+        "toColumn": "batch_dim_id",
+        "toTable": "dim_batch"
+      },
+      {
+        "name": "rel_inv_date",
+        "fromColumn": "snapshot_date_dim_id",
+        "fromTable": "fact_inventory_daily_snapshot",
+        "toColumn": "date_dim_id",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "rel_inv_product",
+        "fromColumn": "product_dim_id",
+        "fromTable": "fact_inventory_daily_snapshot",
+        "toColumn": "product_dim_id",
+        "toTable": "dim_product"
+      },
+      {
+        "name": "rel_inv_warehouse",
+        "fromColumn": "warehouse_dim_id",
+        "fromTable": "fact_inventory_daily_snapshot",
+        "toColumn": "warehouse_dim_id",
+        "toTable": "dim_warehouse"
+      },
+      {
+        "name": "rel_inv_batch",
+        "fromColumn": "batch_dim_id",
+        "fromTable": "fact_inventory_daily_snapshot",
+        "toColumn": "batch_dim_id",
+        "toTable": "dim_batch"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "dim_date",
+        "columns": [
+          {
+            "name": "date_dim_id",
+            "dataType": "string",
+            "lineageTag": "588c99e7-db1e-4da7-a8e3-3effaaee8b18",
+            "sourceColumn": "date_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "full_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "8c9d562e-4f41-4fbd-9a36-cd50adb51edf",
+            "sourceColumn": "full_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "day",
+            "dataType": "int64",
+            "lineageTag": "63eb4e24-31d4-4c6a-a9a3-616746ce274d",
+            "sourceColumn": "day",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "day_of_week",
+            "dataType": "int64",
+            "lineageTag": "c71897a4-a9db-427c-83f2-0a709e7bcafb",
+            "sourceColumn": "day_of_week",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "week",
+            "dataType": "int64",
+            "lineageTag": "39b4243a-32ef-44c8-801f-98433e1ba395",
+            "sourceColumn": "week",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month",
+            "dataType": "int64",
+            "lineageTag": "fb479e43-cda9-44ca-a0c2-4cfeb45d7398",
+            "sourceColumn": "month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "quarter",
+            "dataType": "int64",
+            "lineageTag": "91bf820e-7120-4bcb-b66d-d0d800ff2545",
+            "sourceColumn": "quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "year",
+            "dataType": "int64",
+            "lineageTag": "98b5d4c6-d948-44bf-baae-499dcc6a7722",
+            "sourceColumn": "year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_weekend",
+            "dataType": "boolean",
+            "lineageTag": "dfb95fc0-1d45-438b-9372-0273c55b137b",
+            "sourceColumn": "is_weekend",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_holiday",
+            "dataType": "boolean",
+            "lineageTag": "8fab9382-123e-46f1-b00a-7aeef677e105",
+            "sourceColumn": "is_holiday",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_label",
+            "dataType": "string",
+            "lineageTag": "fa419178-0e0a-401c-ac88-05591516ed68",
+            "sortByColumn": "month",
+            "sourceColumn": "month_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "year_month",
+            "dataType": "string",
+            "lineageTag": "a1b6d336-ca37-4bd6-9855-567eb23057f0",
+            "sourceColumn": "year_month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "quarter_label",
+            "dataType": "string",
+            "lineageTag": "be9f6a44-ef49-4871-8ba6-422a6d51c5eb",
+            "sortByColumn": "quarter",
+            "sourceColumn": "quarter_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "year_quarter",
+            "dataType": "string",
+            "lineageTag": "b40d16fd-6c86-4dec-a137-ad3cebb897b8",
+            "sortByColumn": "year_quarter_sort",
+            "sourceColumn": "year_quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "year_quarter_sort",
+            "dataType": "int64",
+            "lineageTag": "7d423692-7533-49bf-b361-5aae63e5ad32",
+            "sourceColumn": "year_quarter_sort",
+            "summarizeBy": "none"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Phân cấp Thời gian",
+            "levels": [
+              {
+                "name": "Năm",
+                "column": "year",
+                "lineageTag": "238283d1-fdbf-45e1-bf01-0718f3c441d0",
+                "ordinal": 0
+              },
+              {
+                "name": "Quý",
+                "column": "year_quarter",
+                "lineageTag": "1657636d-be09-40d6-aa95-4d5573566018",
+                "ordinal": 1
+              },
+              {
+                "name": "Tháng",
+                "column": "year_month",
+                "lineageTag": "ab6ab775-5729-4612-a318-77847849b2b3",
+                "ordinal": 2
+              },
+              {
+                "name": "Ngày",
+                "column": "full_date",
+                "lineageTag": "6503d374-c265-4a5d-855b-7c99555c901b",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "16fe4701-09e8-4675-8c70-fb4c083d2719"
+          }
+        ],
+        "lineageTag": "52b4dd59-f2c4-4a05-8060-40468fcc1671",
+        "partitions": [
+          {
+            "name": "dim_date_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Base = Source{[Schema=\"dw\",Item=\"dim_date\"]}[Data],",
+                "    AddMonthLbl = Table.AddColumn(Base, \"month_label\", each \"Tháng \" & Text.PadStart(Text.From([month]), 2, \"0\"), type text),",
+                "    AddYM = Table.AddColumn(AddMonthLbl, \"year_month\", each Text.From([year]) & \"-\" & Text.PadStart(Text.From([month]), 2, \"0\"), type text),",
+                "    AddQLbl = Table.AddColumn(AddYM, \"quarter_label\", each \"Quý \" & Text.From([quarter]), type text),",
+                "    AddYQ = Table.AddColumn(AddQLbl, \"year_quarter\", each Text.From([year]) & \" - Q\" & Text.From([quarter]), type text),",
+                "    AddYQSort = Table.AddColumn(AddYQ, \"year_quarter_sort\", each [year] * 10 + [quarter], Int64.Type)",
+                "in",
+                "    AddYQSort"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_time",
+        "columns": [
+          {
+            "name": "time_dim_id",
+            "dataType": "string",
+            "lineageTag": "9b906a46-f0bf-41ae-a955-ba945c0ba7ec",
+            "sourceColumn": "time_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "hour",
+            "dataType": "int64",
+            "lineageTag": "0da7ad4c-9ef0-41e4-9e35-983817b52764",
+            "sourceColumn": "hour",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "minute",
+            "dataType": "int64",
+            "lineageTag": "f0468074-6c93-4a85-8cd0-2086ab5ae0be",
+            "sourceColumn": "minute",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "time_label",
+            "dataType": "string",
+            "lineageTag": "7010de97-76ed-41ca-971e-587600ca980e",
+            "sourceColumn": "time_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "time_period",
+            "dataType": "string",
+            "lineageTag": "31f8f156-06ad-470a-ab30-0697ababd9a9",
+            "sourceColumn": "time_period",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_peak_hour",
+            "dataType": "boolean",
+            "lineageTag": "ae3ac658-9619-4703-a50b-2c7cac28d02a",
+            "sourceColumn": "is_peak_hour",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "fa86ef42-58d2-445b-8adc-cb32e7cc7d01",
+        "partitions": [
+          {
+            "name": "dim_time_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Tbl = Source{[Schema=\"dw\",Item=\"dim_time\"]}[Data]",
+                "in",
+                "    Tbl"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_store",
+        "columns": [
+          {
+            "name": "store_dim_id",
+            "dataType": "int64",
+            "lineageTag": "7ec4a63a-ee12-47e6-a670-26fa9ac1c477",
+            "sourceColumn": "store_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "store_id",
+            "dataType": "string",
+            "lineageTag": "66a87a4e-2537-4e1a-9127-b59f2df9090c",
+            "sourceColumn": "store_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "store_name",
+            "dataType": "string",
+            "lineageTag": "6e801105-1c33-4349-be43-f5460aa3eb80",
+            "sourceColumn": "store_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "store_type",
+            "dataType": "string",
+            "lineageTag": "d17817a5-6939-4467-b207-c39e04d883da",
+            "sourceColumn": "store_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "region_id",
+            "dataType": "string",
+            "lineageTag": "ddc0a5c1-3bad-47ea-88ec-b750c1887d24",
+            "sourceColumn": "region_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "region_name",
+            "dataType": "string",
+            "lineageTag": "21cdc299-11b8-4c47-9dfe-f91d7afa4741",
+            "sourceColumn": "region_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "province",
+            "dataType": "string",
+            "lineageTag": "3a2e8f2e-38ff-43f9-a9e8-10c119a21e82",
+            "sourceColumn": "province",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "district",
+            "dataType": "string",
+            "lineageTag": "2a1f235e-4441-46bd-b798-dd01b96d52fa",
+            "sourceColumn": "district",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "lineageTag": "489b2c93-7034-49e8-8523-cb7e385f52cf",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_current",
+            "dataType": "boolean",
+            "lineageTag": "500a188d-ae5f-4c30-b2f9-7bbf7d147a2c",
+            "sourceColumn": "is_current",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "version_num",
+            "dataType": "int64",
+            "lineageTag": "335f2752-4bb1-41b7-b6ae-ad290137c200",
+            "sourceColumn": "version_num",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "store_code",
+            "dataType": "string",
+            "lineageTag": "fab7b27c-d5f9-409b-83cb-f67c9207c992",
+            "sourceColumn": "store_code",
+            "summarizeBy": "none"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Phân cấp Cửa hàng",
+            "levels": [
+              {
+                "name": "Khu vực",
+                "column": "region_name",
+                "lineageTag": "c0a5fd9d-b9bf-487b-898f-a356ecf67cf2",
+                "ordinal": 0
+              },
+              {
+                "name": "Tỉnh Thành",
+                "column": "province",
+                "lineageTag": "e0f4717d-b281-4a45-b018-96a945e9ae2c",
+                "ordinal": 1
+              },
+              {
+                "name": "Cửa hàng",
+                "column": "store_name",
+                "lineageTag": "24987b35-145e-410e-b550-d702857b121f",
+                "ordinal": 2
+              }
+            ],
+            "lineageTag": "bf5da8d3-b791-4c3a-8904-ac8f954c5df1"
+          }
+        ],
+        "lineageTag": "37ff65d3-8c39-470c-847f-c85e51eee20b",
+        "partitions": [
+          {
+            "name": "dim_store_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Base = Source{[Schema=\"dw\",Item=\"dim_store\"]}[Data],",
+                "    StgStores = Table.TransformColumnTypes(Source{[Schema=\"staging\",Item=\"stg_stores\"]}[Data], {{\"store_id\", type text}}),",
+                "    Merged = Table.NestedJoin(Base, {\"store_id\"}, StgStores, {\"store_id\"}, \"stg\", JoinKind.LeftOuter),",
+                "    Expanded = Table.ExpandTableColumn(Merged, \"stg\", {\"store_code\"}, {\"store_code\"}),",
+                "    Selected = Table.SelectColumns(Expanded, {\"store_dim_id\",\"store_id\",\"store_name\",\"store_type\",\"region_id\",\"region_name\",\"province\",\"district\",\"status\",\"is_current\",\"version_num\",\"store_code\"})",
+                "in",
+                "    Selected"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_warehouse",
+        "columns": [
+          {
+            "name": "warehouse_dim_id",
+            "dataType": "int64",
+            "lineageTag": "c2a44053-34a5-4b38-9789-2f6c346af8a0",
+            "sourceColumn": "warehouse_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "warehouse_id",
+            "dataType": "string",
+            "lineageTag": "a20fb70d-6a5d-4e9b-ad34-dea0d2113113",
+            "sourceColumn": "warehouse_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "warehouse_name",
+            "dataType": "string",
+            "lineageTag": "109a36e7-eaa7-4558-804a-bdb9e6891b51",
+            "sourceColumn": "warehouse_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "warehouse_type",
+            "dataType": "string",
+            "lineageTag": "1c7cbc9d-3997-4a7c-8a4a-62651ab5edc0",
+            "sourceColumn": "warehouse_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "address",
+            "dataType": "string",
+            "lineageTag": "257eeb69-4015-4fe2-bcfa-2cae22c0073f",
+            "sourceColumn": "address",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "province",
+            "dataType": "string",
+            "lineageTag": "bc425b57-8da6-4888-9766-248603c74757",
+            "sourceColumn": "province",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "lineageTag": "e78f9f70-eb11-4168-b16e-b5a568176fdb",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "94ce3d02-eee9-4220-937e-973a21b61259",
+        "partitions": [
+          {
+            "name": "dim_warehouse_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Tbl = Source{[Schema=\"dw\",Item=\"dim_warehouse\"]}[Data]",
+                "in",
+                "    Tbl"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_product",
+        "columns": [
+          {
+            "name": "product_dim_id",
+            "dataType": "int64",
+            "lineageTag": "88200561-e98e-4095-855d-59b67cf5d39e",
+            "sourceColumn": "product_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_id",
+            "dataType": "string",
+            "lineageTag": "b0256829-c96d-4bb5-921c-ecf437ae3b35",
+            "sourceColumn": "product_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_name",
+            "dataType": "string",
+            "lineageTag": "a9c196ac-16ce-4480-b96b-480b730d4c46",
+            "sourceColumn": "product_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "brand",
+            "dataType": "string",
+            "lineageTag": "0d9c18d1-549d-4838-94a0-4dc28a4b61ba",
+            "sourceColumn": "brand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "category_id",
+            "dataType": "string",
+            "lineageTag": "d4d2e0ee-5aab-4b45-aa34-5e7cb39ed19d",
+            "sourceColumn": "category_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "category_name",
+            "dataType": "string",
+            "lineageTag": "b5bc7996-7600-4b8a-9bae-94884a58dac1",
+            "sourceColumn": "category_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "unit",
+            "dataType": "string",
+            "lineageTag": "83fd2e0a-b0fc-4c56-bad2-1a8396a06099",
+            "sourceColumn": "unit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "lineageTag": "f31861d8-593b-4356-a0cd-6c42402e6e36",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "sku",
+            "dataType": "string",
+            "lineageTag": "c332a7ab-175e-47c9-b48f-868a55ee314e",
+            "sourceColumn": "sku",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "industry_group",
+            "dataType": "string",
+            "lineageTag": "45e95040-0cd7-4567-82a8-da9ce7f44734",
+            "sourceColumn": "industry_group",
+            "summarizeBy": "none"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Phân cấp Sản phẩm",
+            "levels": [
+              {
+                "name": "Ngành hàng",
+                "column": "industry_group",
+                "lineageTag": "44f77991-0ce3-41fe-86f4-c4923e04f625",
+                "ordinal": 0
+              },
+              {
+                "name": "Danh mục con",
+                "column": "category_name",
+                "lineageTag": "ded3edff-d5c8-4b47-968f-ba8a74bb5861",
+                "ordinal": 1
+              },
+              {
+                "name": "Sản phẩm",
+                "column": "product_name",
+                "lineageTag": "735b473a-de41-436d-9086-df7fed5a4917",
+                "ordinal": 2
+              }
+            ],
+            "lineageTag": "4e4d7d3c-f69b-4e59-abed-8ae34c9740d8"
+          }
+        ],
+        "lineageTag": "36483420-6226-4e86-b387-e8d9197c354a",
+        "partitions": [
+          {
+            "name": "dim_product_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Base = Source{[Schema=\"dw\",Item=\"dim_product\"]}[Data],",
+                "    StgProd = Table.TransformColumnTypes(Source{[Schema=\"staging\",Item=\"stg_products\"]}[Data], {{\"product_id\", type text}}),",
+                "    StgCat = Source{[Schema=\"staging\",Item=\"stg_categories\"]}[Data],",
+                "    CatSelf = Table.NestedJoin(StgCat, {\"parent_category_id\"}, StgCat, {\"category_id\"}, \"pcat\", JoinKind.LeftOuter),",
+                "    CatExp = Table.ExpandTableColumn(CatSelf, \"pcat\", {\"category_name\"}, {\"parent_category_name\"}),",
+                "    CatInd = Table.AddColumn(CatExp, \"industry_group\", each if [parent_category_name] <> null then [parent_category_name] else [category_name], type text),",
+                "    CatKey = Table.TransformColumnTypes(Table.SelectColumns(CatInd, {\"category_id\", \"industry_group\"}), {{\"category_id\", type text}}),",
+                "    M1 = Table.NestedJoin(Base, {\"product_id\"}, StgProd, {\"product_id\"}, \"sp\", JoinKind.LeftOuter),",
+                "    E1 = Table.ExpandTableColumn(M1, \"sp\", {\"sku\"}, {\"sku\"}),",
+                "    M2 = Table.NestedJoin(E1, {\"category_id\"}, CatKey, {\"category_id\"}, \"sc\", JoinKind.LeftOuter),",
+                "    E2 = Table.ExpandTableColumn(M2, \"sc\", {\"industry_group\"}, {\"industry_group\"})",
+                "in",
+                "    E2"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_customer",
+        "columns": [
+          {
+            "name": "customer_dim_id",
+            "dataType": "int64",
+            "lineageTag": "26838617-264e-402c-9678-577601bb30bc",
+            "sourceColumn": "customer_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "lineageTag": "b7ec18e5-3725-49c0-9317-57557250abb8",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_name",
+            "dataType": "string",
+            "lineageTag": "068eb375-8149-4d50-bb43-cf0d6ae4e29a",
+            "sourceColumn": "customer_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "gender",
+            "dataType": "string",
+            "lineageTag": "620984ce-bad5-4a6d-8ffb-819b343d8f29",
+            "sourceColumn": "gender",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "date_of_birth",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "ec8372f6-217a-4a1c-b556-5fa6b242b64f",
+            "sourceColumn": "date_of_birth",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "member_level",
+            "dataType": "string",
+            "lineageTag": "31b84a22-7daf-42ed-9b8e-24e9d4b4bc48",
+            "sourceColumn": "member_level",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "registration_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "639063ae-78d0-4b1c-84eb-062be3f6763c",
+            "sourceColumn": "registration_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "registration_channel",
+            "dataType": "string",
+            "lineageTag": "d2cbce7e-1f80-4c81-9b22-1889382fae13",
+            "sourceColumn": "registration_channel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "lineageTag": "642764b6-6d83-432b-a78f-0f379b35a2d4",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_current",
+            "dataType": "boolean",
+            "lineageTag": "2d0b09d2-52bc-41cb-b4cd-ec6f29a141c7",
+            "sourceColumn": "is_current",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "version_num",
+            "dataType": "int64",
+            "lineageTag": "d18e4984-78d0-452f-9dba-1f76169df40f",
+            "sourceColumn": "version_num",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "edd0e468-fc0e-4d4b-9577-e224ab3fe61a",
+        "partitions": [
+          {
+            "name": "dim_customer_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Base = Source{[Schema=\"dw\",Item=\"dim_customer\"]}[Data],",
+                "    Selected = Table.SelectColumns(Base, {\"customer_dim_id\",\"customer_id\",\"customer_name\",\"gender\",\"date_of_birth\",\"member_level\",\"registration_date\",\"registration_channel\",\"status\",\"is_current\",\"version_num\"})",
+                "in",
+                "    Selected"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_promotion",
+        "columns": [
+          {
+            "name": "promotion_dim_id",
+            "dataType": "int64",
+            "lineageTag": "09ff1f19-81c4-42d1-b01c-b107269efe57",
+            "sourceColumn": "promotion_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "promotion_id",
+            "dataType": "string",
+            "lineageTag": "c3eb08b5-5b1e-487e-9bdd-3da0aa2f9abe",
+            "sourceColumn": "promotion_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "promotion_name",
+            "dataType": "string",
+            "lineageTag": "13be397e-aa3f-4b83-9694-a7b420f38d56",
+            "sourceColumn": "promotion_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "promotion_type",
+            "dataType": "string",
+            "lineageTag": "b75a805f-2d6e-4dfa-88ad-53f07d51fdf2",
+            "sourceColumn": "promotion_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "start_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "bf5536c6-a662-423d-9153-3a978fedb517",
+            "sourceColumn": "start_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "end_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "c5cf51e0-dd83-4e4d-ae7d-29e8ad69f7fd",
+            "sourceColumn": "end_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "promotion_status",
+            "dataType": "string",
+            "lineageTag": "451a5abf-dad1-430b-bdd8-29fd6cc22047",
+            "sourceColumn": "promotion_status",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "2d84740a-56aa-413d-b908-a0279c65b174",
+        "partitions": [
+          {
+            "name": "dim_promotion_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Tbl = Source{[Schema=\"dw\",Item=\"dim_promotion\"]}[Data]",
+                "in",
+                "    Tbl"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_supplier",
+        "columns": [
+          {
+            "name": "supplier_dim_id",
+            "dataType": "int64",
+            "lineageTag": "447cc0a1-6e26-4225-a249-65d37c7bbc46",
+            "sourceColumn": "supplier_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "supplier_id",
+            "dataType": "string",
+            "lineageTag": "4d7a172c-55a2-4511-aa8a-6481b6116ceb",
+            "sourceColumn": "supplier_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "supplier_name",
+            "dataType": "string",
+            "lineageTag": "9fc6c2c6-e2e1-4c9b-9c6a-38509a86612c",
+            "sourceColumn": "supplier_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "contact_name",
+            "dataType": "string",
+            "lineageTag": "d46d4b7a-8b0d-418a-b46c-52e44e8fb65d",
+            "sourceColumn": "contact_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "phone",
+            "dataType": "string",
+            "lineageTag": "56370a77-8497-492b-830c-d66104c7e524",
+            "sourceColumn": "phone",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "email",
+            "dataType": "string",
+            "lineageTag": "61e0f62b-e76d-4396-bab3-5d598fd7a664",
+            "sourceColumn": "email",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "address",
+            "dataType": "string",
+            "lineageTag": "fb37bd2e-c91b-405e-bacc-3c24fc84a547",
+            "sourceColumn": "address",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "lineageTag": "54dfebbe-ca5a-4c12-a2b9-e7abe31e21c1",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "dec253d6-b0c7-4489-ad14-5e7e4e15d712",
+        "partitions": [
+          {
+            "name": "dim_supplier_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Tbl = Source{[Schema=\"dw\",Item=\"dim_supplier\"]}[Data]",
+                "in",
+                "    Tbl"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_batch",
+        "columns": [
+          {
+            "name": "batch_dim_id",
+            "dataType": "int64",
+            "lineageTag": "00294380-ce1c-48ca-b34f-ab0bcf12228e",
+            "sourceColumn": "batch_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "batch_no",
+            "dataType": "string",
+            "lineageTag": "25e4fcba-cfe1-4a0f-978a-44a7e77fa59f",
+            "sourceColumn": "batch_no",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_id",
+            "dataType": "string",
+            "lineageTag": "1dd9a6dc-31ff-48fd-86d8-c5687b1d267e",
+            "sourceColumn": "product_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "manufacture_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "f9f19a49-f5a2-42dc-bcd2-d3a37b752399",
+            "sourceColumn": "manufacture_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "expiry_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "c1c3b00f-02d1-408c-9b60-946e9da6f208",
+            "sourceColumn": "expiry_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "shelf_life_days",
+            "dataType": "int64",
+            "lineageTag": "909a8af0-1300-42a6-be2a-0496e4624440",
+            "sourceColumn": "shelf_life_days",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "expiry_status",
+            "dataType": "string",
+            "lineageTag": "4cfa93c4-0836-4d66-a819-8c69c79b48a5",
+            "sourceColumn": "expiry_status",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "c1949dd4-fe54-4357-9dd4-1ea7c934f444",
+        "partitions": [
+          {
+            "name": "dim_batch_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Tbl = Source{[Schema=\"dw\",Item=\"dim_batch\"]}[Data]",
+                "in",
+                "    Tbl"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_sales_transaction",
+        "columns": [
+          {
+            "name": "date_dim_id",
+            "dataType": "string",
+            "lineageTag": "72f62d82-a09b-410e-b8a3-1a118a894d6c",
+            "sourceColumn": "date_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "time_dim_id",
+            "dataType": "string",
+            "lineageTag": "8555940c-e41c-438e-b5f3-d19d53c439d3",
+            "sourceColumn": "time_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "store_dim_id",
+            "dataType": "int64",
+            "lineageTag": "09f18053-786d-42e3-afc0-c3aaa9bc1bea",
+            "sourceColumn": "store_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_dim_id",
+            "dataType": "int64",
+            "lineageTag": "35345095-2d79-4af0-8ac7-e97595efbdb7",
+            "sourceColumn": "customer_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_dim_id",
+            "dataType": "int64",
+            "lineageTag": "8c55c6bc-df40-4d47-873f-8678bde1acdf",
+            "sourceColumn": "product_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "promotion_dim_id",
+            "dataType": "int64",
+            "lineageTag": "0a9df134-8d81-4dd2-ac51-6d95accf8bc9",
+            "sourceColumn": "promotion_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "sales_order_id",
+            "dataType": "string",
+            "lineageTag": "ebee62db-61f0-46a6-aa94-a9ee21bf7ae9",
+            "sourceColumn": "sales_order_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "channel",
+            "dataType": "string",
+            "lineageTag": "88bbccf0-9242-4df6-98b5-8085c61a8e74",
+            "sourceColumn": "channel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "quantity",
+            "dataType": "double",
+            "lineageTag": "05716df3-6ef5-4695-ae40-df116edba454",
+            "sourceColumn": "quantity",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "unit_price",
+            "dataType": "double",
+            "lineageTag": "90e37c4e-499f-43ea-b005-ad9d912ed1d4",
+            "sourceColumn": "unit_price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "discount_amount",
+            "dataType": "double",
+            "lineageTag": "eb994cdb-af47-4aca-ac99-12d8baef3b73",
+            "sourceColumn": "discount_amount",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "line_total_amount",
+            "dataType": "double",
+            "lineageTag": "d9f83ba0-756f-433c-bea8-94718d1bdee0",
+            "sourceColumn": "line_total_amount",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "line_cost_amount",
+            "dataType": "double",
+            "lineageTag": "1660ebae-afcc-4816-a1e7-2d4c08969e41",
+            "sourceColumn": "line_cost_amount",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "line_gross_profit",
+            "dataType": "double",
+            "lineageTag": "1fab06b9-0eb0-4f44-bbaa-da088f01290a",
+            "sourceColumn": "line_gross_profit",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "is_cancelled",
+            "dataType": "int64",
+            "lineageTag": "9fdbc046-f193-4f27-a9db-89bd8e422009",
+            "sourceColumn": "is_cancelled",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "is_win_member",
+            "dataType": "int64",
+            "lineageTag": "e04c4cc1-c95f-434e-918f-4d5ab1fcaf22",
+            "sourceColumn": "is_win_member",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "eeb01755-1cd6-43b0-a788-b9decbe0b5ce",
+        "measures": [
+          {
+            "name": "Doanh thu thuần",
+            "expression": "CALCULATE(SUM('fact_sales_transaction'[line_total_amount]), 'fact_sales_transaction'[is_cancelled] = 0)",
+            "formatString": "#,0\" ₫\"",
+            "lineageTag": "a7444797-2db7-4c98-b41f-e00be3cee361"
+          },
+          {
+            "name": "Số đơn hoàn tất",
+            "expression": "CALCULATE(DISTINCTCOUNT('fact_sales_transaction'[sales_order_id]), 'fact_sales_transaction'[is_cancelled] = 0)",
+            "formatString": "#,0",
+            "lineageTag": "26f44128-4de3-4718-98a6-74f84bb584dd"
+          },
+          {
+            "name": "Số lượng hàng bán",
+            "expression": "CALCULATE(SUM('fact_sales_transaction'[quantity]), 'fact_sales_transaction'[is_cancelled] = 0)",
+            "formatString": "#,0",
+            "lineageTag": "f8483387-dd60-4da9-b0d8-8dea436973ca"
+          },
+          {
+            "name": "Giá trị TB đơn (AOV)",
+            "expression": "DIVIDE([Doanh thu thuần], [Số đơn hoàn tất], 0)",
+            "formatString": "#,0\" ₫\"",
+            "lineageTag": "29f2dd69-e066-4e92-9dd4-f5a9884d8b34"
+          },
+          {
+            "name": "Lợi nhuận gộp",
+            "expression": "CALCULATE(SUM('fact_sales_transaction'[line_gross_profit]), 'fact_sales_transaction'[is_cancelled] = 0)",
+            "formatString": "#,0\" ₫\"",
+            "lineageTag": "a53948b7-6f17-4a61-9c83-e7fee4722ebd"
+          },
+          {
+            "name": "Tiền giảm giá",
+            "expression": "CALCULATE(SUM('fact_sales_transaction'[discount_amount]), 'fact_sales_transaction'[is_cancelled] = 0)",
+            "formatString": "#,0\" ₫\"",
+            "lineageTag": "61919fe8-4f0e-4f57-8272-d83c396f5cb8"
+          },
+          {
+            "name": "Tỷ suất LN gộp",
+            "expression": "DIVIDE([Lợi nhuận gộp], [Doanh thu thuần], 0)",
+            "formatString": "0.00%",
+            "lineageTag": "837777a8-3ebf-4ab0-98b6-42bf6fd312ac"
+          },
+          {
+            "name": "Số SKU phát sinh",
+            "expression": "CALCULATE(DISTINCTCOUNT('fact_sales_transaction'[product_dim_id]), 'fact_sales_transaction'[is_cancelled] = 0)",
+            "formatString": "#,0",
+            "lineageTag": "70329127-9b4e-48b4-8fd5-3fa6ba003db7"
+          },
+          {
+            "name": "Hạng SP trong Ngành",
+            "expression": "IF(ISINSCOPE('dim_product'[product_name]), RANKX(ALLSELECTED('dim_product'[product_name]), [Doanh thu thuần], , DESC, Dense))",
+            "formatString": "#,0",
+            "lineageTag": "b34f441e-f9a0-4827-87a7-789f7a47b307"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_sales_transaction_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Tbl = Source{[Schema=\"dw\",Item=\"fact_sales_transaction\"]}[Data]",
+                "in",
+                "    Tbl"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_retail_daily",
+        "columns": [
+          {
+            "name": "date_dim_id",
+            "dataType": "string",
+            "lineageTag": "2962f735-a105-465d-854d-2bd0528ce150",
+            "sourceColumn": "date_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "store_dim_id",
+            "dataType": "int64",
+            "lineageTag": "daa1f780-3929-44a0-bbcf-464fcf153ac1",
+            "sourceColumn": "store_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_orders_daily",
+            "dataType": "int64",
+            "lineageTag": "c30b2b88-9494-41e0-8a2a-833144e2a2f9",
+            "sourceColumn": "total_orders_daily",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "total_revenue_daily",
+            "dataType": "double",
+            "lineageTag": "17a9ac87-9fb3-42b1-8f34-40628c3ac668",
+            "sourceColumn": "total_revenue_daily",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "total_discount_daily",
+            "dataType": "double",
+            "lineageTag": "cc86a8f4-ada8-45ea-b265-b3faeea4f3dc",
+            "sourceColumn": "total_discount_daily",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "total_profit_daily",
+            "dataType": "double",
+            "lineageTag": "22245d63-f16b-4834-9ecd-1fec4192e257",
+            "sourceColumn": "total_profit_daily",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "total_customers_daily",
+            "dataType": "int64",
+            "lineageTag": "f2a9c7ac-b37c-4084-8ef5-375e96c3ec5a",
+            "sourceColumn": "total_customers_daily",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "win_member_orders_daily",
+            "dataType": "int64",
+            "lineageTag": "165e6744-b693-456c-87d2-10bc0433e9a1",
+            "sourceColumn": "win_member_orders_daily",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "cancelled_orders_daily",
+            "dataType": "int64",
+            "lineageTag": "962a3a01-d638-4c71-978c-fac941e3c49f",
+            "sourceColumn": "cancelled_orders_daily",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "avg_order_value_daily",
+            "dataType": "double",
+            "lineageTag": "476c14c7-9263-4e6d-817f-22951fc1e670",
+            "sourceColumn": "avg_order_value_daily",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "028c237e-7d3a-48c8-ab24-a29b5329336b",
+        "partitions": [
+          {
+            "name": "fact_retail_daily_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Base = Source{[Schema=\"dw\",Item=\"fact_retail_daily\"]}[Data],",
+                "    Selected = Table.SelectColumns(Base, {\"date_dim_id\",\"store_dim_id\",\"total_orders_daily\",\"total_revenue_daily\",\"total_discount_daily\",\"total_profit_daily\",\"total_customers_daily\",\"win_member_orders_daily\",\"cancelled_orders_daily\",\"avg_order_value_daily\"})",
+                "in",
+                "    Selected"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_goods_receipt_line",
+        "columns": [
+          {
+            "name": "receipt_date_dim_id",
+            "dataType": "string",
+            "lineageTag": "2dad02c3-e57b-45df-9b46-ffaf907b3764",
+            "sourceColumn": "receipt_date_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "order_date_dim_id",
+            "dataType": "string",
+            "lineageTag": "e335c066-71dc-441e-8e13-6ec2323461e3",
+            "sourceColumn": "order_date_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "expected_delivery_date_dim_id",
+            "dataType": "string",
+            "lineageTag": "12b2972c-2644-4f2a-a5c1-9a56a580aac2",
+            "sourceColumn": "expected_delivery_date_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "receipt_time_dim_id",
+            "dataType": "string",
+            "lineageTag": "9617d4bb-29aa-41d7-b0cc-865f20076c0c",
+            "sourceColumn": "receipt_time_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_dim_id",
+            "dataType": "int64",
+            "lineageTag": "c55097d2-dba7-40ed-9816-e627ce0a9bf3",
+            "sourceColumn": "product_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "supplier_dim_id",
+            "dataType": "int64",
+            "lineageTag": "9b0a30ef-e890-4aaa-8781-a11d31252558",
+            "sourceColumn": "supplier_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "warehouse_dim_id",
+            "dataType": "int64",
+            "lineageTag": "8273e640-2de3-4802-b54d-08a29683a60b",
+            "sourceColumn": "warehouse_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "batch_dim_id",
+            "dataType": "int64",
+            "lineageTag": "272f3a8d-49ce-48e7-99ac-879791823484",
+            "sourceColumn": "batch_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "receipt_item_id",
+            "dataType": "int64",
+            "lineageTag": "0bf1e2db-44b1-464c-90a5-b802a16a53ae",
+            "sourceColumn": "receipt_item_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "receipt_number",
+            "dataType": "string",
+            "lineageTag": "42bc585a-2064-4f25-b901-72d93b1e5cd8",
+            "sourceColumn": "receipt_number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "po_number",
+            "dataType": "string",
+            "lineageTag": "83c9be63-cfcb-47f5-a0ee-28c5ac3dca18",
+            "sourceColumn": "po_number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "po_item_id",
+            "dataType": "int64",
+            "lineageTag": "cbaf88ea-a167-461c-9aba-befd7ea75354",
+            "sourceColumn": "po_item_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "receipt_status",
+            "dataType": "string",
+            "lineageTag": "ba68634f-8519-45f2-a257-4b7e2589f0ed",
+            "sourceColumn": "receipt_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "received_qty",
+            "dataType": "double",
+            "lineageTag": "5721d142-44d6-4bc3-9068-b87d0a1281a7",
+            "sourceColumn": "received_qty",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "accepted_qty",
+            "dataType": "double",
+            "lineageTag": "87f74fcf-ae0b-49aa-ad8b-d675aacd6c5c",
+            "sourceColumn": "accepted_qty",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "rejected_qty",
+            "dataType": "double",
+            "lineageTag": "3367259e-7dad-4097-a411-c5ff6415eb85",
+            "sourceColumn": "rejected_qty",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "unit_cost",
+            "dataType": "double",
+            "lineageTag": "e6595044-9027-4793-95d9-a5efa57229a9",
+            "sourceColumn": "unit_cost",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "received_amount",
+            "dataType": "double",
+            "lineageTag": "c64a3cc5-25e6-4981-8466-a0643397b7ca",
+            "sourceColumn": "received_amount",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "receipt_line_count",
+            "dataType": "int64",
+            "lineageTag": "fd15dd24-3026-444c-8295-47dfefefd97e",
+            "sourceColumn": "receipt_line_count",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "14e579ae-1c80-414e-9b37-78d07e67531b",
+        "measures": [
+          {
+            "name": "Số lượng đã nhận",
+            "expression": "SUM('fact_goods_receipt_line'[received_qty])",
+            "formatString": "#,0",
+            "lineageTag": "0fd276ad-6ab6-4f30-93a0-d8544130a01d"
+          },
+          {
+            "name": "Số lượng chấp nhận",
+            "expression": "SUM('fact_goods_receipt_line'[accepted_qty])",
+            "formatString": "#,0",
+            "lineageTag": "d261c25a-4502-41a2-aed8-cdfe981260f8"
+          },
+          {
+            "name": "Số lượng bị từ chối",
+            "expression": "SUM('fact_goods_receipt_line'[rejected_qty])",
+            "formatString": "#,0",
+            "lineageTag": "90ffbedb-9539-44b4-ac8e-9759290f597c"
+          },
+          {
+            "name": "Giá trị hàng nhận",
+            "expression": "SUM('fact_goods_receipt_line'[received_amount])",
+            "formatString": "#,0\" ₫\"",
+            "lineageTag": "f2cf8dd2-a8e0-4c85-aa2f-80d56f0e764f"
+          },
+          {
+            "name": "Tỷ lệ hàng bị từ chối",
+            "expression": "DIVIDE([Số lượng bị từ chối], [Số lượng đã nhận], 0)",
+            "formatString": "0.00%",
+            "lineageTag": "bd39357e-db57-4df0-a9fe-6250ddb2f75c"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_goods_receipt_line_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Tbl = Source{[Schema=\"dw\",Item=\"fact_goods_receipt_line\"]}[Data]",
+                "in",
+                "    Tbl"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_inventory_daily_snapshot",
+        "columns": [
+          {
+            "name": "snapshot_date_dim_id",
+            "dataType": "string",
+            "lineageTag": "724822c0-5022-42ec-80cf-f8dc61fe87b4",
+            "sourceColumn": "snapshot_date_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_dim_id",
+            "dataType": "int64",
+            "lineageTag": "8becba99-1418-481b-b52c-5a6af59a7859",
+            "sourceColumn": "product_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "warehouse_dim_id",
+            "dataType": "int64",
+            "lineageTag": "ecce043a-358c-401e-9e5a-5ed3c3a3e9b7",
+            "sourceColumn": "warehouse_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "batch_dim_id",
+            "dataType": "int64",
+            "lineageTag": "2d2c80fb-6bb7-4a25-9e64-04de12616b14",
+            "sourceColumn": "batch_dim_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "batch_no_raw",
+            "dataType": "string",
+            "lineageTag": "c3e611d0-1372-4d30-8549-f145caffddd4",
+            "sourceColumn": "batch_no_raw",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "on_hand_qty",
+            "dataType": "double",
+            "lineageTag": "f30b2681-30e1-406f-9156-145682178fde",
+            "sourceColumn": "on_hand_qty",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "reserved_qty",
+            "dataType": "double",
+            "lineageTag": "640551d8-4e0b-4ced-afd0-e37d6c991571",
+            "sourceColumn": "reserved_qty",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "available_qty",
+            "dataType": "double",
+            "lineageTag": "c41c2770-0dd5-4a38-8ffd-5a7497093edb",
+            "sourceColumn": "available_qty",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "reorder_point",
+            "dataType": "double",
+            "lineageTag": "ea424e4f-eeb4-4fe8-8800-b85ff7342030",
+            "sourceColumn": "reorder_point",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "unit_cost",
+            "dataType": "double",
+            "lineageTag": "87a1dfc8-d254-47ca-81f0-088e5eb13121",
+            "sourceColumn": "unit_cost",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "inventory_value",
+            "dataType": "double",
+            "lineageTag": "351d8ba3-54ca-458f-8450-05f4a20d4bc1",
+            "sourceColumn": "inventory_value",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "below_reorder_flag",
+            "dataType": "int64",
+            "lineageTag": "01219855-d6dc-435b-91b1-96e891c7c903",
+            "sourceColumn": "below_reorder_flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "snapshot_count",
+            "dataType": "int64",
+            "lineageTag": "e8a0fde5-a915-4700-a2ad-ee058f85d249",
+            "sourceColumn": "snapshot_count",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "0227db62-fb80-42b7-ac45-fc736f64812b",
+        "measures": [
+          {
+            "name": "Số lô chạm mức đặt bổ sung",
+            "expression": "SUM('fact_inventory_daily_snapshot'[below_reorder_flag])",
+            "formatString": "#,0",
+            "lineageTag": "6d1a887f-f2f5-4c37-b630-e5e078b2ab6f"
+          },
+          {
+            "name": "Tổng lượng tồn khả dụng",
+            "expression": "SUM('fact_inventory_daily_snapshot'[available_qty])",
+            "formatString": "#,0",
+            "lineageTag": "e6190ccd-4653-4d68-a22f-bbec5ecee3b5"
+          },
+          {
+            "name": "Tổng lượng tồn thực tế",
+            "expression": "SUM('fact_inventory_daily_snapshot'[on_hand_qty])",
+            "formatString": "#,0",
+            "lineageTag": "b0d4cc7d-f52b-4c65-b6ce-069097f10dd5"
+          },
+          {
+            "name": "Tổng lượng đặt giữ",
+            "expression": "SUM('fact_inventory_daily_snapshot'[reserved_qty])",
+            "formatString": "#,0",
+            "lineageTag": "b5cea3ca-d70a-429b-b374-70a234d96a17"
+          },
+          {
+            "name": "Tổng mức đặt lại",
+            "expression": "SUM('fact_inventory_daily_snapshot'[reorder_point])",
+            "formatString": "#,0",
+            "lineageTag": "c455bee3-bc6b-4817-96ad-77c6577b9d95"
+          },
+          {
+            "name": "Độ hụt ngưỡng",
+            "expression": "SUMX(FILTER('fact_inventory_daily_snapshot', 'fact_inventory_daily_snapshot'[below_reorder_flag] = 1), 'fact_inventory_daily_snapshot'[reorder_point] - 'fact_inventory_daily_snapshot'[available_qty])",
+            "formatString": "#,0",
+            "lineageTag": "1ed73556-ee21-4453-ac80-2bd9edbb2819"
+          },
+          {
+            "name": "Giá trị hàng lưu kho",
+            "expression": "SUM('fact_inventory_daily_snapshot'[inventory_value])",
+            "formatString": "#,0\" ₫\"",
+            "lineageTag": "cb3f2376-2fa2-4605-a2f8-b0acf68dd11c"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_inventory_daily_snapshot_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"127.0.0.1:5432\", \"wincommerce_dw\"),",
+                "    Tbl = Source{[Schema=\"dw\",Item=\"fact_inventory_daily_snapshot\"]}[Data]",
+                "in",
+                "    Tbl"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

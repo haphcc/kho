@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "WinCommerce_C12"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8d1303bd-8cb3-45cf-b597-844704a79bf8"
+  }
+}

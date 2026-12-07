@@ -1,0 +1,14 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "page01_sales_overview",
+    "page02_top_products",
+    "page03_inventory_alert",
+    "page04_supplier_receipt",
+    "page05_olap_rollup",
+    "page06_olap_drilldown",
+    "page07_olap_slice_2026",
+    "page08_olap_dice"
+  ],
+  "activePageName": "page03_inventory_alert"
+}

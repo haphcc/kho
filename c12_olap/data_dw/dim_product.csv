@@ -1,0 +1,801 @@
+﻿product_dim_id,product_id,sku,product_name,brand,category_id,unit,status,category_name,industry_group,category_level
+1,1,SKU-000001,Dove Sữa tươi 330ml,Dove,52,Bó,ACTIVE,Sữa tươi,Sữa và sản phẩm từ sữa,2
+2,2,SKU-000002,Masan Muối - Tiêu 330ml,Masan,127,Chai,ACTIVE,Muối - Tiêu,Gia vị,2
+3,3,SKU-000003,Diana Sữa bột trẻ em 250ml,Diana,106,Kg,ACTIVE,Sữa bột trẻ em,Mẹ và bé,2
+4,4,SKU-000004,Kinh Đô Trà - Cà phê pha phin 1kg,Kinh Đô,51,Vỉ,INACTIVE,Trà - Cà phê pha phin,Đồ uống,2
+5,5,SKU-000005,Sunlight Bình sữa - Núm ty Loại 1,Sunlight,109,Chai,ACTIVE,Bình sữa - Núm ty,Mẹ và bé,2
+6,6,SKU-000006,Bibica Mứt - Kẹo trái cây Gói 100g,Bibica,69,Gói,ACTIVE,Mứt - Kẹo trái cây,Bánh kẹo,2
+7,7,SKU-000007,Chinsu Salad trộn sẵn 1L,Chinsu,29,Thùng,ACTIVE,Salad trộn sẵn,Rau củ quả,2
+8,8,SKU-000008,Cầu Tre Rau củ hữu cơ 1kg,Cầu Tre,22,Kg,ACTIVE,Rau củ hữu cơ,Thực phẩm tươi sống,2
+9,9,SKU-000009,Hảo Hảo Dầu gội trẻ em Gia đình,Hảo Hảo,108,Lốc,ACTIVE,Dầu gội trẻ em,Mẹ và bé,2
+10,10,SKU-000010,Pepsi Nấm tươi Túi 5kg,Pepsi,31,Kg,ACTIVE,Nấm tươi,Rau củ quả,2
+11,11,SKU-000011,Sunlight Bánh quy 1kg,Sunlight,61,Kg,ACTIVE,Bánh quy,Bánh kẹo,2
+12,12,SKU-000012,Trung Nguyên Khăn giấy 500g,Trung Nguyên,81,Chai 1L,ACTIVE,Khăn giấy,Chăm sóc cá nhân,2
+13,13,SKU-000013,Aquafina Bánh gạo 500g,Aquafina,66,Lon,ACTIVE,Bánh gạo,Bánh kẹo,2
+14,14,SKU-000014,Knorr Tương ớt - Tương cà 330ml,Knorr,128,Vỉ,ACTIVE,Tương ớt - Tương cà,Gia vị,2
+15,15,SKU-000015,Kinh Đô Kem đánh răng 500g,Kinh Đô,72,Lốc,ACTIVE,Kem đánh răng,Hóa mỹ phẩm,2
+16,16,SKU-000016,Pampers Rượu ngoại 1kg,Pampers,146,Vỉ,ACTIVE,Rượu ngoại,Đồ uống có cồn,2
+17,17,SKU-000017,Kotex Ly - Chén - Đĩa Loại 1,Kotex,89,Chai,ACTIVE,Ly - Chén - Đĩa,Đồ gia dụng,2
+18,18,SKU-000018,Vifon Há cảo - Sủi cảo Cao cấp,Vifon,122,Kg,INACTIVE,Há cảo - Sủi cảo,Đông lạnh,2
+19,19,SKU-000019,Meat Deli Trái cây nội địa Hộp 6 cái,Meat Deli,27,Vỉ,ACTIVE,Trái cây nội địa,Rau củ quả,2
+20,20,SKU-000020,Vissan Nước tương 1kg,Vissan,125,Kg,ACTIVE,Nước tương,Gia vị,2
+21,21,SKU-000021,Lavie Nước suối - Nước khoáng 1L,Lavie,44,Hộp,ACTIVE,Nước suối - Nước khoáng,Đồ uống,2
+22,22,SKU-000022,Cầu Tre Sữa tắm 330ml,Cầu Tre,71,Kg,ACTIVE,Sữa tắm,Hóa mỹ phẩm,2
+23,23,SKU-000023,Lifebuoy Sữa tươi Gói 100g,Lifebuoy,52,Túi,ACTIVE,Sữa tươi,Sữa và sản phẩm từ sữa,2
+24,24,SKU-000024,Coca-Cola Nước suối - Nước khoáng 250ml,Coca-Cola,44,Hộp,ACTIVE,Nước suối - Nước khoáng,Đồ uống,2
+25,25,SKU-000025,Chinsu Rau lá 330ml,Chinsu,25,Chai,ACTIVE,Rau lá,Rau củ quả,2
+26,26,SKU-000026,Nutifood Dung dịch vệ sinh 500g,Nutifood,83,Túi,ACTIVE,Dung dịch vệ sinh,Chăm sóc cá nhân,2
+27,27,SKU-000027,Acecook Dầu gội trẻ em Gia đình,Acecook,108,Túi,ACTIVE,Dầu gội trẻ em,Mẹ và bé,2
+28,28,SKU-000028,Highlands Dao - Kéo Cao cấp,Highlands,90,Túi,ACTIVE,Dao - Kéo,Đồ gia dụng,2
+29,29,SKU-000029,Vifon Kẹo cao su Cao cấp,Vifon,67,Chai 1L,INACTIVE,Kẹo cao su,Bánh kẹo,2
+30,30,SKU-000030,Vinamilk Khăn giấy Gia đình,Vinamilk,81,Gói,ACTIVE,Khăn giấy,Chăm sóc cá nhân,2
+31,31,SKU-000031,Lavie Mứt - Kẹo trái cây Loại 1,Lavie,69,Vỉ,ACTIVE,Mứt - Kẹo trái cây,Bánh kẹo,2
+32,32,SKU-000032,WinEco Bỉm tã trẻ em 330ml,WinEco,107,Lon,ACTIVE,Bỉm tã trẻ em,Mẹ và bé,2
+33,33,SKU-000033,WinEco Nước xả vải Gia đình,WinEco,100,Bó,ACTIVE,Nước xả vải,Vệ sinh nhà cửa,2
+34,34,SKU-000034,Lifebuoy Củ quả Gia đình,Lifebuoy,26,Gói,ACTIVE,Củ quả,Rau củ quả,2
+35,35,SKU-000035,Meat Deli Mỹ phẩm trang điểm Túi 5kg,Meat Deli,74,Lốc,ACTIVE,Mỹ phẩm trang điểm,Hóa mỹ phẩm,2
+36,36,SKU-000036,Comfort Nước tăng lực Túi 5kg,Comfort,49,Gói,ACTIVE,Nước tăng lực,Đồ uống,2
+37,37,SKU-000037,Unilever Sữa tươi 250ml,Unilever,52,Gói,ACTIVE,Sữa tươi,Sữa và sản phẩm từ sữa,2
+38,38,SKU-000038,P/S Rượu trắng 330ml,P/S,145,Bó,ACTIVE,Rượu trắng,Đồ uống có cồn,2
+39,39,SKU-000039,Highlands Combo bia thùng 500g,Highlands,150,Chai 1L,ACTIVE,Combo bia thùng,Đồ uống có cồn,2
+40,40,SKU-000040,Unilever Miến - Nui 1L,Unilever,39,Chai,ACTIVE,Miến - Nui,Thực phẩm khô,2
+41,41,SKU-000041,Kotex Đồ ăn dặm Loại 1,Kotex,110,Túi,ACTIVE,Đồ ăn dặm,Mẹ và bé,2
+42,42,SKU-000042,Comfort Lăn khử mùi Combo 2,Comfort,78,Bó,ACTIVE,Lăn khử mùi,Hóa mỹ phẩm,2
+43,43,SKU-000043,Huggies Sổ tay - Vở Combo 2,Huggies,134,Lốc,ACTIVE,Sổ tay - Vở,Văn phòng phẩm,2
+44,44,SKU-000044,Ajinomoto Nước hoa Túi 5kg,Ajinomoto,73,Túi,ACTIVE,Nước hoa,Hóa mỹ phẩm,2
+45,45,SKU-000045,Sabeco Sữa hạt 330ml,Sabeco,58,Gói,ACTIVE,Sữa hạt,Sữa và sản phẩm từ sữa,2
+46,46,SKU-000046,Lifebuoy Mì - Bún - Phở khô 1L,Lifebuoy,35,Hộp,ACTIVE,Mì - Bún - Phở khô,Thực phẩm khô,2
+47,47,SKU-000047,Pampers Rượu trái cây 1L,Pampers,149,Vỉ,ACTIVE,Rượu trái cây,Đồ uống có cồn,2
+48,48,SKU-000048,Masan Salad trộn sẵn 1L,Masan,29,Chai 1L,ACTIVE,Salad trộn sẵn,Rau củ quả,2
+49,49,SKU-000049,Knorr Túi đựng thực phẩm Loại 1,Knorr,96,Túi,ACTIVE,Túi đựng thực phẩm,Đồ gia dụng,2
+50,50,SKU-000050,Vissan Nước súc miệng 1L,Vissan,77,Hộp,ACTIVE,Nước súc miệng,Hóa mỹ phẩm,2
+51,51,SKU-000051,Trung Nguyên File - Kẹp tài liệu 330ml,Trung Nguyên,138,Túi,ACTIVE,File - Kẹp tài liệu,Văn phòng phẩm,2
+52,52,SKU-000052,Lavie Bia không cồn 330ml,Lavie,147,Chai 1L,DISCONTINUED,Bia không cồn,Đồ uống có cồn,2
+53,53,SKU-000053,OMO Dụng cụ học sinh Hộp 6 cái,OMO,136,Chai,ACTIVE,Dụng cụ học sinh,Văn phòng phẩm,2
+54,54,SKU-000054,Lavie Sữa trái cây Túi 5kg,Lavie,50,Lon,ACTIVE,Sữa trái cây,Đồ uống,2
+55,55,SKU-000055,Highlands Kem dưỡng da Cao cấp,Highlands,75,Thùng,INACTIVE,Kem dưỡng da,Hóa mỹ phẩm,2
+56,56,SKU-000056,Highlands Kem đánh răng Gói 100g,Highlands,72,Thùng,ACTIVE,Kem đánh răng,Hóa mỹ phẩm,2
+57,57,SKU-000057,Bibica Bánh gạo Cao cấp,Bibica,66,Thùng,ACTIVE,Bánh gạo,Bánh kẹo,2
+58,58,SKU-000058,Trung Nguyên Dung dịch vệ sinh Hộp 6 cái,Trung Nguyên,83,Lon,ACTIVE,Dung dịch vệ sinh,Chăm sóc cá nhân,2
+59,59,SKU-000059,Sabeco Gia vị nấu lẩu 1L,Sabeco,131,Chai,ACTIVE,Gia vị nấu lẩu,Gia vị,2
+60,60,SKU-000060,WinEco Bàn chải đánh răng Túi 5kg,WinEco,82,Vỉ,ACTIVE,Bàn chải đánh răng,Chăm sóc cá nhân,2
+61,61,SKU-000061,Pepsi Xịt phòng 330ml,Pepsi,104,Kg,ACTIVE,Xịt phòng,Vệ sinh nhà cửa,2
+62,62,SKU-000062,P/S File - Kẹp tài liệu 500g,P/S,138,Kg,ACTIVE,File - Kẹp tài liệu,Văn phòng phẩm,2
+63,63,SKU-000063,Aquafina Đồ ăn dặm 330ml,Aquafina,110,Hộp,ACTIVE,Đồ ăn dặm,Mẹ và bé,2
+64,64,SKU-000064,Diana Rau củ đông lạnh Loại 1,Diana,30,Kg,ACTIVE,Rau củ đông lạnh,Rau củ quả,2
+65,65,SKU-000065,Meat Deli Ngũ cốc - Yến mạch Loại 1,Meat Deli,37,Lon,ACTIVE,Ngũ cốc - Yến mạch,Thực phẩm khô,2
+66,66,SKU-000066,Bibica Sữa tắm Hộp 6 cái,Bibica,71,Lốc,ACTIVE,Sữa tắm,Hóa mỹ phẩm,2
+67,67,SKU-000067,Nutifood Nước xả vải Cao cấp,Nutifood,100,Vỉ,ACTIVE,Nước xả vải,Vệ sinh nhà cửa,2
+68,68,SKU-000068,Highlands Hải sản đông lạnh 500g,Highlands,116,Kg,INACTIVE,Hải sản đông lạnh,Đông lạnh,2
+69,69,SKU-000069,Dove Sữa bột trẻ em Loại 1,Dove,106,Kg,ACTIVE,Sữa bột trẻ em,Mẹ và bé,2
+70,70,SKU-000070,P/S Rau củ đông lạnh Gia đình,P/S,119,Túi,ACTIVE,Rau củ đông lạnh,Đông lạnh,2
+71,71,SKU-000071,Kinh Đô Dầu gội trẻ em 1L,Kinh Đô,108,Lốc,ACTIVE,Dầu gội trẻ em,Mẹ và bé,2
+72,72,SKU-000072,Bibica Sữa organic Loại 1,Bibica,60,Chai,ACTIVE,Sữa organic,Sữa và sản phẩm từ sữa,2
+73,73,SKU-000073,Habeco Nấm các loại 500g,Habeco,24,Hộp,ACTIVE,Nấm các loại,Thực phẩm tươi sống,2
+74,74,SKU-000074,Bibica Nước ép trái cây Hộp 6 cái,Bibica,45,Gói,ACTIVE,Nước ép trái cây,Đồ uống,2
+75,75,SKU-000075,Omachi Hộp đựng thực phẩm Loại 1,Omachi,91,Túi,DISCONTINUED,Hộp đựng thực phẩm,Đồ gia dụng,2
+76,76,SKU-000076,Acecook Sữa tắm Gia đình,Acecook,71,Lon,ACTIVE,Sữa tắm,Hóa mỹ phẩm,2
+77,77,SKU-000077,WinEco Sữa tươi Gói 100g,WinEco,52,Lon,ACTIVE,Sữa tươi,Sữa và sản phẩm từ sữa,2
+78,78,SKU-000078,Coca-Cola Rượu trái cây 330ml,Coca-Cola,149,Túi,ACTIVE,Rượu trái cây,Đồ uống có cồn,2
+79,79,SKU-000079,Huggies Túi rác Combo 2,Huggies,101,Túi,ACTIVE,Túi rác,Vệ sinh nhà cửa,2
+80,80,SKU-000080,Kotex Đồ chơi trẻ em Túi 5kg,Kotex,113,Túi,ACTIVE,Đồ chơi trẻ em,Mẹ và bé,2
+81,81,SKU-000081,Nutifood Túi đựng thực phẩm 1kg,Nutifood,96,Túi,ACTIVE,Túi đựng thực phẩm,Đồ gia dụng,2
+82,82,SKU-000082,Pepsi Hải sản tươi Túi 5kg,Pepsi,19,Thùng,ACTIVE,Hải sản tươi,Thực phẩm tươi sống,2
+83,83,SKU-000083,Pampers Miến - Nui 330ml,Pampers,39,Lốc,ACTIVE,Miến - Nui,Thực phẩm khô,2
+84,84,SKU-000084,Vifon Xe đẩy - Địu 500g,Vifon,111,Kg,ACTIVE,Xe đẩy - Địu,Mẹ và bé,2
+85,85,SKU-000085,Vissan Khăn giấy Túi 5kg,Vissan,81,Kg,ACTIVE,Khăn giấy,Chăm sóc cá nhân,2
+86,86,SKU-000086,Habeco Bình sữa - Núm ty Loại 1,Habeco,109,Thùng,DISCONTINUED,Bình sữa - Núm ty,Mẹ và bé,2
+87,87,SKU-000087,Masan Dụng cụ học sinh Gia đình,Masan,136,Túi,ACTIVE,Dụng cụ học sinh,Văn phòng phẩm,2
+88,88,SKU-000088,Lavie Khẩu trang 500g,Lavie,84,Túi,ACTIVE,Khẩu trang,Chăm sóc cá nhân,2
+89,89,SKU-000089,Ajinomoto Bia lon Combo 2,Ajinomoto,142,Vỉ,ACTIVE,Bia lon,Đồ uống có cồn,2
+90,90,SKU-000090,Unilever Đậu hũ - Chả 250ml,Unilever,21,Vỉ,ACTIVE,Đậu hũ - Chả,Thực phẩm tươi sống,2
+91,91,SKU-000091,Acecook Gia vị nấu lẩu 250ml,Acecook,131,Bó,ACTIVE,Gia vị nấu lẩu,Gia vị,2
+92,92,SKU-000092,TH True Milk Băng keo - Hồ dán Cao cấp,TH True Milk,137,Chai 1L,ACTIVE,Băng keo - Hồ dán,Văn phòng phẩm,2
+93,93,SKU-000093,P/S Túi rác Túi 5kg,P/S,101,Kg,ACTIVE,Túi rác,Vệ sinh nhà cửa,2
+94,94,SKU-000094,Kotex Rau củ đông lạnh Hộp 6 cái,Kotex,30,Bó,ACTIVE,Rau củ đông lạnh,Rau củ quả,2
+95,95,SKU-000095,Nestlé Mì - Bún - Phở khô Túi 5kg,Nestlé,35,Lốc,ACTIVE,Mì - Bún - Phở khô,Thực phẩm khô,2
+96,96,SKU-000096,Masan Trái cây nội địa Hộp 6 cái,Masan,27,Bó,ACTIVE,Trái cây nội địa,Rau củ quả,2
+97,97,SKU-000097,Lavie Muối - Tiêu Gói 100g,Lavie,127,Túi,ACTIVE,Muối - Tiêu,Gia vị,2
+98,98,SKU-000098,Nam Ngư Chăm sóc tóc Gói 100g,Nam Ngư,87,Lốc,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+99,99,SKU-000099,Omachi Túi đựng thực phẩm Hộp 6 cái,Omachi,96,Vỉ,ACTIVE,Túi đựng thực phẩm,Đồ gia dụng,2
+100,100,SKU-000100,Habeco Xe đẩy - Địu 1L,Habeco,111,Kg,ACTIVE,Xe đẩy - Địu,Mẹ và bé,2
+101,101,SKU-000101,Sunlight Nước ngọt Túi 5kg,Sunlight,43,Lon,ACTIVE,Nước ngọt,Đồ uống,2
+102,102,SKU-000102,Lifebuoy Bột nêm - Hạt nêm Cao cấp,Lifebuoy,129,Chai 1L,ACTIVE,Bột nêm - Hạt nêm,Gia vị,2
+103,103,SKU-000103,Chinsu Đồ dùng nhà bếp Loại 1,Chinsu,93,Kg,ACTIVE,Đồ dùng nhà bếp,Đồ gia dụng,2
+104,104,SKU-000104,Diana Chăm sóc tóc Loại 1,Diana,87,Vỉ,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+105,105,SKU-000105,TH True Milk Rượu trái cây Túi 5kg,TH True Milk,149,Chai 1L,ACTIVE,Rượu trái cây,Đồ uống có cồn,2
+106,106,SKU-000106,Coca-Cola Băng keo - Hồ dán Túi 5kg,Coca-Cola,137,Vỉ,ACTIVE,Băng keo - Hồ dán,Văn phòng phẩm,2
+107,107,SKU-000107,Meat Deli Salad trộn sẵn 250ml,Meat Deli,29,Kg,ACTIVE,Salad trộn sẵn,Rau củ quả,2
+108,108,SKU-000108,Huggies Tương ớt - Tương cà Hộp 6 cái,Huggies,128,Túi,ACTIVE,Tương ớt - Tương cà,Gia vị,2
+109,109,SKU-000109,TH True Milk Nước mắm Hộp 6 cái,TH True Milk,124,Thùng,ACTIVE,Nước mắm,Gia vị,2
+110,110,SKU-000110,OMO Gạo - Nếp Gia đình,OMO,34,Chai 1L,ACTIVE,Gạo - Nếp,Thực phẩm khô,2
+111,111,SKU-000111,Pepsi Bút viết Gia đình,Pepsi,133,Lốc,ACTIVE,Bút viết,Văn phòng phẩm,2
+112,112,SKU-000112,Kotex Xúc xích - Đồ chế biến 1kg,Kotex,118,Kg,ACTIVE,Xúc xích - Đồ chế biến,Đông lạnh,2
+113,113,SKU-000113,Hảo Hảo Bình sữa - Núm ty 1L,Hảo Hảo,109,Hộp,ACTIVE,Bình sữa - Núm ty,Mẹ và bé,2
+114,114,SKU-000114,Nestlé Rau củ đông lạnh 250ml,Nestlé,30,Chai 1L,ACTIVE,Rau củ đông lạnh,Rau củ quả,2
+115,115,SKU-000115,Sabeco Sữa bột Hộp 6 cái,Sabeco,53,Chai,ACTIVE,Sữa bột,Sữa và sản phẩm từ sữa,2
+116,116,SKU-000116,Highlands Rượu vang nổ Hộp 6 cái,Highlands,148,Hộp,ACTIVE,Rượu vang nổ,Đồ uống có cồn,2
+117,117,SKU-000117,Hảo Hảo Bột nêm - Hạt nêm Cao cấp,Hảo Hảo,129,Hộp,ACTIVE,Bột nêm - Hạt nêm,Gia vị,2
+118,118,SKU-000118,Trung Nguyên Sữa tươi 330ml,Trung Nguyên,52,Gói,ACTIVE,Sữa tươi,Sữa và sản phẩm từ sữa,2
+119,119,SKU-000119,TH True Milk Socola Cao cấp,TH True Milk,65,Hộp,ACTIVE,Socola,Bánh kẹo,2
+120,120,SKU-000120,Vissan Rượu trái cây 330ml,Vissan,149,Gói,ACTIVE,Rượu trái cây,Đồ uống có cồn,2
+121,121,SKU-000121,Colgate Dao - Kéo Loại 1,Colgate,90,Chai,ACTIVE,Dao - Kéo,Đồ gia dụng,2
+122,122,SKU-000122,Lavie Dao cạo - Kem cạo Túi 5kg,Lavie,86,Vỉ,ACTIVE,Dao cạo - Kem cạo,Chăm sóc cá nhân,2
+123,123,SKU-000123,Coca-Cola Nước ép trái cây Hộp 6 cái,Coca-Cola,45,Bó,ACTIVE,Nước ép trái cây,Đồ uống,2
+124,124,SKU-000124,Nam Ngư Kem tươi 330ml,Nam Ngư,59,Bó,ACTIVE,Kem tươi,Sữa và sản phẩm từ sữa,2
+125,125,SKU-000125,Aquafina Rong biển - Nấm khô Túi 5kg,Aquafina,41,Chai,ACTIVE,Rong biển - Nấm khô,Thực phẩm khô,2
+126,126,SKU-000126,TH True Milk Kẹo cao su 500g,TH True Milk,67,Thùng,ACTIVE,Kẹo cao su,Bánh kẹo,2
+127,127,SKU-000127,Cầu Tre Sữa tắm 330ml,Cầu Tre,71,Vỉ,ACTIVE,Sữa tắm,Hóa mỹ phẩm,2
+128,128,SKU-000128,Pepsi Trái cây nội địa Cao cấp,Pepsi,27,Lon,DISCONTINUED,Trái cây nội địa,Rau củ quả,2
+129,129,SKU-000129,Kotex Đường - Muối Combo 2,Kotex,42,Chai,ACTIVE,Đường - Muối,Thực phẩm khô,2
+130,130,SKU-000130,Cầu Tre Phô mai Combo 2,Cầu Tre,55,Bó,ACTIVE,Phô mai,Sữa và sản phẩm từ sữa,2
+131,131,SKU-000131,Chinsu Chăm sóc tóc Gia đình,Chinsu,87,Hộp,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+132,132,SKU-000132,Coca-Cola Khăn ướt trẻ em 330ml,Coca-Cola,112,Lon,ACTIVE,Khăn ướt trẻ em,Mẹ và bé,2
+133,133,SKU-000133,OMO Bình giữ nhiệt Combo 2,OMO,92,Kg,ACTIVE,Bình giữ nhiệt,Đồ gia dụng,2
+134,134,SKU-000134,Vifon Dao cạo râu 500g,Vifon,76,Thùng,ACTIVE,Dao cạo râu,Hóa mỹ phẩm,2
+135,135,SKU-000135,Knorr Dụng cụ vệ sinh Cao cấp,Knorr,102,Bó,ACTIVE,Dụng cụ vệ sinh,Vệ sinh nhà cửa,2
+136,136,SKU-000136,Cầu Tre Bánh bông lan Loại 1,Cầu Tre,64,Thùng,ACTIVE,Bánh bông lan,Bánh kẹo,2
+137,137,SKU-000137,Habeco Chăm sóc tóc Combo 2,Habeco,87,Chai,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+138,138,SKU-000138,OMO Túi rác 250ml,OMO,101,Túi,ACTIVE,Túi rác,Vệ sinh nhà cửa,2
+139,139,SKU-000139,Diana Bột nêm - Hạt nêm 330ml,Diana,129,Kg,ACTIVE,Bột nêm - Hạt nêm,Gia vị,2
+140,140,SKU-000140,TH True Milk Nước suối - Nước khoáng Gia đình,TH True Milk,44,Lốc,ACTIVE,Nước suối - Nước khoáng,Đồ uống,2
+141,141,SKU-000141,Cầu Tre File - Kẹp tài liệu 500g,Cầu Tre,138,Hộp,ACTIVE,File - Kẹp tài liệu,Văn phòng phẩm,2
+142,142,SKU-000142,Pampers Sữa đặc Loại 1,Pampers,57,Chai,DISCONTINUED,Sữa đặc,Sữa và sản phẩm từ sữa,2
+143,143,SKU-000143,Ajinomoto Muối - Tiêu 1L,Ajinomoto,127,Gói,ACTIVE,Muối - Tiêu,Gia vị,2
+144,144,SKU-000144,Colgate Nồi - Chảo Gói 100g,Colgate,88,Lốc,ACTIVE,Nồi - Chảo,Đồ gia dụng,2
+145,145,SKU-000145,Ajinomoto Kem chống hăm Loại 1,Ajinomoto,114,Túi,INACTIVE,Kem chống hăm,Mẹ và bé,2
+146,146,SKU-000146,Ajinomoto Túi đựng thực phẩm 1kg,Ajinomoto,96,Gói,DISCONTINUED,Túi đựng thực phẩm,Đồ gia dụng,2
+147,147,SKU-000147,Ajinomoto Băng vệ sinh Loại 1,Ajinomoto,79,Hộp,ACTIVE,Băng vệ sinh,Chăm sóc cá nhân,2
+148,148,SKU-000148,Trung Nguyên Cà phê hòa tan Loại 1,Trung Nguyên,47,Túi,ACTIVE,Cà phê hòa tan,Đồ uống,2
+149,149,SKU-000149,Comfort Bánh gạo Loại 1,Comfort,66,Thùng,ACTIVE,Bánh gạo,Bánh kẹo,2
+150,150,SKU-000150,Huggies Trà - Cà phê pha phin 500g,Huggies,51,Hộp,ACTIVE,Trà - Cà phê pha phin,Đồ uống,2
+151,151,SKU-000151,Cầu Tre Bột nêm - Hạt nêm 250ml,Cầu Tre,129,Chai 1L,INACTIVE,Bột nêm - Hạt nêm,Gia vị,2
+152,152,SKU-000152,Kinh Đô Kem chống hăm 1L,Kinh Đô,114,Hộp,ACTIVE,Kem chống hăm,Mẹ và bé,2
+153,153,SKU-000153,Unilever Sữa đặc 330ml,Unilever,57,Bó,ACTIVE,Sữa đặc,Sữa và sản phẩm từ sữa,2
+154,154,SKU-000154,Vifon Tương ớt - Tương cà 1L,Vifon,128,Hộp,ACTIVE,Tương ớt - Tương cà,Gia vị,2
+155,155,SKU-000155,TH True Milk Rượu trái cây Combo 2,TH True Milk,149,Chai 1L,ACTIVE,Rượu trái cây,Đồ uống có cồn,2
+156,156,SKU-000156,Chinsu Muối - Tiêu Loại 1,Chinsu,127,Hộp,ACTIVE,Muối - Tiêu,Gia vị,2
+157,157,SKU-000157,Unilever Kem dưỡng da 1kg,Unilever,75,Kg,ACTIVE,Kem dưỡng da,Hóa mỹ phẩm,2
+158,158,SKU-000158,Pepsi Kem tươi Loại 1,Pepsi,59,Túi,DISCONTINUED,Kem tươi,Sữa và sản phẩm từ sữa,2
+159,159,SKU-000159,Coca-Cola Sữa trái cây 1kg,Coca-Cola,50,Gói,ACTIVE,Sữa trái cây,Đồ uống,2
+160,160,SKU-000160,Acecook Nấm tươi 500g,Acecook,31,Hộp,ACTIVE,Nấm tươi,Rau củ quả,2
+161,161,SKU-000161,TH True Milk Thớt các loại Cao cấp,TH True Milk,94,Chai,ACTIVE,Thớt các loại,Đồ gia dụng,2
+162,162,SKU-000162,TH True Milk Dầu ăn Túi 5kg,TH True Milk,126,Chai,ACTIVE,Dầu ăn,Gia vị,2
+163,163,SKU-000163,Masan Mì - Bún - Phở khô 1L,Masan,35,Thùng,ACTIVE,Mì - Bún - Phở khô,Thực phẩm khô,2
+164,164,SKU-000164,CP Nước tương 250ml,CP,125,Chai 1L,ACTIVE,Nước tương,Gia vị,2
+165,165,SKU-000165,CP Rượu vang Combo 2,CP,144,Bó,ACTIVE,Rượu vang,Đồ uống có cồn,2
+166,166,SKU-000166,Unilever Túi đựng thực phẩm Hộp 6 cái,Unilever,96,Bó,ACTIVE,Túi đựng thực phẩm,Đồ gia dụng,2
+167,167,SKU-000167,Kinh Đô Sữa tắm Cao cấp,Kinh Đô,71,Chai,ACTIVE,Sữa tắm,Hóa mỹ phẩm,2
+168,168,SKU-000168,Sunlight Thức ăn nhanh đông lạnh 500g,Sunlight,123,Kg,ACTIVE,Thức ăn nhanh đông lạnh,Đông lạnh,2
+169,169,SKU-000169,Knorr Trái cây theo mùa Túi 5kg,Knorr,32,Lon,DISCONTINUED,Trái cây theo mùa,Rau củ quả,2
+170,170,SKU-000170,TH True Milk Bánh quy Cao cấp,TH True Milk,61,Kg,ACTIVE,Bánh quy,Bánh kẹo,2
+171,171,SKU-000171,Nam Ngư Sữa đặc 250ml,Nam Ngư,57,Vỉ,ACTIVE,Sữa đặc,Sữa và sản phẩm từ sữa,2
+172,172,SKU-000172,Chinsu Bánh bông lan Hộp 6 cái,Chinsu,64,Lon,ACTIVE,Bánh bông lan,Bánh kẹo,2
+173,173,SKU-000173,Hảo Hảo Sữa bột 250ml,Hảo Hảo,53,Chai,ACTIVE,Sữa bột,Sữa và sản phẩm từ sữa,2
+174,174,SKU-000174,Hảo Hảo Bút viết 330ml,Hảo Hảo,133,Lon,ACTIVE,Bút viết,Văn phòng phẩm,2
+175,175,SKU-000175,Knorr Nước mắm 1kg,Knorr,124,Chai,INACTIVE,Nước mắm,Gia vị,2
+176,176,SKU-000176,OMO Sữa tắm Loại 1,OMO,71,Bó,ACTIVE,Sữa tắm,Hóa mỹ phẩm,2
+177,177,SKU-000177,Comfort Bơ sữa 1L,Comfort,56,Lon,ACTIVE,Bơ sữa,Sữa và sản phẩm từ sữa,2
+178,178,SKU-000178,Omachi Trái cây theo mùa Cao cấp,Omachi,32,Kg,ACTIVE,Trái cây theo mùa,Rau củ quả,2
+179,179,SKU-000179,Habeco Hộp đựng thực phẩm 250ml,Habeco,91,Kg,ACTIVE,Hộp đựng thực phẩm,Đồ gia dụng,2
+180,180,SKU-000180,Trung Nguyên Rong biển - Nấm khô Gói 100g,Trung Nguyên,41,Chai,ACTIVE,Rong biển - Nấm khô,Thực phẩm khô,2
+181,181,SKU-000181,Chinsu Sữa bột 1kg,Chinsu,53,Chai 1L,ACTIVE,Sữa bột,Sữa và sản phẩm từ sữa,2
+182,182,SKU-000182,Nutifood Gia vị nấu lẩu 500g,Nutifood,131,Chai,ACTIVE,Gia vị nấu lẩu,Gia vị,2
+183,183,SKU-000183,Ajinomoto Trái cây nhập khẩu 250ml,Ajinomoto,23,Gói,ACTIVE,Trái cây nhập khẩu,Thực phẩm tươi sống,2
+184,184,SKU-000184,Trung Nguyên Kem tươi 1L,Trung Nguyên,59,Túi,ACTIVE,Kem tươi,Sữa và sản phẩm từ sữa,2
+185,185,SKU-000185,Sunlight Sữa hạt 1kg,Sunlight,58,Lon,ACTIVE,Sữa hạt,Sữa và sản phẩm từ sữa,2
+186,186,SKU-000186,Habeco Sữa bột trẻ em 1L,Habeco,106,Gói,ACTIVE,Sữa bột trẻ em,Mẹ và bé,2
+187,187,SKU-000187,Vifon Nước rửa chén Gói 100g,Vifon,97,Chai,INACTIVE,Nước rửa chén,Vệ sinh nhà cửa,2
+188,188,SKU-000188,Colgate Thịt đông lạnh 1L,Colgate,115,Bó,ACTIVE,Thịt đông lạnh,Đông lạnh,2
+189,189,SKU-000189,OMO Xúc xích - Đồ chế biến Túi 5kg,OMO,118,Chai,ACTIVE,Xúc xích - Đồ chế biến,Đông lạnh,2
+190,190,SKU-000190,Colgate Xịt phòng Combo 2,Colgate,104,Lon,ACTIVE,Xịt phòng,Vệ sinh nhà cửa,2
+191,191,SKU-000191,OMO Hạt dinh dưỡng Hộp 6 cái,OMO,38,Kg,ACTIVE,Hạt dinh dưỡng,Thực phẩm khô,2
+192,192,SKU-000192,Vinamilk Bánh bao đông lạnh Gia đình,Vinamilk,121,Túi,ACTIVE,Bánh bao đông lạnh,Đông lạnh,2
+193,193,SKU-000193,Chinsu Bình sữa - Núm ty Hộp 6 cái,Chinsu,109,Lốc,ACTIVE,Bình sữa - Núm ty,Mẹ và bé,2
+194,194,SKU-000194,Pampers Khăn giấy 1L,Pampers,81,Lốc,ACTIVE,Khăn giấy,Chăm sóc cá nhân,2
+195,195,SKU-000195,Coca-Cola Sữa bột trẻ em Gia đình,Coca-Cola,106,Hộp,ACTIVE,Sữa bột trẻ em,Mẹ và bé,2
+196,196,SKU-000196,Kinh Đô Bông tẩy trang 330ml,Kinh Đô,85,Bó,ACTIVE,Bông tẩy trang,Chăm sóc cá nhân,2
+197,197,SKU-000197,Omachi Đậu - Ngũ cốc khô Hộp 6 cái,Omachi,40,Bó,ACTIVE,Đậu - Ngũ cốc khô,Thực phẩm khô,2
+198,198,SKU-000198,Sunlight Nồi - Chảo Gia đình,Sunlight,88,Chai 1L,ACTIVE,Nồi - Chảo,Đồ gia dụng,2
+199,199,SKU-000199,Sunlight Hải sản tươi Loại 1,Sunlight,19,Lốc,ACTIVE,Hải sản tươi,Thực phẩm tươi sống,2
+200,200,SKU-000200,Diana Kem chống hăm 1kg,Diana,114,Túi,ACTIVE,Kem chống hăm,Mẹ và bé,2
+201,201,SKU-000201,Omachi Bia không cồn Combo 2,Omachi,147,Hộp,INACTIVE,Bia không cồn,Đồ uống có cồn,2
+202,202,SKU-000202,OMO Túi rác Túi 5kg,OMO,101,Thùng,ACTIVE,Túi rác,Vệ sinh nhà cửa,2
+203,203,SKU-000203,Aquafina Đồ dùng nhà bếp Combo 2,Aquafina,93,Lốc,ACTIVE,Đồ dùng nhà bếp,Đồ gia dụng,2
+204,204,SKU-000204,Pampers Sữa organic 1kg,Pampers,60,Túi,ACTIVE,Sữa organic,Sữa và sản phẩm từ sữa,2
+205,205,SKU-000205,Coca-Cola Dụng cụ vệ sinh 250ml,Coca-Cola,102,Chai 1L,ACTIVE,Dụng cụ vệ sinh,Vệ sinh nhà cửa,2
+206,206,SKU-000206,Aquafina Nước súc miệng Combo 2,Aquafina,77,Lon,ACTIVE,Nước súc miệng,Hóa mỹ phẩm,2
+207,207,SKU-000207,Nutifood Băng vệ sinh Combo 2,Nutifood,79,Lốc,ACTIVE,Băng vệ sinh,Chăm sóc cá nhân,2
+208,208,SKU-000208,Sunlight Hạt dinh dưỡng Gia đình,Sunlight,38,Bó,INACTIVE,Hạt dinh dưỡng,Thực phẩm khô,2
+209,209,SKU-000209,Sabeco Bánh bông lan 330ml,Sabeco,64,Vỉ,ACTIVE,Bánh bông lan,Bánh kẹo,2
+210,210,SKU-000210,Chinsu Rau mầm Túi 5kg,Chinsu,33,Chai,ACTIVE,Rau mầm,Rau củ quả,2
+211,211,SKU-000211,Sabeco Ly - Chén - Đĩa 250ml,Sabeco,89,Chai,ACTIVE,Ly - Chén - Đĩa,Đồ gia dụng,2
+212,212,SKU-000212,Meat Deli Chăm sóc tóc Gia đình,Meat Deli,87,Gói,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+213,213,SKU-000213,Sabeco Máy xay - Dụng cụ nhỏ Hộp 6 cái,Sabeco,95,Kg,ACTIVE,Máy xay - Dụng cụ nhỏ,Đồ gia dụng,2
+214,214,SKU-000214,Kinh Đô Đồ hộp 250ml,Kinh Đô,36,Kg,DISCONTINUED,Đồ hộp,Thực phẩm khô,2
+215,215,SKU-000215,TH True Milk Rượu vang nổ Combo 2,TH True Milk,148,Lon,ACTIVE,Rượu vang nổ,Đồ uống có cồn,2
+216,216,SKU-000216,Knorr Nước mắm Túi 5kg,Knorr,124,Lon,ACTIVE,Nước mắm,Gia vị,2
+217,217,SKU-000217,TH True Milk Trái cây nội địa 330ml,TH True Milk,27,Kg,ACTIVE,Trái cây nội địa,Rau củ quả,2
+218,218,SKU-000218,Pampers Bình giữ nhiệt Gói 100g,Pampers,92,Lốc,ACTIVE,Bình giữ nhiệt,Đồ gia dụng,2
+219,219,SKU-000219,WinEco Bánh quy Cao cấp,WinEco,61,Bó,ACTIVE,Bánh quy,Bánh kẹo,2
+220,220,SKU-000220,Habeco Đồ ăn dặm 500g,Habeco,110,Vỉ,ACTIVE,Đồ ăn dặm,Mẹ và bé,2
+221,221,SKU-000221,Pampers Salad trộn sẵn Loại 1,Pampers,29,Chai,ACTIVE,Salad trộn sẵn,Rau củ quả,2
+222,222,SKU-000222,Pampers Nước tương Hộp 6 cái,Pampers,125,Chai,ACTIVE,Nước tương,Gia vị,2
+223,223,SKU-000223,Kotex Mỹ phẩm trang điểm Hộp 6 cái,Kotex,74,Gói,DISCONTINUED,Mỹ phẩm trang điểm,Hóa mỹ phẩm,2
+224,224,SKU-000224,Cầu Tre Bánh bao đông lạnh Gia đình,Cầu Tre,121,Chai,ACTIVE,Bánh bao đông lạnh,Đông lạnh,2
+225,225,SKU-000225,TH True Milk Socola 500g,TH True Milk,65,Gói,ACTIVE,Socola,Bánh kẹo,2
+226,226,SKU-000226,P/S Dụng cụ vệ sinh Túi 5kg,P/S,102,Lốc,ACTIVE,Dụng cụ vệ sinh,Vệ sinh nhà cửa,2
+227,227,SKU-000227,Nestlé Dao cạo râu Hộp 6 cái,Nestlé,76,Thùng,INACTIVE,Dao cạo râu,Hóa mỹ phẩm,2
+228,228,SKU-000228,CP Xịt phòng 1L,CP,104,Hộp,ACTIVE,Xịt phòng,Vệ sinh nhà cửa,2
+229,229,SKU-000229,Masan Bánh quy 1kg,Masan,61,Kg,ACTIVE,Bánh quy,Bánh kẹo,2
+230,230,SKU-000230,Nutifood Muối - Tiêu Gói 100g,Nutifood,127,Lốc,ACTIVE,Muối - Tiêu,Gia vị,2
+231,231,SKU-000231,Kinh Đô Bút viết Gia đình,Kinh Đô,133,Lon,ACTIVE,Bút viết,Văn phòng phẩm,2
+232,232,SKU-000232,Vissan Dung dịch vệ sinh 1kg,Vissan,83,Bó,ACTIVE,Dung dịch vệ sinh,Chăm sóc cá nhân,2
+233,233,SKU-000233,Lifebuoy Bia chai Gói 100g,Lifebuoy,143,Vỉ,ACTIVE,Bia chai,Đồ uống có cồn,2
+234,234,SKU-000234,Trung Nguyên Thịt gà 250ml,Trung Nguyên,18,Lon,ACTIVE,Thịt gà,Thực phẩm tươi sống,2
+235,235,SKU-000235,Vissan Bình giữ nhiệt Gói 100g,Vissan,92,Lốc,ACTIVE,Bình giữ nhiệt,Đồ gia dụng,2
+236,236,SKU-000236,Coca-Cola Nước tương Túi 5kg,Coca-Cola,125,Chai 1L,ACTIVE,Nước tương,Gia vị,2
+237,237,SKU-000237,Masan Rượu trái cây Túi 5kg,Masan,149,Túi,ACTIVE,Rượu trái cây,Đồ uống có cồn,2
+238,238,SKU-000238,P/S Dụng cụ vệ sinh Cao cấp,P/S,102,Lon,ACTIVE,Dụng cụ vệ sinh,Vệ sinh nhà cửa,2
+239,239,SKU-000239,Lifebuoy Nấm tươi 1L,Lifebuoy,31,Lốc,DISCONTINUED,Nấm tươi,Rau củ quả,2
+240,240,SKU-000240,Diana Bánh quy 250ml,Diana,61,Chai,ACTIVE,Bánh quy,Bánh kẹo,2
+241,241,SKU-000241,Knorr Băng vệ sinh Combo 2,Knorr,79,Chai,ACTIVE,Băng vệ sinh,Chăm sóc cá nhân,2
+242,242,SKU-000242,CP Bỉm tã trẻ em 500g,CP,107,Thùng,ACTIVE,Bỉm tã trẻ em,Mẹ và bé,2
+243,243,SKU-000243,Unilever Xúc xích - Đồ chế biến 250ml,Unilever,118,Lon,INACTIVE,Xúc xích - Đồ chế biến,Đông lạnh,2
+244,244,SKU-000244,Coca-Cola Dầu gội Gia đình,Coca-Cola,70,Chai,ACTIVE,Dầu gội,Hóa mỹ phẩm,2
+245,245,SKU-000245,Kotex Đồ ăn dặm Loại 1,Kotex,110,Gói,ACTIVE,Đồ ăn dặm,Mẹ và bé,2
+246,246,SKU-000246,Highlands Thớt các loại 1kg,Highlands,94,Gói,ACTIVE,Thớt các loại,Đồ gia dụng,2
+247,247,SKU-000247,Diana Trà đóng chai 1kg,Diana,46,Chai 1L,ACTIVE,Trà đóng chai,Đồ uống,2
+248,248,SKU-000248,P/S Hải sản tươi 1L,P/S,19,Bó,ACTIVE,Hải sản tươi,Thực phẩm tươi sống,2
+249,249,SKU-000249,Trung Nguyên Bia không cồn 330ml,Trung Nguyên,147,Hộp,ACTIVE,Bia không cồn,Đồ uống có cồn,2
+250,250,SKU-000250,Pepsi Thịt đông lạnh 330ml,Pepsi,115,Thùng,ACTIVE,Thịt đông lạnh,Đông lạnh,2
+251,251,SKU-000251,Lifebuoy Sữa đặc Túi 5kg,Lifebuoy,57,Bó,ACTIVE,Sữa đặc,Sữa và sản phẩm từ sữa,2
+252,252,SKU-000252,CP Rau củ đông lạnh 500g,CP,119,Kg,ACTIVE,Rau củ đông lạnh,Đông lạnh,2
+253,253,SKU-000253,Habeco Hải sản đông lạnh 1L,Habeco,116,Túi,INACTIVE,Hải sản đông lạnh,Đông lạnh,2
+254,254,SKU-000254,Chinsu Nước rửa chén 1kg,Chinsu,97,Túi,ACTIVE,Nước rửa chén,Vệ sinh nhà cửa,2
+255,255,SKU-000255,Vissan Dầu ăn Hộp 6 cái,Vissan,126,Vỉ,ACTIVE,Dầu ăn,Gia vị,2
+256,256,SKU-000256,Unilever Sữa chua Combo 2,Unilever,54,Lốc,ACTIVE,Sữa chua,Sữa và sản phẩm từ sữa,2
+257,257,SKU-000257,Highlands Bông tẩy trang Gia đình,Highlands,85,Gói,ACTIVE,Bông tẩy trang,Chăm sóc cá nhân,2
+258,258,SKU-000258,Nutifood File - Kẹp tài liệu Túi 5kg,Nutifood,138,Kg,ACTIVE,File - Kẹp tài liệu,Văn phòng phẩm,2
+259,259,SKU-000259,Nestlé Ngũ cốc - Yến mạch Cao cấp,Nestlé,37,Bó,ACTIVE,Ngũ cốc - Yến mạch,Thực phẩm khô,2
+260,260,SKU-000260,Kinh Đô Nước lau sàn 1kg,Kinh Đô,98,Chai,ACTIVE,Nước lau sàn,Vệ sinh nhà cửa,2
+261,261,SKU-000261,Nam Ngư Dao - Kéo 1kg,Nam Ngư,90,Lốc,ACTIVE,Dao - Kéo,Đồ gia dụng,2
+262,262,SKU-000262,Vissan Nước tẩy rửa Loại 1,Vissan,103,Gói,ACTIVE,Nước tẩy rửa,Vệ sinh nhà cửa,2
+263,263,SKU-000263,Nutifood Sốt các loại Cao cấp,Nutifood,130,Vỉ,ACTIVE,Sốt các loại,Gia vị,2
+264,264,SKU-000264,Vinamilk Bánh bao đông lạnh 250ml,Vinamilk,121,Lon,ACTIVE,Bánh bao đông lạnh,Đông lạnh,2
+265,265,SKU-000265,Vinamilk Sữa bột Cao cấp,Vinamilk,53,Túi,ACTIVE,Sữa bột,Sữa và sản phẩm từ sữa,2
+266,266,SKU-000266,Kinh Đô Nước giặt Combo 2,Kinh Đô,99,Kg,ACTIVE,Nước giặt,Vệ sinh nhà cửa,2
+267,267,SKU-000267,Huggies Trái cây nhập khẩu 250ml,Huggies,23,Vỉ,ACTIVE,Trái cây nhập khẩu,Thực phẩm tươi sống,2
+268,268,SKU-000268,Masan Sổ tay - Vở Gói 100g,Masan,134,Bó,ACTIVE,Sổ tay - Vở,Văn phòng phẩm,2
+269,269,SKU-000269,Chinsu Bia chai Túi 5kg,Chinsu,143,Chai 1L,ACTIVE,Bia chai,Đồ uống có cồn,2
+270,270,SKU-000270,Pepsi Dụng cụ học sinh 500g,Pepsi,136,Lon,ACTIVE,Dụng cụ học sinh,Văn phòng phẩm,2
+271,271,SKU-000271,Masan Mứt - Kẹo trái cây Gia đình,Masan,69,Bó,DISCONTINUED,Mứt - Kẹo trái cây,Bánh kẹo,2
+272,272,SKU-000272,Sabeco Đậu - Ngũ cốc khô 250ml,Sabeco,40,Chai,ACTIVE,Đậu - Ngũ cốc khô,Thực phẩm khô,2
+273,273,SKU-000273,Unilever Mứt - Kẹo trái cây Loại 1,Unilever,69,Chai 1L,ACTIVE,Mứt - Kẹo trái cây,Bánh kẹo,2
+274,274,SKU-000274,Vinamilk Máy xay - Dụng cụ nhỏ 330ml,Vinamilk,95,Bó,ACTIVE,Máy xay - Dụng cụ nhỏ,Đồ gia dụng,2
+275,275,SKU-000275,Highlands Khẩu trang 1kg,Highlands,84,Túi,ACTIVE,Khẩu trang,Chăm sóc cá nhân,2
+276,276,SKU-000276,Acecook Đường - Muối Gia đình,Acecook,42,Chai 1L,ACTIVE,Đường - Muối,Thực phẩm khô,2
+277,277,SKU-000277,Pepsi Rau gia vị Loại 1,Pepsi,28,Vỉ,ACTIVE,Rau gia vị,Rau củ quả,2
+278,278,SKU-000278,Lavie Rau gia vị Cao cấp,Lavie,28,Gói,ACTIVE,Rau gia vị,Rau củ quả,2
+279,279,SKU-000279,Trung Nguyên Xe đẩy - Địu Hộp 6 cái,Trung Nguyên,111,Bó,ACTIVE,Xe đẩy - Địu,Mẹ và bé,2
+280,280,SKU-000280,Dove Nước rửa chén 330ml,Dove,97,Chai 1L,INACTIVE,Nước rửa chén,Vệ sinh nhà cửa,2
+281,281,SKU-000281,Highlands Nước lau sàn Gia đình,Highlands,98,Gói,ACTIVE,Nước lau sàn,Vệ sinh nhà cửa,2
+282,282,SKU-000282,Vifon Đồ hộp 250ml,Vifon,36,Hộp,ACTIVE,Đồ hộp,Thực phẩm khô,2
+283,283,SKU-000283,Huggies Sữa bột trẻ em 500g,Huggies,106,Vỉ,ACTIVE,Sữa bột trẻ em,Mẹ và bé,2
+284,284,SKU-000284,Vissan Bình sữa - Núm ty Gia đình,Vissan,109,Vỉ,ACTIVE,Bình sữa - Núm ty,Mẹ và bé,2
+285,285,SKU-000285,Pampers Thịt heo Túi 5kg,Pampers,16,Kg,ACTIVE,Thịt heo,Thực phẩm tươi sống,2
+286,286,SKU-000286,P/S Trà đóng chai Hộp 6 cái,P/S,46,Vỉ,ACTIVE,Trà đóng chai,Đồ uống,2
+287,287,SKU-000287,Trung Nguyên Bàn chải đánh răng Gói 100g,Trung Nguyên,82,Túi,DISCONTINUED,Bàn chải đánh răng,Chăm sóc cá nhân,2
+288,288,SKU-000288,Lavie Trái cây nội địa 330ml,Lavie,27,Túi,ACTIVE,Trái cây nội địa,Rau củ quả,2
+289,289,SKU-000289,Sabeco Há cảo - Sủi cảo Combo 2,Sabeco,122,Túi,ACTIVE,Há cảo - Sủi cảo,Đông lạnh,2
+290,290,SKU-000290,Nestlé Bỉm tã trẻ em Túi 5kg,Nestlé,107,Kg,ACTIVE,Bỉm tã trẻ em,Mẹ và bé,2
+291,291,SKU-000291,Dove Rượu trắng Loại 1,Dove,145,Chai,ACTIVE,Rượu trắng,Đồ uống có cồn,2
+292,292,SKU-000292,Lavie Dầu ăn 250ml,Lavie,126,Thùng,ACTIVE,Dầu ăn,Gia vị,2
+293,293,SKU-000293,Colgate Bánh quy 330ml,Colgate,61,Chai,ACTIVE,Bánh quy,Bánh kẹo,2
+294,294,SKU-000294,Trung Nguyên Nước tẩy rửa 330ml,Trung Nguyên,103,Lon,ACTIVE,Nước tẩy rửa,Vệ sinh nhà cửa,2
+295,295,SKU-000295,CP Mỹ phẩm trang điểm Cao cấp,CP,74,Kg,ACTIVE,Mỹ phẩm trang điểm,Hóa mỹ phẩm,2
+296,296,SKU-000296,Kinh Đô Nước tăng lực Hộp 6 cái,Kinh Đô,49,Hộp,ACTIVE,Nước tăng lực,Đồ uống,2
+297,297,SKU-000297,TH True Milk Sữa hạt 330ml,TH True Milk,58,Chai,ACTIVE,Sữa hạt,Sữa và sản phẩm từ sữa,2
+298,298,SKU-000298,Vinamilk Thịt gà Loại 1,Vinamilk,18,Vỉ,ACTIVE,Thịt gà,Thực phẩm tươi sống,2
+299,299,SKU-000299,Hảo Hảo Há cảo - Sủi cảo 1L,Hảo Hảo,122,Gói,ACTIVE,Há cảo - Sủi cảo,Đông lạnh,2
+300,300,SKU-000300,Masan Trái cây nhập khẩu Cao cấp,Masan,23,Bó,ACTIVE,Trái cây nhập khẩu,Thực phẩm tươi sống,2
+301,301,SKU-000301,WinEco Nước lau sàn Cao cấp,WinEco,98,Kg,ACTIVE,Nước lau sàn,Vệ sinh nhà cửa,2
+302,302,SKU-000302,Highlands Bàn chải đánh răng Cao cấp,Highlands,82,Túi,ACTIVE,Bàn chải đánh răng,Chăm sóc cá nhân,2
+303,303,SKU-000303,Dove Dao cạo râu Loại 1,Dove,76,Hộp,ACTIVE,Dao cạo râu,Hóa mỹ phẩm,2
+304,304,SKU-000304,Comfort Kẹo cao su 250ml,Comfort,67,Lốc,ACTIVE,Kẹo cao su,Bánh kẹo,2
+305,305,SKU-000305,WinEco Há cảo - Sủi cảo Gia đình,WinEco,122,Gói,ACTIVE,Há cảo - Sủi cảo,Đông lạnh,2
+306,306,SKU-000306,Sabeco Bột nêm - Hạt nêm 330ml,Sabeco,129,Túi,ACTIVE,Bột nêm - Hạt nêm,Gia vị,2
+307,307,SKU-000307,Vinamilk Dao - Kéo 500g,Vinamilk,90,Chai 1L,ACTIVE,Dao - Kéo,Đồ gia dụng,2
+308,308,SKU-000308,CP Ngũ cốc - Yến mạch Gói 100g,CP,37,Túi,ACTIVE,Ngũ cốc - Yến mạch,Thực phẩm khô,2
+309,309,SKU-000309,Pepsi Bình sữa - Núm ty Cao cấp,Pepsi,109,Thùng,ACTIVE,Bình sữa - Núm ty,Mẹ và bé,2
+310,310,SKU-000310,Bibica Chăm sóc tóc Hộp 6 cái,Bibica,87,Hộp,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+311,311,SKU-000311,Coca-Cola Đậu hũ - Chả 330ml,Coca-Cola,21,Vỉ,INACTIVE,Đậu hũ - Chả,Thực phẩm tươi sống,2
+312,312,SKU-000312,Nestlé Túi đựng thực phẩm Loại 1,Nestlé,96,Hộp,DISCONTINUED,Túi đựng thực phẩm,Đồ gia dụng,2
+313,313,SKU-000313,Vinamilk Dụng cụ vệ sinh Gia đình,Vinamilk,102,Gói,ACTIVE,Dụng cụ vệ sinh,Vệ sinh nhà cửa,2
+314,314,SKU-000314,Bibica Rau gia vị Cao cấp,Bibica,28,Kg,ACTIVE,Rau gia vị,Rau củ quả,2
+315,315,SKU-000315,Huggies Đồ chơi trẻ em 330ml,Huggies,113,Lon,ACTIVE,Đồ chơi trẻ em,Mẹ và bé,2
+316,316,SKU-000316,Sabeco Sữa organic 500g,Sabeco,60,Chai 1L,ACTIVE,Sữa organic,Sữa và sản phẩm từ sữa,2
+317,317,SKU-000317,Vinamilk Phô mai Gia đình,Vinamilk,55,Lốc,ACTIVE,Phô mai,Sữa và sản phẩm từ sữa,2
+318,318,SKU-000318,Cầu Tre Bẫy côn trùng 500g,Cầu Tre,105,Thùng,ACTIVE,Bẫy côn trùng,Vệ sinh nhà cửa,2
+319,319,SKU-000319,Nam Ngư Chăm sóc tóc Gia đình,Nam Ngư,87,Túi,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+320,320,SKU-000320,Unilever Thớt các loại 330ml,Unilever,94,Gói,ACTIVE,Thớt các loại,Đồ gia dụng,2
+321,321,SKU-000321,Huggies Nước tăng lực Combo 2,Huggies,49,Chai,ACTIVE,Nước tăng lực,Đồ uống,2
+322,322,SKU-000322,Kinh Đô Kẹo cao su Combo 2,Kinh Đô,67,Bó,ACTIVE,Kẹo cao su,Bánh kẹo,2
+323,323,SKU-000323,Kinh Đô Nước tương 500g,Kinh Đô,125,Gói,ACTIVE,Nước tương,Gia vị,2
+324,324,SKU-000324,Coca-Cola Hải sản tươi Combo 2,Coca-Cola,19,Kg,DISCONTINUED,Hải sản tươi,Thực phẩm tươi sống,2
+325,325,SKU-000325,Pepsi Dầu ăn 330ml,Pepsi,126,Vỉ,ACTIVE,Dầu ăn,Gia vị,2
+326,326,SKU-000326,Sabeco Trà đóng chai 250ml,Sabeco,46,Chai,ACTIVE,Trà đóng chai,Đồ uống,2
+327,327,SKU-000327,Vinamilk Nước lau sàn 500g,Vinamilk,98,Túi,ACTIVE,Nước lau sàn,Vệ sinh nhà cửa,2
+328,328,SKU-000328,Sunlight Dầu ăn Túi 5kg,Sunlight,126,Chai,ACTIVE,Dầu ăn,Gia vị,2
+329,329,SKU-000329,Acecook Phô mai 250ml,Acecook,55,Hộp,ACTIVE,Phô mai,Sữa và sản phẩm từ sữa,2
+330,330,SKU-000330,Cầu Tre Kem chống hăm Gói 100g,Cầu Tre,114,Thùng,ACTIVE,Kem chống hăm,Mẹ và bé,2
+331,331,SKU-000331,Comfort Nước ép trái cây Gói 100g,Comfort,45,Gói,ACTIVE,Nước ép trái cây,Đồ uống,2
+332,332,SKU-000332,Vissan Xe đẩy - Địu Túi 5kg,Vissan,111,Chai 1L,DISCONTINUED,Xe đẩy - Địu,Mẹ và bé,2
+333,333,SKU-000333,Highlands Tã - Bỉm 330ml,Highlands,80,Lốc,ACTIVE,Tã - Bỉm,Chăm sóc cá nhân,2
+334,334,SKU-000334,Dove Rượu vang nổ Gia đình,Dove,148,Hộp,ACTIVE,Rượu vang nổ,Đồ uống có cồn,2
+335,335,SKU-000335,Hảo Hảo Kem ăn Gia đình,Hảo Hảo,117,Bó,ACTIVE,Kem ăn,Đông lạnh,2
+336,336,SKU-000336,Nam Ngư Dao cạo - Kem cạo Loại 1,Nam Ngư,86,Lon,ACTIVE,Dao cạo - Kem cạo,Chăm sóc cá nhân,2
+337,337,SKU-000337,Omachi Trứng gia cầm 1L,Omachi,20,Chai 1L,ACTIVE,Trứng gia cầm,Thực phẩm tươi sống,2
+338,338,SKU-000338,Lavie Kẹo các loại Gói 100g,Lavie,62,Túi,ACTIVE,Kẹo các loại,Bánh kẹo,2
+339,339,SKU-000339,P/S Rau củ đông lạnh Combo 2,P/S,30,Thùng,ACTIVE,Rau củ đông lạnh,Rau củ quả,2
+340,340,SKU-000340,Cầu Tre Xúc xích - Đồ chế biến Loại 1,Cầu Tre,118,Lon,ACTIVE,Xúc xích - Đồ chế biến,Đông lạnh,2
+341,341,SKU-000341,Meat Deli Máy xay - Dụng cụ nhỏ Gói 100g,Meat Deli,95,Vỉ,INACTIVE,Máy xay - Dụng cụ nhỏ,Đồ gia dụng,2
+342,342,SKU-000342,Aquafina Sổ tay - Vở 1L,Aquafina,134,Chai 1L,ACTIVE,Sổ tay - Vở,Văn phòng phẩm,2
+343,343,SKU-000343,Trung Nguyên Máy tính cầm tay Cao cấp,Trung Nguyên,140,Kg,ACTIVE,Máy tính cầm tay,Văn phòng phẩm,2
+344,344,SKU-000344,TH True Milk Nước tăng lực 500g,TH True Milk,49,Lon,ACTIVE,Nước tăng lực,Đồ uống,2
+345,345,SKU-000345,Acecook Combo bia thùng Túi 5kg,Acecook,150,Gói,ACTIVE,Combo bia thùng,Đồ uống có cồn,2
+346,346,SKU-000346,Nestlé Đồ chơi trẻ em Túi 5kg,Nestlé,113,Túi,ACTIVE,Đồ chơi trẻ em,Mẹ và bé,2
+347,347,SKU-000347,Nutifood Gạo - Nếp Gói 100g,Nutifood,34,Gói,ACTIVE,Gạo - Nếp,Thực phẩm khô,2
+348,348,SKU-000348,Acecook Kem ăn 1kg,Acecook,117,Kg,ACTIVE,Kem ăn,Đông lạnh,2
+349,349,SKU-000349,Omachi Rượu ngoại Túi 5kg,Omachi,146,Lon,ACTIVE,Rượu ngoại,Đồ uống có cồn,2
+350,350,SKU-000350,Bibica Khăn ướt trẻ em Túi 5kg,Bibica,112,Chai 1L,ACTIVE,Khăn ướt trẻ em,Mẹ và bé,2
+351,351,SKU-000351,WinEco Khăn ướt trẻ em Hộp 6 cái,WinEco,112,Lốc,ACTIVE,Khăn ướt trẻ em,Mẹ và bé,2
+352,352,SKU-000352,P/S Kem tươi Gói 100g,P/S,59,Hộp,ACTIVE,Kem tươi,Sữa và sản phẩm từ sữa,2
+353,353,SKU-000353,Unilever Nước tăng lực Combo 2,Unilever,49,Lốc,INACTIVE,Nước tăng lực,Đồ uống,2
+354,354,SKU-000354,Ajinomoto Muối - Tiêu Loại 1,Ajinomoto,127,Túi,ACTIVE,Muối - Tiêu,Gia vị,2
+355,355,SKU-000355,Trung Nguyên Dầu gội 1L,Trung Nguyên,70,Lốc,ACTIVE,Dầu gội,Hóa mỹ phẩm,2
+356,356,SKU-000356,Vissan Tương ớt - Tương cà 330ml,Vissan,128,Hộp,ACTIVE,Tương ớt - Tương cà,Gia vị,2
+357,357,SKU-000357,Bibica Trà - Cà phê pha phin Túi 5kg,Bibica,51,Lon,ACTIVE,Trà - Cà phê pha phin,Đồ uống,2
+358,358,SKU-000358,Vifon Bút viết Combo 2,Vifon,133,Hộp,ACTIVE,Bút viết,Văn phòng phẩm,2
+359,359,SKU-000359,Comfort Nước ngọt Gói 100g,Comfort,43,Gói,DISCONTINUED,Nước ngọt,Đồ uống,2
+360,360,SKU-000360,TH True Milk Sữa đậu nành 330ml,TH True Milk,48,Vỉ,ACTIVE,Sữa đậu nành,Đồ uống,2
+361,361,SKU-000361,Cầu Tre Bàn chải đánh răng 250ml,Cầu Tre,82,Thùng,ACTIVE,Bàn chải đánh răng,Chăm sóc cá nhân,2
+362,362,SKU-000362,Kotex Dung dịch vệ sinh Gia đình,Kotex,83,Thùng,ACTIVE,Dung dịch vệ sinh,Chăm sóc cá nhân,2
+363,363,SKU-000363,Dove Gạo - Nếp 250ml,Dove,34,Lốc,ACTIVE,Gạo - Nếp,Thực phẩm khô,2
+364,364,SKU-000364,Huggies Đồ dùng văn phòng khác 1kg,Huggies,141,Chai,ACTIVE,Đồ dùng văn phòng khác,Văn phòng phẩm,2
+365,365,SKU-000365,CP Snack - Bim bim Gia đình,CP,63,Thùng,ACTIVE,Snack - Bim bim,Bánh kẹo,2
+366,366,SKU-000366,Trung Nguyên Máy xay - Dụng cụ nhỏ 330ml,Trung Nguyên,95,Chai 1L,INACTIVE,Máy xay - Dụng cụ nhỏ,Đồ gia dụng,2
+367,367,SKU-000367,Kinh Đô Sữa tươi Combo 2,Kinh Đô,52,Thùng,ACTIVE,Sữa tươi,Sữa và sản phẩm từ sữa,2
+368,368,SKU-000368,OMO Nấm các loại 1kg,OMO,24,Thùng,ACTIVE,Nấm các loại,Thực phẩm tươi sống,2
+369,369,SKU-000369,OMO Sữa bột 500g,OMO,53,Chai 1L,ACTIVE,Sữa bột,Sữa và sản phẩm từ sữa,2
+370,370,SKU-000370,Aquafina Snack - Bim bim 330ml,Aquafina,63,Lốc,ACTIVE,Snack - Bim bim,Bánh kẹo,2
+371,371,SKU-000371,Ajinomoto Nước hoa 330ml,Ajinomoto,73,Lốc,ACTIVE,Nước hoa,Hóa mỹ phẩm,2
+372,372,SKU-000372,TH True Milk Phô mai Hộp 6 cái,TH True Milk,55,Bó,ACTIVE,Phô mai,Sữa và sản phẩm từ sữa,2
+373,373,SKU-000373,Diana Sữa bột trẻ em Combo 2,Diana,106,Lon,ACTIVE,Sữa bột trẻ em,Mẹ và bé,2
+374,374,SKU-000374,Colgate Combo bia thùng Túi 5kg,Colgate,150,Bó,INACTIVE,Combo bia thùng,Đồ uống có cồn,2
+375,375,SKU-000375,Vinamilk Nước rửa chén Hộp 6 cái,Vinamilk,97,Bó,ACTIVE,Nước rửa chén,Vệ sinh nhà cửa,2
+376,376,SKU-000376,Vifon Lăn khử mùi 1L,Vifon,78,Gói,ACTIVE,Lăn khử mùi,Hóa mỹ phẩm,2
+377,377,SKU-000377,Omachi Kem ăn 330ml,Omachi,117,Hộp,ACTIVE,Kem ăn,Đông lạnh,2
+378,378,SKU-000378,Nestlé Salad trộn sẵn Cao cấp,Nestlé,29,Hộp,ACTIVE,Salad trộn sẵn,Rau củ quả,2
+379,379,SKU-000379,Comfort Salad trộn sẵn Combo 2,Comfort,29,Kg,ACTIVE,Salad trộn sẵn,Rau củ quả,2
+380,380,SKU-000380,Knorr Nước hoa 1kg,Knorr,73,Vỉ,ACTIVE,Nước hoa,Hóa mỹ phẩm,2
+381,381,SKU-000381,TH True Milk Kem chống hăm Combo 2,TH True Milk,114,Chai,ACTIVE,Kem chống hăm,Mẹ và bé,2
+382,382,SKU-000382,Aquafina Trái cây nội địa 250ml,Aquafina,27,Thùng,ACTIVE,Trái cây nội địa,Rau củ quả,2
+383,383,SKU-000383,CP Chăm sóc tóc Hộp 6 cái,CP,87,Chai 1L,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+384,384,SKU-000384,Dove Trứng gia cầm 330ml,Dove,20,Chai,ACTIVE,Trứng gia cầm,Thực phẩm tươi sống,2
+385,385,SKU-000385,Nutifood Sữa bột trẻ em 330ml,Nutifood,106,Hộp,ACTIVE,Sữa bột trẻ em,Mẹ và bé,2
+386,386,SKU-000386,Lifebuoy Cà phê hòa tan Túi 5kg,Lifebuoy,47,Lon,ACTIVE,Cà phê hòa tan,Đồ uống,2
+387,387,SKU-000387,Acecook Ly - Chén - Đĩa 330ml,Acecook,89,Hộp,ACTIVE,Ly - Chén - Đĩa,Đồ gia dụng,2
+388,388,SKU-000388,Lavie Đồ hộp Cao cấp,Lavie,36,Lon,ACTIVE,Đồ hộp,Thực phẩm khô,2
+389,389,SKU-000389,WinEco Đậu hũ - Chả 1kg,WinEco,21,Kg,ACTIVE,Đậu hũ - Chả,Thực phẩm tươi sống,2
+390,390,SKU-000390,Ajinomoto Dầu ăn Hộp 6 cái,Ajinomoto,126,Kg,ACTIVE,Dầu ăn,Gia vị,2
+391,391,SKU-000391,Vinamilk Rau củ hữu cơ Hộp 6 cái,Vinamilk,22,Chai 1L,ACTIVE,Rau củ hữu cơ,Thực phẩm tươi sống,2
+392,392,SKU-000392,Vinamilk Bia lon Hộp 6 cái,Vinamilk,142,Vỉ,ACTIVE,Bia lon,Đồ uống có cồn,2
+393,393,SKU-000393,Trung Nguyên Hộp đựng thực phẩm Combo 2,Trung Nguyên,91,Thùng,ACTIVE,Hộp đựng thực phẩm,Đồ gia dụng,2
+394,394,SKU-000394,CP Đậu hũ - Chả Gói 100g,CP,21,Hộp,INACTIVE,Đậu hũ - Chả,Thực phẩm tươi sống,2
+395,395,SKU-000395,Cầu Tre Đậu hũ - Chả Cao cấp,Cầu Tre,21,Lốc,ACTIVE,Đậu hũ - Chả,Thực phẩm tươi sống,2
+396,396,SKU-000396,Nutifood Xúc xích - Đồ chế biến Combo 2,Nutifood,118,Bó,ACTIVE,Xúc xích - Đồ chế biến,Đông lạnh,2
+397,397,SKU-000397,Omachi Nước mắm Loại 1,Omachi,124,Thùng,ACTIVE,Nước mắm,Gia vị,2
+398,398,SKU-000398,Vissan Chả giò đông lạnh Túi 5kg,Vissan,120,Chai,ACTIVE,Chả giò đông lạnh,Đông lạnh,2
+399,399,SKU-000399,Chinsu Rượu trái cây Túi 5kg,Chinsu,149,Túi,ACTIVE,Rượu trái cây,Đồ uống có cồn,2
+400,400,SKU-000400,Acecook Sữa bột Hộp 6 cái,Acecook,53,Kg,ACTIVE,Sữa bột,Sữa và sản phẩm từ sữa,2
+401,401,SKU-000401,Dove Bia không cồn Loại 1,Dove,147,Gói,ACTIVE,Bia không cồn,Đồ uống có cồn,2
+402,402,SKU-000402,Vifon Sữa hạt 1kg,Vifon,58,Thùng,ACTIVE,Sữa hạt,Sữa và sản phẩm từ sữa,2
+403,403,SKU-000403,Meat Deli Đồ dùng nhà bếp Gói 100g,Meat Deli,93,Thùng,ACTIVE,Đồ dùng nhà bếp,Đồ gia dụng,2
+404,404,SKU-000404,Nutifood Sữa đậu nành Combo 2,Nutifood,48,Thùng,ACTIVE,Sữa đậu nành,Đồ uống,2
+405,405,SKU-000405,Unilever Bột nêm - Hạt nêm Gói 100g,Unilever,129,Túi,INACTIVE,Bột nêm - Hạt nêm,Gia vị,2
+406,406,SKU-000406,Sunlight Sữa đậu nành Cao cấp,Sunlight,48,Chai,ACTIVE,Sữa đậu nành,Đồ uống,2
+407,407,SKU-000407,Nutifood Nước xả vải 500g,Nutifood,100,Túi,ACTIVE,Nước xả vải,Vệ sinh nhà cửa,2
+408,408,SKU-000408,Vinamilk Miến - Nui 1L,Vinamilk,39,Vỉ,ACTIVE,Miến - Nui,Thực phẩm khô,2
+409,409,SKU-000409,Ajinomoto Bia lon 330ml,Ajinomoto,142,Lốc,ACTIVE,Bia lon,Đồ uống có cồn,2
+410,410,SKU-000410,Vinamilk Gạo - Nếp Combo 2,Vinamilk,34,Bó,ACTIVE,Gạo - Nếp,Thực phẩm khô,2
+411,411,SKU-000411,Vissan Băng keo - Hồ dán Loại 1,Vissan,137,Gói,ACTIVE,Băng keo - Hồ dán,Văn phòng phẩm,2
+412,412,SKU-000412,Habeco Túi đựng thực phẩm 500g,Habeco,96,Bó,ACTIVE,Túi đựng thực phẩm,Đồ gia dụng,2
+413,413,SKU-000413,Omachi Khăn ướt trẻ em Túi 5kg,Omachi,112,Gói,ACTIVE,Khăn ướt trẻ em,Mẹ và bé,2
+414,414,SKU-000414,Colgate Bẫy côn trùng Cao cấp,Colgate,105,Lốc,ACTIVE,Bẫy côn trùng,Vệ sinh nhà cửa,2
+415,415,SKU-000415,Vinamilk Sữa hạt Cao cấp,Vinamilk,58,Bó,ACTIVE,Sữa hạt,Sữa và sản phẩm từ sữa,2
+416,416,SKU-000416,Diana Muối - Tiêu 1L,Diana,127,Lon,ACTIVE,Muối - Tiêu,Gia vị,2
+417,417,SKU-000417,Habeco Bia chai Gói 100g,Habeco,143,Chai,ACTIVE,Bia chai,Đồ uống có cồn,2
+418,418,SKU-000418,Ajinomoto Bình giữ nhiệt Loại 1,Ajinomoto,92,Gói,INACTIVE,Bình giữ nhiệt,Đồ gia dụng,2
+419,419,SKU-000419,Vinamilk Bông tẩy trang Gia đình,Vinamilk,85,Lon,ACTIVE,Bông tẩy trang,Chăm sóc cá nhân,2
+420,420,SKU-000420,Sunlight Sữa hạt 250ml,Sunlight,58,Thùng,ACTIVE,Sữa hạt,Sữa và sản phẩm từ sữa,2
+421,421,SKU-000421,Sunlight Nấm các loại 500g,Sunlight,24,Chai,ACTIVE,Nấm các loại,Thực phẩm tươi sống,2
+422,422,SKU-000422,Nam Ngư Nước tẩy rửa 1L,Nam Ngư,103,Chai 1L,ACTIVE,Nước tẩy rửa,Vệ sinh nhà cửa,2
+423,423,SKU-000423,Habeco Rau lá 330ml,Habeco,25,Hộp,ACTIVE,Rau lá,Rau củ quả,2
+424,424,SKU-000424,P/S Sữa đậu nành 500g,P/S,48,Gói,ACTIVE,Sữa đậu nành,Đồ uống,2
+425,425,SKU-000425,OMO Rượu vang nổ 250ml,OMO,148,Chai 1L,ACTIVE,Rượu vang nổ,Đồ uống có cồn,2
+426,426,SKU-000426,Vissan Nước xả vải Túi 5kg,Vissan,100,Gói,ACTIVE,Nước xả vải,Vệ sinh nhà cửa,2
+427,427,SKU-000427,WinEco Gạo - Nếp 1L,WinEco,34,Gói,ACTIVE,Gạo - Nếp,Thực phẩm khô,2
+428,428,SKU-000428,Hảo Hảo Nước tăng lực Combo 2,Hảo Hảo,49,Vỉ,ACTIVE,Nước tăng lực,Đồ uống,2
+429,429,SKU-000429,CP Hải sản tươi Cao cấp,CP,19,Kg,DISCONTINUED,Hải sản tươi,Thực phẩm tươi sống,2
+430,430,SKU-000430,Pepsi Đường - Muối Túi 5kg,Pepsi,42,Thùng,ACTIVE,Đường - Muối,Thực phẩm khô,2
+431,431,SKU-000431,Meat Deli Bông tẩy trang Combo 2,Meat Deli,85,Chai 1L,ACTIVE,Bông tẩy trang,Chăm sóc cá nhân,2
+432,432,SKU-000432,Chinsu Dụng cụ vệ sinh 1L,Chinsu,102,Chai 1L,ACTIVE,Dụng cụ vệ sinh,Vệ sinh nhà cửa,2
+433,433,SKU-000433,Sabeco Xe đẩy - Địu Loại 1,Sabeco,111,Chai,ACTIVE,Xe đẩy - Địu,Mẹ và bé,2
+434,434,SKU-000434,Hảo Hảo Sữa tươi 500g,Hảo Hảo,52,Gói,ACTIVE,Sữa tươi,Sữa và sản phẩm từ sữa,2
+435,435,SKU-000435,Trung Nguyên Rượu vang nổ 330ml,Trung Nguyên,148,Hộp,ACTIVE,Rượu vang nổ,Đồ uống có cồn,2
+436,436,SKU-000436,Comfort Socola 250ml,Comfort,65,Gói,ACTIVE,Socola,Bánh kẹo,2
+437,437,SKU-000437,Nestlé Rượu trái cây Gói 100g,Nestlé,149,Lốc,ACTIVE,Rượu trái cây,Đồ uống có cồn,2
+438,438,SKU-000438,Sabeco Túi đựng thực phẩm Gói 100g,Sabeco,96,Vỉ,ACTIVE,Túi đựng thực phẩm,Đồ gia dụng,2
+439,439,SKU-000439,Ajinomoto Kem ăn Gia đình,Ajinomoto,117,Chai,ACTIVE,Kem ăn,Đông lạnh,2
+440,440,SKU-000440,Coca-Cola Rong biển - Nấm khô 500g,Coca-Cola,41,Gói,ACTIVE,Rong biển - Nấm khô,Thực phẩm khô,2
+441,441,SKU-000441,TH True Milk Đồ chơi trẻ em Túi 5kg,TH True Milk,113,Kg,ACTIVE,Đồ chơi trẻ em,Mẹ và bé,2
+442,442,SKU-000442,Trung Nguyên Chăm sóc tóc 1kg,Trung Nguyên,87,Chai 1L,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+443,443,SKU-000443,Knorr Trái cây theo mùa Gói 100g,Knorr,32,Gói,ACTIVE,Trái cây theo mùa,Rau củ quả,2
+444,444,SKU-000444,Lifebuoy Chả giò đông lạnh 1L,Lifebuoy,120,Lốc,ACTIVE,Chả giò đông lạnh,Đông lạnh,2
+445,445,SKU-000445,Nutifood Sổ tay - Vở Túi 5kg,Nutifood,134,Lốc,ACTIVE,Sổ tay - Vở,Văn phòng phẩm,2
+446,446,SKU-000446,Huggies Băng vệ sinh 1kg,Huggies,79,Chai 1L,ACTIVE,Băng vệ sinh,Chăm sóc cá nhân,2
+447,447,SKU-000447,Cầu Tre Cà phê hòa tan 1kg,Cầu Tre,47,Lốc,ACTIVE,Cà phê hòa tan,Đồ uống,2
+448,448,SKU-000448,Lifebuoy Bánh quy Loại 1,Lifebuoy,61,Kg,ACTIVE,Bánh quy,Bánh kẹo,2
+449,449,SKU-000449,OMO Rau gia vị Combo 2,OMO,28,Bó,ACTIVE,Rau gia vị,Rau củ quả,2
+450,450,SKU-000450,Ajinomoto Rau gia vị Túi 5kg,Ajinomoto,28,Chai 1L,INACTIVE,Rau gia vị,Rau củ quả,2
+451,451,SKU-000451,Meat Deli Há cảo - Sủi cảo 1kg,Meat Deli,122,Hộp,ACTIVE,Há cảo - Sủi cảo,Đông lạnh,2
+452,452,SKU-000452,Coca-Cola Rau củ đông lạnh 500g,Coca-Cola,119,Hộp,ACTIVE,Rau củ đông lạnh,Đông lạnh,2
+453,453,SKU-000453,Acecook Bao thư Gói 100g,Acecook,139,Vỉ,ACTIVE,Bao thư,Văn phòng phẩm,2
+454,454,SKU-000454,Dove Bao thư Hộp 6 cái,Dove,139,Gói,ACTIVE,Bao thư,Văn phòng phẩm,2
+455,455,SKU-000455,Coca-Cola Kem dưỡng da Gia đình,Coca-Cola,75,Hộp,ACTIVE,Kem dưỡng da,Hóa mỹ phẩm,2
+456,456,SKU-000456,Cầu Tre Sữa trái cây 500g,Cầu Tre,50,Lon,ACTIVE,Sữa trái cây,Đồ uống,2
+457,457,SKU-000457,Hảo Hảo Dầu ăn Gói 100g,Hảo Hảo,126,Chai,ACTIVE,Dầu ăn,Gia vị,2
+458,458,SKU-000458,Ajinomoto Rau củ đông lạnh Hộp 6 cái,Ajinomoto,119,Gói,ACTIVE,Rau củ đông lạnh,Đông lạnh,2
+459,459,SKU-000459,Pepsi Nước xả vải 330ml,Pepsi,100,Kg,ACTIVE,Nước xả vải,Vệ sinh nhà cửa,2
+460,460,SKU-000460,Coca-Cola Combo bia thùng Túi 5kg,Coca-Cola,150,Lon,ACTIVE,Combo bia thùng,Đồ uống có cồn,2
+461,461,SKU-000461,Comfort Rượu vang 330ml,Comfort,144,Bó,ACTIVE,Rượu vang,Đồ uống có cồn,2
+462,462,SKU-000462,Colgate Rong biển - Nấm khô Hộp 6 cái,Colgate,41,Chai 1L,ACTIVE,Rong biển - Nấm khô,Thực phẩm khô,2
+463,463,SKU-000463,Acecook Đồ dùng văn phòng khác 250ml,Acecook,141,Vỉ,INACTIVE,Đồ dùng văn phòng khác,Văn phòng phẩm,2
+464,464,SKU-000464,Lifebuoy Đậu - Ngũ cốc khô Loại 1,Lifebuoy,40,Bó,INACTIVE,Đậu - Ngũ cốc khô,Thực phẩm khô,2
+465,465,SKU-000465,P/S Gia vị nấu lẩu Hộp 6 cái,P/S,131,Gói,ACTIVE,Gia vị nấu lẩu,Gia vị,2
+466,466,SKU-000466,Vissan Túi rác Loại 1,Vissan,101,Túi,ACTIVE,Túi rác,Vệ sinh nhà cửa,2
+467,467,SKU-000467,Unilever Sữa hạt Gói 100g,Unilever,58,Lon,ACTIVE,Sữa hạt,Sữa và sản phẩm từ sữa,2
+468,468,SKU-000468,Sunlight Bình giữ nhiệt Gói 100g,Sunlight,92,Thùng,ACTIVE,Bình giữ nhiệt,Đồ gia dụng,2
+469,469,SKU-000469,Colgate Kem tươi Túi 5kg,Colgate,59,Chai,ACTIVE,Kem tươi,Sữa và sản phẩm từ sữa,2
+470,470,SKU-000470,Nestlé Bánh gạo Combo 2,Nestlé,66,Gói,ACTIVE,Bánh gạo,Bánh kẹo,2
+471,471,SKU-000471,Lifebuoy Rượu vang 330ml,Lifebuoy,144,Chai 1L,ACTIVE,Rượu vang,Đồ uống có cồn,2
+472,472,SKU-000472,P/S Trái cây theo mùa 330ml,P/S,32,Túi,ACTIVE,Trái cây theo mùa,Rau củ quả,2
+473,473,SKU-000473,Nutifood Trái cây nội địa 1kg,Nutifood,27,Gói,ACTIVE,Trái cây nội địa,Rau củ quả,2
+474,474,SKU-000474,Comfort Nước tăng lực Túi 5kg,Comfort,49,Kg,ACTIVE,Nước tăng lực,Đồ uống,2
+475,475,SKU-000475,Lavie Kẹo các loại Hộp 6 cái,Lavie,62,Vỉ,DISCONTINUED,Kẹo các loại,Bánh kẹo,2
+476,476,SKU-000476,P/S Bia chai Hộp 6 cái,P/S,143,Kg,ACTIVE,Bia chai,Đồ uống có cồn,2
+477,477,SKU-000477,Masan Chả giò đông lạnh Gói 100g,Masan,120,Lốc,ACTIVE,Chả giò đông lạnh,Đông lạnh,2
+478,478,SKU-000478,TH True Milk Đồ dùng nhà bếp Túi 5kg,TH True Milk,93,Kg,ACTIVE,Đồ dùng nhà bếp,Đồ gia dụng,2
+479,479,SKU-000479,Meat Deli Sữa organic 1L,Meat Deli,60,Vỉ,ACTIVE,Sữa organic,Sữa và sản phẩm từ sữa,2
+480,480,SKU-000480,Lavie Bơ sữa Loại 1,Lavie,56,Chai,ACTIVE,Bơ sữa,Sữa và sản phẩm từ sữa,2
+481,481,SKU-000481,Huggies Xúc xích - Đồ chế biến 330ml,Huggies,118,Hộp,ACTIVE,Xúc xích - Đồ chế biến,Đông lạnh,2
+482,482,SKU-000482,Coca-Cola Củ quả Hộp 6 cái,Coca-Cola,26,Kg,ACTIVE,Củ quả,Rau củ quả,2
+483,483,SKU-000483,Colgate File - Kẹp tài liệu Combo 2,Colgate,138,Túi,ACTIVE,File - Kẹp tài liệu,Văn phòng phẩm,2
+484,484,SKU-000484,Vissan Rau củ đông lạnh 250ml,Vissan,30,Gói,ACTIVE,Rau củ đông lạnh,Rau củ quả,2
+485,485,SKU-000485,Habeco Xịt phòng Hộp 6 cái,Habeco,104,Gói,ACTIVE,Xịt phòng,Vệ sinh nhà cửa,2
+486,486,SKU-000486,Ajinomoto Sữa bột trẻ em Gia đình,Ajinomoto,106,Bó,ACTIVE,Sữa bột trẻ em,Mẹ và bé,2
+487,487,SKU-000487,Bibica Mứt - Kẹo trái cây 330ml,Bibica,69,Túi,ACTIVE,Mứt - Kẹo trái cây,Bánh kẹo,2
+488,488,SKU-000488,P/S File - Kẹp tài liệu Gói 100g,P/S,138,Lốc,ACTIVE,File - Kẹp tài liệu,Văn phòng phẩm,2
+489,489,SKU-000489,Sabeco Rau mầm 1kg,Sabeco,33,Gói,ACTIVE,Rau mầm,Rau củ quả,2
+490,490,SKU-000490,Meat Deli Hải sản đông lạnh 1kg,Meat Deli,116,Chai 1L,ACTIVE,Hải sản đông lạnh,Đông lạnh,2
+491,491,SKU-000491,P/S Rong biển - Nấm khô Combo 2,P/S,41,Vỉ,ACTIVE,Rong biển - Nấm khô,Thực phẩm khô,2
+492,492,SKU-000492,Nutifood Đường - Muối 1kg,Nutifood,42,Bó,ACTIVE,Đường - Muối,Thực phẩm khô,2
+493,493,SKU-000493,Kinh Đô Rau gia vị Combo 2,Kinh Đô,28,Kg,ACTIVE,Rau gia vị,Rau củ quả,2
+494,494,SKU-000494,Acecook Mứt - Kẹo trái cây Hộp 6 cái,Acecook,69,Bó,ACTIVE,Mứt - Kẹo trái cây,Bánh kẹo,2
+495,495,SKU-000495,Pepsi Bia lon Cao cấp,Pepsi,142,Túi,ACTIVE,Bia lon,Đồ uống có cồn,2
+496,496,SKU-000496,Habeco Nước suối - Nước khoáng Hộp 6 cái,Habeco,44,Gói,ACTIVE,Nước suối - Nước khoáng,Đồ uống,2
+497,497,SKU-000497,Vissan Sữa organic Loại 1,Vissan,60,Kg,ACTIVE,Sữa organic,Sữa và sản phẩm từ sữa,2
+498,498,SKU-000498,Lifebuoy Đậu hũ - Chả Loại 1,Lifebuoy,21,Lốc,ACTIVE,Đậu hũ - Chả,Thực phẩm tươi sống,2
+499,499,SKU-000499,Vissan Hải sản tươi Hộp 6 cái,Vissan,19,Chai,ACTIVE,Hải sản tươi,Thực phẩm tươi sống,2
+500,500,SKU-000500,Acecook Băng vệ sinh 250ml,Acecook,79,Hộp,ACTIVE,Băng vệ sinh,Chăm sóc cá nhân,2
+501,501,SKU-000501,Nam Ngư Bình sữa - Núm ty Gia đình,Nam Ngư,109,Gói,ACTIVE,Bình sữa - Núm ty,Mẹ và bé,2
+502,502,SKU-000502,Sabeco Mứt - Kẹo trái cây Gói 100g,Sabeco,69,Gói,ACTIVE,Mứt - Kẹo trái cây,Bánh kẹo,2
+503,503,SKU-000503,Masan Lăn khử mùi 500g,Masan,78,Vỉ,ACTIVE,Lăn khử mùi,Hóa mỹ phẩm,2
+504,504,SKU-000504,Acecook Cà phê hòa tan Gia đình,Acecook,47,Lốc,ACTIVE,Cà phê hòa tan,Đồ uống,2
+505,505,SKU-000505,Bibica Sữa tắm 250ml,Bibica,71,Túi,ACTIVE,Sữa tắm,Hóa mỹ phẩm,2
+506,506,SKU-000506,Bibica Băng vệ sinh 330ml,Bibica,79,Bó,ACTIVE,Băng vệ sinh,Chăm sóc cá nhân,2
+507,507,SKU-000507,Cầu Tre Bia lon Combo 2,Cầu Tre,142,Lon,DISCONTINUED,Bia lon,Đồ uống có cồn,2
+508,508,SKU-000508,Meat Deli Bột nêm - Hạt nêm 330ml,Meat Deli,129,Kg,ACTIVE,Bột nêm - Hạt nêm,Gia vị,2
+509,509,SKU-000509,Omachi Máy xay - Dụng cụ nhỏ 500g,Omachi,95,Hộp,ACTIVE,Máy xay - Dụng cụ nhỏ,Đồ gia dụng,2
+510,510,SKU-000510,Huggies Rau lá 1L,Huggies,25,Gói,ACTIVE,Rau lá,Rau củ quả,2
+511,511,SKU-000511,CP Nước lau sàn Loại 1,CP,98,Chai,ACTIVE,Nước lau sàn,Vệ sinh nhà cửa,2
+512,512,SKU-000512,Lavie Rượu ngoại 250ml,Lavie,146,Lốc,ACTIVE,Rượu ngoại,Đồ uống có cồn,2
+513,513,SKU-000513,Nestlé Rau gia vị 1L,Nestlé,28,Gói,ACTIVE,Rau gia vị,Rau củ quả,2
+514,514,SKU-000514,Colgate File - Kẹp tài liệu Túi 5kg,Colgate,138,Lốc,ACTIVE,File - Kẹp tài liệu,Văn phòng phẩm,2
+515,515,SKU-000515,Knorr Trứng gia cầm Cao cấp,Knorr,20,Chai 1L,ACTIVE,Trứng gia cầm,Thực phẩm tươi sống,2
+516,516,SKU-000516,Highlands Túi rác 330ml,Highlands,101,Vỉ,ACTIVE,Túi rác,Vệ sinh nhà cửa,2
+517,517,SKU-000517,Lavie Nước xả vải Combo 2,Lavie,100,Thùng,ACTIVE,Nước xả vải,Vệ sinh nhà cửa,2
+518,518,SKU-000518,Hảo Hảo Rau củ đông lạnh Cao cấp,Hảo Hảo,30,Kg,ACTIVE,Rau củ đông lạnh,Rau củ quả,2
+519,519,SKU-000519,Vissan Rau củ hữu cơ Gia đình,Vissan,22,Lốc,ACTIVE,Rau củ hữu cơ,Thực phẩm tươi sống,2
+520,520,SKU-000520,Meat Deli Băng vệ sinh Loại 1,Meat Deli,79,Lon,ACTIVE,Băng vệ sinh,Chăm sóc cá nhân,2
+521,521,SKU-000521,Lifebuoy Xịt phòng 1L,Lifebuoy,104,Thùng,ACTIVE,Xịt phòng,Vệ sinh nhà cửa,2
+522,522,SKU-000522,Sunlight Thớt các loại 330ml,Sunlight,94,Chai,ACTIVE,Thớt các loại,Đồ gia dụng,2
+523,523,SKU-000523,Nutifood Kem dưỡng da Loại 1,Nutifood,75,Chai 1L,ACTIVE,Kem dưỡng da,Hóa mỹ phẩm,2
+524,524,SKU-000524,Pepsi Sữa đậu nành Loại 1,Pepsi,48,Kg,ACTIVE,Sữa đậu nành,Đồ uống,2
+525,525,SKU-000525,Highlands Rau củ đông lạnh 1kg,Highlands,30,Vỉ,ACTIVE,Rau củ đông lạnh,Rau củ quả,2
+526,526,SKU-000526,Lifebuoy Rau lá Cao cấp,Lifebuoy,25,Kg,ACTIVE,Rau lá,Rau củ quả,2
+527,527,SKU-000527,Aquafina Rau lá 1kg,Aquafina,25,Lon,ACTIVE,Rau lá,Rau củ quả,2
+528,528,SKU-000528,P/S Phô mai Gói 100g,P/S,55,Kg,ACTIVE,Phô mai,Sữa và sản phẩm từ sữa,2
+529,529,SKU-000529,Pampers Sốt các loại Túi 5kg,Pampers,130,Bó,INACTIVE,Sốt các loại,Gia vị,2
+530,530,SKU-000530,Vinamilk Nấm tươi Cao cấp,Vinamilk,31,Chai 1L,ACTIVE,Nấm tươi,Rau củ quả,2
+531,531,SKU-000531,Hảo Hảo Trà đóng chai Gia đình,Hảo Hảo,46,Kg,ACTIVE,Trà đóng chai,Đồ uống,2
+532,532,SKU-000532,Knorr Gạo - Nếp 1kg,Knorr,34,Lốc,ACTIVE,Gạo - Nếp,Thực phẩm khô,2
+533,533,SKU-000533,TH True Milk Rau lá 500g,TH True Milk,25,Vỉ,ACTIVE,Rau lá,Rau củ quả,2
+534,534,SKU-000534,Huggies Bánh gạo Loại 1,Huggies,66,Gói,ACTIVE,Bánh gạo,Bánh kẹo,2
+535,535,SKU-000535,Masan Sốt các loại 1L,Masan,130,Thùng,ACTIVE,Sốt các loại,Gia vị,2
+536,536,SKU-000536,Diana Băng keo - Hồ dán Cao cấp,Diana,137,Túi,ACTIVE,Băng keo - Hồ dán,Văn phòng phẩm,2
+537,537,SKU-000537,Highlands Rong biển - Nấm khô 1L,Highlands,41,Chai 1L,ACTIVE,Rong biển - Nấm khô,Thực phẩm khô,2
+538,538,SKU-000538,Nestlé Máy xay - Dụng cụ nhỏ Túi 5kg,Nestlé,95,Chai 1L,ACTIVE,Máy xay - Dụng cụ nhỏ,Đồ gia dụng,2
+539,539,SKU-000539,Vissan Rau củ hữu cơ Combo 2,Vissan,22,Thùng,INACTIVE,Rau củ hữu cơ,Thực phẩm tươi sống,2
+540,540,SKU-000540,Vifon Thớt các loại Gói 100g,Vifon,94,Túi,ACTIVE,Thớt các loại,Đồ gia dụng,2
+541,541,SKU-000541,Sunlight Dầu gội trẻ em 1kg,Sunlight,108,Vỉ,ACTIVE,Dầu gội trẻ em,Mẹ và bé,2
+542,542,SKU-000542,Aquafina Kem dưỡng da 1L,Aquafina,75,Lon,INACTIVE,Kem dưỡng da,Hóa mỹ phẩm,2
+543,543,SKU-000543,Cầu Tre Khăn ướt trẻ em Hộp 6 cái,Cầu Tre,112,Lốc,ACTIVE,Khăn ướt trẻ em,Mẹ và bé,2
+544,544,SKU-000544,Huggies Nấm các loại 500g,Huggies,24,Thùng,DISCONTINUED,Nấm các loại,Thực phẩm tươi sống,2
+545,545,SKU-000545,Comfort Sữa bột trẻ em 250ml,Comfort,106,Kg,ACTIVE,Sữa bột trẻ em,Mẹ và bé,2
+546,546,SKU-000546,Pampers Dầu hào - Dầu mè Cao cấp,Pampers,132,Hộp,ACTIVE,Dầu hào - Dầu mè,Gia vị,2
+547,547,SKU-000547,Dove Nước lau sàn Cao cấp,Dove,98,Lốc,INACTIVE,Nước lau sàn,Vệ sinh nhà cửa,2
+548,548,SKU-000548,Lifebuoy Nước lau sàn Loại 1,Lifebuoy,98,Lốc,ACTIVE,Nước lau sàn,Vệ sinh nhà cửa,2
+549,549,SKU-000549,Nestlé Đồ dùng nhà bếp 1kg,Nestlé,93,Thùng,ACTIVE,Đồ dùng nhà bếp,Đồ gia dụng,2
+550,550,SKU-000550,Unilever Rượu trắng 330ml,Unilever,145,Túi,ACTIVE,Rượu trắng,Đồ uống có cồn,2
+551,551,SKU-000551,Bibica Kem tươi Gói 100g,Bibica,59,Kg,ACTIVE,Kem tươi,Sữa và sản phẩm từ sữa,2
+552,552,SKU-000552,Omachi Xịt phòng Túi 5kg,Omachi,104,Chai 1L,ACTIVE,Xịt phòng,Vệ sinh nhà cửa,2
+553,553,SKU-000553,Comfort Mỹ phẩm trang điểm Cao cấp,Comfort,74,Chai,ACTIVE,Mỹ phẩm trang điểm,Hóa mỹ phẩm,2
+554,554,SKU-000554,Bibica Bình giữ nhiệt 500g,Bibica,92,Lốc,ACTIVE,Bình giữ nhiệt,Đồ gia dụng,2
+555,555,SKU-000555,Sabeco Bơ sữa 330ml,Sabeco,56,Kg,ACTIVE,Bơ sữa,Sữa và sản phẩm từ sữa,2
+556,556,SKU-000556,Vifon Bánh gạo Loại 1,Vifon,66,Lốc,ACTIVE,Bánh gạo,Bánh kẹo,2
+557,557,SKU-000557,Vinamilk Bánh quy 1kg,Vinamilk,61,Lốc,ACTIVE,Bánh quy,Bánh kẹo,2
+558,558,SKU-000558,Sunlight Đồ dùng nhà bếp 330ml,Sunlight,93,Lon,ACTIVE,Đồ dùng nhà bếp,Đồ gia dụng,2
+559,559,SKU-000559,Sabeco Trứng gia cầm 250ml,Sabeco,20,Lon,ACTIVE,Trứng gia cầm,Thực phẩm tươi sống,2
+560,560,SKU-000560,Diana Hải sản đông lạnh Hộp 6 cái,Diana,116,Hộp,ACTIVE,Hải sản đông lạnh,Đông lạnh,2
+561,561,SKU-000561,TH True Milk Salad trộn sẵn Loại 1,TH True Milk,29,Kg,ACTIVE,Salad trộn sẵn,Rau củ quả,2
+562,562,SKU-000562,Aquafina Bánh gạo Gói 100g,Aquafina,66,Vỉ,ACTIVE,Bánh gạo,Bánh kẹo,2
+563,563,SKU-000563,Aquafina Chăm sóc tóc Loại 1,Aquafina,87,Túi,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+564,564,SKU-000564,Lavie Sổ tay - Vở Combo 2,Lavie,134,Lốc,ACTIVE,Sổ tay - Vở,Văn phòng phẩm,2
+565,565,SKU-000565,Sunlight Ly - Chén - Đĩa 1kg,Sunlight,89,Hộp,ACTIVE,Ly - Chén - Đĩa,Đồ gia dụng,2
+566,566,SKU-000566,Nutifood Máy xay - Dụng cụ nhỏ 250ml,Nutifood,95,Túi,ACTIVE,Máy xay - Dụng cụ nhỏ,Đồ gia dụng,2
+567,567,SKU-000567,Kinh Đô Sữa chua Hộp 6 cái,Kinh Đô,54,Túi,ACTIVE,Sữa chua,Sữa và sản phẩm từ sữa,2
+568,568,SKU-000568,Trung Nguyên Ly - Chén - Đĩa 330ml,Trung Nguyên,89,Lon,ACTIVE,Ly - Chén - Đĩa,Đồ gia dụng,2
+569,569,SKU-000569,Habeco Nước xả vải 1kg,Habeco,100,Lốc,ACTIVE,Nước xả vải,Vệ sinh nhà cửa,2
+570,570,SKU-000570,Vifon Cà phê hòa tan 1L,Vifon,47,Chai 1L,ACTIVE,Cà phê hòa tan,Đồ uống,2
+571,571,SKU-000571,Bibica Nước tăng lực 250ml,Bibica,49,Chai,ACTIVE,Nước tăng lực,Đồ uống,2
+572,572,SKU-000572,Colgate Sữa tắm Hộp 6 cái,Colgate,71,Kg,ACTIVE,Sữa tắm,Hóa mỹ phẩm,2
+573,573,SKU-000573,Unilever Bánh bao đông lạnh Hộp 6 cái,Unilever,121,Hộp,ACTIVE,Bánh bao đông lạnh,Đông lạnh,2
+574,574,SKU-000574,Comfort Sữa hạt Loại 1,Comfort,58,Chai,ACTIVE,Sữa hạt,Sữa và sản phẩm từ sữa,2
+575,575,SKU-000575,Highlands Phô mai 330ml,Highlands,55,Kg,ACTIVE,Phô mai,Sữa và sản phẩm từ sữa,2
+576,576,SKU-000576,Colgate Mì - Bún - Phở khô Gia đình,Colgate,35,Lốc,ACTIVE,Mì - Bún - Phở khô,Thực phẩm khô,2
+577,577,SKU-000577,Cầu Tre Rượu ngoại 500g,Cầu Tre,146,Bó,ACTIVE,Rượu ngoại,Đồ uống có cồn,2
+578,578,SKU-000578,P/S Sữa hạt Cao cấp,P/S,58,Thùng,INACTIVE,Sữa hạt,Sữa và sản phẩm từ sữa,2
+579,579,SKU-000579,WinEco Rượu trái cây Hộp 6 cái,WinEco,149,Lốc,ACTIVE,Rượu trái cây,Đồ uống có cồn,2
+580,580,SKU-000580,Vinamilk Snack - Bim bim 500g,Vinamilk,63,Kg,ACTIVE,Snack - Bim bim,Bánh kẹo,2
+581,581,SKU-000581,Knorr Tã - Bỉm Gói 100g,Knorr,80,Hộp,ACTIVE,Tã - Bỉm,Chăm sóc cá nhân,2
+582,582,SKU-000582,Coca-Cola Ngũ cốc - Yến mạch Gói 100g,Coca-Cola,37,Vỉ,ACTIVE,Ngũ cốc - Yến mạch,Thực phẩm khô,2
+583,583,SKU-000583,Trung Nguyên Dầu ăn Hộp 6 cái,Trung Nguyên,126,Hộp,INACTIVE,Dầu ăn,Gia vị,2
+584,584,SKU-000584,Masan Rau củ đông lạnh 1L,Masan,30,Thùng,ACTIVE,Rau củ đông lạnh,Rau củ quả,2
+585,585,SKU-000585,Kinh Đô Salad trộn sẵn Hộp 6 cái,Kinh Đô,29,Gói,ACTIVE,Salad trộn sẵn,Rau củ quả,2
+586,586,SKU-000586,Sabeco Đồ dùng văn phòng khác Gói 100g,Sabeco,141,Gói,DISCONTINUED,Đồ dùng văn phòng khác,Văn phòng phẩm,2
+587,587,SKU-000587,Unilever Tã - Bỉm Combo 2,Unilever,80,Gói,ACTIVE,Tã - Bỉm,Chăm sóc cá nhân,2
+588,588,SKU-000588,Comfort Bình sữa - Núm ty Cao cấp,Comfort,109,Gói,ACTIVE,Bình sữa - Núm ty,Mẹ và bé,2
+589,589,SKU-000589,Pampers Gia vị nấu lẩu 1kg,Pampers,131,Gói,ACTIVE,Gia vị nấu lẩu,Gia vị,2
+590,590,SKU-000590,Colgate Trà đóng chai 500g,Colgate,46,Chai 1L,ACTIVE,Trà đóng chai,Đồ uống,2
+591,591,SKU-000591,Dove Thức ăn nhanh đông lạnh Gia đình,Dove,123,Vỉ,ACTIVE,Thức ăn nhanh đông lạnh,Đông lạnh,2
+592,592,SKU-000592,P/S Khăn giấy Combo 2,P/S,81,Lon,ACTIVE,Khăn giấy,Chăm sóc cá nhân,2
+593,593,SKU-000593,Coca-Cola Ly - Chén - Đĩa 1kg,Coca-Cola,89,Lốc,ACTIVE,Ly - Chén - Đĩa,Đồ gia dụng,2
+594,594,SKU-000594,Hảo Hảo Dao cạo - Kem cạo 1L,Hảo Hảo,86,Túi,INACTIVE,Dao cạo - Kem cạo,Chăm sóc cá nhân,2
+595,595,SKU-000595,Vifon Xe đẩy - Địu Gia đình,Vifon,111,Kg,ACTIVE,Xe đẩy - Địu,Mẹ và bé,2
+596,596,SKU-000596,Nutifood Sữa tươi 1L,Nutifood,52,Chai 1L,ACTIVE,Sữa tươi,Sữa và sản phẩm từ sữa,2
+597,597,SKU-000597,Hảo Hảo Thớt các loại 1L,Hảo Hảo,94,Lon,ACTIVE,Thớt các loại,Đồ gia dụng,2
+598,598,SKU-000598,Habeco Máy tính cầm tay 330ml,Habeco,140,Kg,INACTIVE,Máy tính cầm tay,Văn phòng phẩm,2
+599,599,SKU-000599,Diana Hạt dinh dưỡng 1kg,Diana,38,Chai,ACTIVE,Hạt dinh dưỡng,Thực phẩm khô,2
+600,600,SKU-000600,Sunlight Dầu gội trẻ em 1kg,Sunlight,108,Bó,ACTIVE,Dầu gội trẻ em,Mẹ và bé,2
+601,601,SKU-000601,Pampers Đậu hũ - Chả Cao cấp,Pampers,21,Chai 1L,ACTIVE,Đậu hũ - Chả,Thực phẩm tươi sống,2
+602,602,SKU-000602,Huggies Nước tăng lực 1kg,Huggies,49,Bó,ACTIVE,Nước tăng lực,Đồ uống,2
+603,603,SKU-000603,P/S Dao cạo râu Loại 1,P/S,76,Vỉ,ACTIVE,Dao cạo râu,Hóa mỹ phẩm,2
+604,604,SKU-000604,Diana Lăn khử mùi Hộp 6 cái,Diana,78,Túi,ACTIVE,Lăn khử mùi,Hóa mỹ phẩm,2
+605,605,SKU-000605,Sabeco Xe đẩy - Địu Cao cấp,Sabeco,111,Hộp,ACTIVE,Xe đẩy - Địu,Mẹ và bé,2
+606,606,SKU-000606,Huggies Bỉm tã trẻ em 1kg,Huggies,107,Vỉ,ACTIVE,Bỉm tã trẻ em,Mẹ và bé,2
+607,607,SKU-000607,Pepsi Trái cây theo mùa Loại 1,Pepsi,32,Bó,ACTIVE,Trái cây theo mùa,Rau củ quả,2
+608,608,SKU-000608,Unilever Bánh quy 500g,Unilever,61,Lon,ACTIVE,Bánh quy,Bánh kẹo,2
+609,609,SKU-000609,Kotex Trứng gia cầm 1L,Kotex,20,Kg,DISCONTINUED,Trứng gia cầm,Thực phẩm tươi sống,2
+610,610,SKU-000610,Vissan Đồ chơi trẻ em Loại 1,Vissan,113,Lon,ACTIVE,Đồ chơi trẻ em,Mẹ và bé,2
+611,611,SKU-000611,Coca-Cola Dầu hào - Dầu mè Túi 5kg,Coca-Cola,132,Gói,ACTIVE,Dầu hào - Dầu mè,Gia vị,2
+612,612,SKU-000612,Comfort Kẹo cao su 330ml,Comfort,67,Hộp,ACTIVE,Kẹo cao su,Bánh kẹo,2
+613,613,SKU-000613,Acecook Đậu hũ - Chả 330ml,Acecook,21,Vỉ,ACTIVE,Đậu hũ - Chả,Thực phẩm tươi sống,2
+614,614,SKU-000614,Habeco Kẹo cao su Gói 100g,Habeco,67,Lốc,ACTIVE,Kẹo cao su,Bánh kẹo,2
+615,615,SKU-000615,WinEco Mì - Bún - Phở khô 330ml,WinEco,35,Chai 1L,INACTIVE,Mì - Bún - Phở khô,Thực phẩm khô,2
+616,616,SKU-000616,Coca-Cola Gia vị nấu lẩu 500g,Coca-Cola,131,Chai 1L,ACTIVE,Gia vị nấu lẩu,Gia vị,2
+617,617,SKU-000617,Vifon Hạt dinh dưỡng 1L,Vifon,38,Lốc,INACTIVE,Hạt dinh dưỡng,Thực phẩm khô,2
+618,618,SKU-000618,Dove Rau củ hữu cơ 500g,Dove,22,Chai 1L,INACTIVE,Rau củ hữu cơ,Thực phẩm tươi sống,2
+619,619,SKU-000619,Kotex Khăn giấy Cao cấp,Kotex,81,Gói,ACTIVE,Khăn giấy,Chăm sóc cá nhân,2
+620,620,SKU-000620,CP Bánh gạo Cao cấp,CP,66,Chai 1L,ACTIVE,Bánh gạo,Bánh kẹo,2
+621,621,SKU-000621,Nutifood Sữa bột trẻ em Combo 2,Nutifood,106,Bó,ACTIVE,Sữa bột trẻ em,Mẹ và bé,2
+622,622,SKU-000622,Highlands Miến - Nui 1kg,Highlands,39,Gói,ACTIVE,Miến - Nui,Thực phẩm khô,2
+623,623,SKU-000623,Nutifood Hải sản tươi Gói 100g,Nutifood,19,Hộp,ACTIVE,Hải sản tươi,Thực phẩm tươi sống,2
+624,624,SKU-000624,Kinh Đô Rau lá Loại 1,Kinh Đô,25,Chai,ACTIVE,Rau lá,Rau củ quả,2
+625,625,SKU-000625,Vifon Nồi - Chảo Combo 2,Vifon,88,Túi,INACTIVE,Nồi - Chảo,Đồ gia dụng,2
+626,626,SKU-000626,Comfort Băng keo - Hồ dán Hộp 6 cái,Comfort,137,Kg,ACTIVE,Băng keo - Hồ dán,Văn phòng phẩm,2
+627,627,SKU-000627,Sabeco Trà đóng chai Combo 2,Sabeco,46,Gói,ACTIVE,Trà đóng chai,Đồ uống,2
+628,628,SKU-000628,Acecook Trái cây theo mùa 330ml,Acecook,32,Chai,ACTIVE,Trái cây theo mùa,Rau củ quả,2
+629,629,SKU-000629,Trung Nguyên Hải sản đông lạnh Gói 100g,Trung Nguyên,116,Bó,ACTIVE,Hải sản đông lạnh,Đông lạnh,2
+630,630,SKU-000630,Nestlé Rau gia vị Cao cấp,Nestlé,28,Lốc,ACTIVE,Rau gia vị,Rau củ quả,2
+631,631,SKU-000631,Ajinomoto Băng keo - Hồ dán Túi 5kg,Ajinomoto,137,Chai 1L,ACTIVE,Băng keo - Hồ dán,Văn phòng phẩm,2
+632,632,SKU-000632,Coca-Cola Nước giặt Hộp 6 cái,Coca-Cola,99,Gói,ACTIVE,Nước giặt,Vệ sinh nhà cửa,2
+633,633,SKU-000633,Comfort Nước ép trái cây Cao cấp,Comfort,45,Túi,ACTIVE,Nước ép trái cây,Đồ uống,2
+634,634,SKU-000634,Pampers Đồ hộp Hộp 6 cái,Pampers,36,Chai 1L,ACTIVE,Đồ hộp,Thực phẩm khô,2
+635,635,SKU-000635,Coca-Cola Bánh quy Gia đình,Coca-Cola,61,Hộp,ACTIVE,Bánh quy,Bánh kẹo,2
+636,636,SKU-000636,Ajinomoto Kem ăn 330ml,Ajinomoto,117,Lốc,ACTIVE,Kem ăn,Đông lạnh,2
+637,637,SKU-000637,Vissan Mỹ phẩm trang điểm Loại 1,Vissan,74,Kg,ACTIVE,Mỹ phẩm trang điểm,Hóa mỹ phẩm,2
+638,638,SKU-000638,Vifon Hạt dinh dưỡng Cao cấp,Vifon,38,Thùng,ACTIVE,Hạt dinh dưỡng,Thực phẩm khô,2
+639,639,SKU-000639,TH True Milk Bơ sữa Cao cấp,TH True Milk,56,Thùng,ACTIVE,Bơ sữa,Sữa và sản phẩm từ sữa,2
+640,640,SKU-000640,Pepsi Mỹ phẩm trang điểm Túi 5kg,Pepsi,74,Vỉ,ACTIVE,Mỹ phẩm trang điểm,Hóa mỹ phẩm,2
+641,641,SKU-000641,WinEco Đậu hũ - Chả 1L,WinEco,21,Chai,ACTIVE,Đậu hũ - Chả,Thực phẩm tươi sống,2
+642,642,SKU-000642,CP Chăm sóc tóc 1kg,CP,87,Hộp,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+643,643,SKU-000643,Vissan Giấy in 250ml,Vissan,135,Lốc,ACTIVE,Giấy in,Văn phòng phẩm,2
+644,644,SKU-000644,Masan Nước mắm Cao cấp,Masan,124,Kg,ACTIVE,Nước mắm,Gia vị,2
+645,645,SKU-000645,Hảo Hảo Sữa đặc Gói 100g,Hảo Hảo,57,Vỉ,ACTIVE,Sữa đặc,Sữa và sản phẩm từ sữa,2
+646,646,SKU-000646,Trung Nguyên Rau củ đông lạnh Hộp 6 cái,Trung Nguyên,30,Kg,ACTIVE,Rau củ đông lạnh,Rau củ quả,2
+647,647,SKU-000647,WinEco Nước rửa chén 1kg,WinEco,97,Lốc,ACTIVE,Nước rửa chén,Vệ sinh nhà cửa,2
+648,648,SKU-000648,Chinsu Nước hoa 330ml,Chinsu,73,Vỉ,ACTIVE,Nước hoa,Hóa mỹ phẩm,2
+649,649,SKU-000649,Habeco Nước giặt 1L,Habeco,99,Túi,ACTIVE,Nước giặt,Vệ sinh nhà cửa,2
+650,650,SKU-000650,Nestlé Thịt đông lạnh 1kg,Nestlé,115,Bó,ACTIVE,Thịt đông lạnh,Đông lạnh,2
+651,651,SKU-000651,Masan Tương ớt - Tương cà Túi 5kg,Masan,128,Lốc,DISCONTINUED,Tương ớt - Tương cà,Gia vị,2
+652,652,SKU-000652,Pampers Trà - Cà phê pha phin 250ml,Pampers,51,Chai 1L,ACTIVE,Trà - Cà phê pha phin,Đồ uống,2
+653,653,SKU-000653,Omachi Kem ăn 250ml,Omachi,117,Chai 1L,ACTIVE,Kem ăn,Đông lạnh,2
+654,654,SKU-000654,Acecook Nấm tươi 330ml,Acecook,31,Bó,ACTIVE,Nấm tươi,Rau củ quả,2
+655,655,SKU-000655,Lavie Dao cạo - Kem cạo Gói 100g,Lavie,86,Lon,ACTIVE,Dao cạo - Kem cạo,Chăm sóc cá nhân,2
+656,656,SKU-000656,Aquafina Rau củ đông lạnh Loại 1,Aquafina,30,Vỉ,ACTIVE,Rau củ đông lạnh,Rau củ quả,2
+657,657,SKU-000657,Habeco Mứt - Kẹo trái cây Gia đình,Habeco,69,Bó,ACTIVE,Mứt - Kẹo trái cây,Bánh kẹo,2
+658,658,SKU-000658,Hảo Hảo Đồ chơi trẻ em 330ml,Hảo Hảo,113,Kg,ACTIVE,Đồ chơi trẻ em,Mẹ và bé,2
+659,659,SKU-000659,Bibica Bông tẩy trang 1L,Bibica,85,Thùng,ACTIVE,Bông tẩy trang,Chăm sóc cá nhân,2
+660,660,SKU-000660,Hảo Hảo Gia vị nấu lẩu Túi 5kg,Hảo Hảo,131,Lốc,ACTIVE,Gia vị nấu lẩu,Gia vị,2
+661,661,SKU-000661,Nutifood Sữa trái cây 1L,Nutifood,50,Chai 1L,ACTIVE,Sữa trái cây,Đồ uống,2
+662,662,SKU-000662,Comfort Bình giữ nhiệt 250ml,Comfort,92,Lốc,ACTIVE,Bình giữ nhiệt,Đồ gia dụng,2
+663,663,SKU-000663,Highlands Giấy in Gói 100g,Highlands,135,Thùng,ACTIVE,Giấy in,Văn phòng phẩm,2
+664,664,SKU-000664,Masan Bia không cồn Gói 100g,Masan,147,Túi,ACTIVE,Bia không cồn,Đồ uống có cồn,2
+665,665,SKU-000665,Meat Deli Thớt các loại Gói 100g,Meat Deli,94,Lon,ACTIVE,Thớt các loại,Đồ gia dụng,2
+666,666,SKU-000666,Vinamilk Nồi - Chảo Loại 1,Vinamilk,88,Vỉ,ACTIVE,Nồi - Chảo,Đồ gia dụng,2
+667,667,SKU-000667,Nam Ngư Sữa organic Hộp 6 cái,Nam Ngư,60,Hộp,ACTIVE,Sữa organic,Sữa và sản phẩm từ sữa,2
+668,668,SKU-000668,Coca-Cola Bia không cồn 500g,Coca-Cola,147,Bó,ACTIVE,Bia không cồn,Đồ uống có cồn,2
+669,669,SKU-000669,Meat Deli Nồi - Chảo 1L,Meat Deli,88,Chai,ACTIVE,Nồi - Chảo,Đồ gia dụng,2
+670,670,SKU-000670,P/S Cà phê hòa tan 330ml,P/S,47,Kg,ACTIVE,Cà phê hòa tan,Đồ uống,2
+671,671,SKU-000671,Highlands Nước tẩy rửa 1L,Highlands,103,Vỉ,ACTIVE,Nước tẩy rửa,Vệ sinh nhà cửa,2
+672,672,SKU-000672,Comfort Nước mắm Loại 1,Comfort,124,Lốc,ACTIVE,Nước mắm,Gia vị,2
+673,673,SKU-000673,Vissan Túi rác Cao cấp,Vissan,101,Chai,ACTIVE,Túi rác,Vệ sinh nhà cửa,2
+674,674,SKU-000674,Nam Ngư Thớt các loại 500g,Nam Ngư,94,Gói,ACTIVE,Thớt các loại,Đồ gia dụng,2
+675,675,SKU-000675,Chinsu Dao cạo râu Loại 1,Chinsu,76,Vỉ,ACTIVE,Dao cạo râu,Hóa mỹ phẩm,2
+676,676,SKU-000676,Vissan Bia không cồn Combo 2,Vissan,147,Túi,ACTIVE,Bia không cồn,Đồ uống có cồn,2
+677,677,SKU-000677,Pampers Cà phê hòa tan Gia đình,Pampers,47,Kg,ACTIVE,Cà phê hòa tan,Đồ uống,2
+678,678,SKU-000678,Nestlé Kem ăn 250ml,Nestlé,117,Thùng,ACTIVE,Kem ăn,Đông lạnh,2
+679,679,SKU-000679,Nestlé Sữa bột Túi 5kg,Nestlé,53,Lon,ACTIVE,Sữa bột,Sữa và sản phẩm từ sữa,2
+680,680,SKU-000680,Pepsi Sữa trái cây Cao cấp,Pepsi,50,Chai,ACTIVE,Sữa trái cây,Đồ uống,2
+681,681,SKU-000681,Highlands Nước giặt Gói 100g,Highlands,99,Chai,ACTIVE,Nước giặt,Vệ sinh nhà cửa,2
+682,682,SKU-000682,Bibica Dung dịch vệ sinh Loại 1,Bibica,83,Gói,ACTIVE,Dung dịch vệ sinh,Chăm sóc cá nhân,2
+683,683,SKU-000683,Unilever Nước ngọt Hộp 6 cái,Unilever,43,Hộp,ACTIVE,Nước ngọt,Đồ uống,2
+684,684,SKU-000684,Aquafina Mì - Bún - Phở khô 1L,Aquafina,35,Túi,ACTIVE,Mì - Bún - Phở khô,Thực phẩm khô,2
+685,685,SKU-000685,Vinamilk Kem đánh răng Gia đình,Vinamilk,72,Kg,ACTIVE,Kem đánh răng,Hóa mỹ phẩm,2
+686,686,SKU-000686,Chinsu Kẹo các loại 1kg,Chinsu,62,Chai,ACTIVE,Kẹo các loại,Bánh kẹo,2
+687,687,SKU-000687,Coca-Cola Muối - Tiêu Cao cấp,Coca-Cola,127,Bó,INACTIVE,Muối - Tiêu,Gia vị,2
+688,688,SKU-000688,Huggies Sữa trái cây 250ml,Huggies,50,Bó,ACTIVE,Sữa trái cây,Đồ uống,2
+689,689,SKU-000689,Nutifood Nước tẩy rửa Loại 1,Nutifood,103,Chai 1L,ACTIVE,Nước tẩy rửa,Vệ sinh nhà cửa,2
+690,690,SKU-000690,Sabeco Nước tẩy rửa Gia đình,Sabeco,103,Chai,ACTIVE,Nước tẩy rửa,Vệ sinh nhà cửa,2
+691,691,SKU-000691,Coca-Cola Xịt phòng 250ml,Coca-Cola,104,Túi,ACTIVE,Xịt phòng,Vệ sinh nhà cửa,2
+692,692,SKU-000692,Sunlight Nước tẩy rửa Combo 2,Sunlight,103,Hộp,ACTIVE,Nước tẩy rửa,Vệ sinh nhà cửa,2
+693,693,SKU-000693,Omachi Chăm sóc tóc 1kg,Omachi,87,Lon,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+694,694,SKU-000694,Kotex Bao thư Cao cấp,Kotex,139,Kg,ACTIVE,Bao thư,Văn phòng phẩm,2
+695,695,SKU-000695,Trung Nguyên Đồ dùng nhà bếp 250ml,Trung Nguyên,93,Hộp,ACTIVE,Đồ dùng nhà bếp,Đồ gia dụng,2
+696,696,SKU-000696,Habeco Khẩu trang Hộp 6 cái,Habeco,84,Bó,ACTIVE,Khẩu trang,Chăm sóc cá nhân,2
+697,697,SKU-000697,Acecook Bánh bao đông lạnh Loại 1,Acecook,121,Bó,ACTIVE,Bánh bao đông lạnh,Đông lạnh,2
+698,698,SKU-000698,Pampers Trái cây nội địa Loại 1,Pampers,27,Kg,ACTIVE,Trái cây nội địa,Rau củ quả,2
+699,699,SKU-000699,Colgate Kem tươi Hộp 6 cái,Colgate,59,Bó,ACTIVE,Kem tươi,Sữa và sản phẩm từ sữa,2
+700,700,SKU-000700,Sabeco Mì - Bún - Phở khô 330ml,Sabeco,35,Chai,ACTIVE,Mì - Bún - Phở khô,Thực phẩm khô,2
+701,701,SKU-000701,Vifon Nấm tươi 500g,Vifon,31,Kg,ACTIVE,Nấm tươi,Rau củ quả,2
+702,702,SKU-000702,Vissan Chả giò đông lạnh Gia đình,Vissan,120,Hộp,ACTIVE,Chả giò đông lạnh,Đông lạnh,2
+703,703,SKU-000703,OMO Bình giữ nhiệt Gia đình,OMO,92,Thùng,ACTIVE,Bình giữ nhiệt,Đồ gia dụng,2
+704,704,SKU-000704,Diana Tã - Bỉm Hộp 6 cái,Diana,80,Thùng,ACTIVE,Tã - Bỉm,Chăm sóc cá nhân,2
+705,705,SKU-000705,Nutifood Rong biển - Nấm khô Túi 5kg,Nutifood,41,Thùng,INACTIVE,Rong biển - Nấm khô,Thực phẩm khô,2
+706,706,SKU-000706,Coca-Cola Tương ớt - Tương cà Gia đình,Coca-Cola,128,Chai 1L,ACTIVE,Tương ớt - Tương cà,Gia vị,2
+707,707,SKU-000707,Unilever Nước tăng lực 1L,Unilever,49,Kg,ACTIVE,Nước tăng lực,Đồ uống,2
+708,708,SKU-000708,Sabeco Rượu trắng 1L,Sabeco,145,Gói,ACTIVE,Rượu trắng,Đồ uống có cồn,2
+709,709,SKU-000709,Knorr Nước lau sàn 250ml,Knorr,98,Gói,DISCONTINUED,Nước lau sàn,Vệ sinh nhà cửa,2
+710,710,SKU-000710,Lavie Nước ngọt 330ml,Lavie,43,Gói,ACTIVE,Nước ngọt,Đồ uống,2
+711,711,SKU-000711,Comfort Kẹo cao su 500g,Comfort,67,Kg,INACTIVE,Kẹo cao su,Bánh kẹo,2
+712,712,SKU-000712,Highlands Mỹ phẩm trang điểm 1kg,Highlands,74,Chai 1L,ACTIVE,Mỹ phẩm trang điểm,Hóa mỹ phẩm,2
+713,713,SKU-000713,P/S Nước tẩy rửa Loại 1,P/S,103,Chai 1L,ACTIVE,Nước tẩy rửa,Vệ sinh nhà cửa,2
+714,714,SKU-000714,Bibica Dụng cụ học sinh Gói 100g,Bibica,136,Thùng,ACTIVE,Dụng cụ học sinh,Văn phòng phẩm,2
+715,715,SKU-000715,Sunlight Đồ dùng nhà bếp Gói 100g,Sunlight,93,Gói,ACTIVE,Đồ dùng nhà bếp,Đồ gia dụng,2
+716,716,SKU-000716,Dove Bia lon 330ml,Dove,142,Hộp,ACTIVE,Bia lon,Đồ uống có cồn,2
+717,717,SKU-000717,OMO Đậu - Ngũ cốc khô Gói 100g,OMO,40,Thùng,ACTIVE,Đậu - Ngũ cốc khô,Thực phẩm khô,2
+718,718,SKU-000718,WinEco Sữa trái cây 500g,WinEco,50,Hộp,ACTIVE,Sữa trái cây,Đồ uống,2
+719,719,SKU-000719,Unilever Combo bia thùng Gói 100g,Unilever,150,Kg,ACTIVE,Combo bia thùng,Đồ uống có cồn,2
+720,720,SKU-000720,Omachi Trái cây theo mùa 1kg,Omachi,32,Bó,ACTIVE,Trái cây theo mùa,Rau củ quả,2
+721,721,SKU-000721,Diana Rau mầm Combo 2,Diana,33,Chai,ACTIVE,Rau mầm,Rau củ quả,2
+722,722,SKU-000722,Vissan Rau củ đông lạnh 330ml,Vissan,30,Túi,ACTIVE,Rau củ đông lạnh,Rau củ quả,2
+723,723,SKU-000723,Habeco Khăn ướt trẻ em 500g,Habeco,112,Chai,ACTIVE,Khăn ướt trẻ em,Mẹ và bé,2
+724,724,SKU-000724,Chinsu Bánh trung thu 330ml,Chinsu,68,Thùng,ACTIVE,Bánh trung thu,Bánh kẹo,2
+725,725,SKU-000725,Cầu Tre Rau củ hữu cơ Cao cấp,Cầu Tre,22,Kg,ACTIVE,Rau củ hữu cơ,Thực phẩm tươi sống,2
+726,726,SKU-000726,Trung Nguyên Dầu hào - Dầu mè 330ml,Trung Nguyên,132,Chai 1L,ACTIVE,Dầu hào - Dầu mè,Gia vị,2
+727,727,SKU-000727,Coca-Cola Nước súc miệng Túi 5kg,Coca-Cola,77,Hộp,ACTIVE,Nước súc miệng,Hóa mỹ phẩm,2
+728,728,SKU-000728,Dove Túi đựng thực phẩm Loại 1,Dove,96,Kg,INACTIVE,Túi đựng thực phẩm,Đồ gia dụng,2
+729,729,SKU-000729,Hảo Hảo Giấy in Combo 2,Hảo Hảo,135,Chai 1L,ACTIVE,Giấy in,Văn phòng phẩm,2
+730,730,SKU-000730,OMO Bông tẩy trang Gói 100g,OMO,85,Bó,ACTIVE,Bông tẩy trang,Chăm sóc cá nhân,2
+731,731,SKU-000731,TH True Milk Bao thư Gia đình,TH True Milk,139,Túi,ACTIVE,Bao thư,Văn phòng phẩm,2
+732,732,SKU-000732,Kinh Đô Chăm sóc tóc Gia đình,Kinh Đô,87,Chai 1L,ACTIVE,Chăm sóc tóc,Chăm sóc cá nhân,2
+733,733,SKU-000733,WinEco Trái cây theo mùa 250ml,WinEco,32,Thùng,ACTIVE,Trái cây theo mùa,Rau củ quả,2
+734,734,SKU-000734,Comfort File - Kẹp tài liệu Gói 100g,Comfort,138,Lon,ACTIVE,File - Kẹp tài liệu,Văn phòng phẩm,2
+735,735,SKU-000735,Unilever Hải sản tươi 500g,Unilever,19,Hộp,ACTIVE,Hải sản tươi,Thực phẩm tươi sống,2
+736,736,SKU-000736,Pampers Túi đựng thực phẩm 250ml,Pampers,96,Gói,ACTIVE,Túi đựng thực phẩm,Đồ gia dụng,2
+737,737,SKU-000737,Chinsu Bỉm tã trẻ em Gia đình,Chinsu,107,Chai,ACTIVE,Bỉm tã trẻ em,Mẹ và bé,2
+738,738,SKU-000738,Habeco Snack - Bim bim Gói 100g,Habeco,63,Túi,INACTIVE,Snack - Bim bim,Bánh kẹo,2
+739,739,SKU-000739,Lavie Hạt dinh dưỡng 500g,Lavie,38,Bó,ACTIVE,Hạt dinh dưỡng,Thực phẩm khô,2
+740,740,SKU-000740,Knorr Bột nêm - Hạt nêm Cao cấp,Knorr,129,Túi,ACTIVE,Bột nêm - Hạt nêm,Gia vị,2
+741,741,SKU-000741,Lifebuoy Dụng cụ học sinh 1L,Lifebuoy,136,Bó,ACTIVE,Dụng cụ học sinh,Văn phòng phẩm,2
+742,742,SKU-000742,Pampers Gia vị nấu lẩu 1L,Pampers,131,Thùng,ACTIVE,Gia vị nấu lẩu,Gia vị,2
+743,743,SKU-000743,Lifebuoy Dao cạo râu 500g,Lifebuoy,76,Vỉ,ACTIVE,Dao cạo râu,Hóa mỹ phẩm,2
+744,744,SKU-000744,Sunlight Dụng cụ vệ sinh Hộp 6 cái,Sunlight,102,Kg,ACTIVE,Dụng cụ vệ sinh,Vệ sinh nhà cửa,2
+745,745,SKU-000745,Nutifood Bia không cồn Túi 5kg,Nutifood,147,Gói,ACTIVE,Bia không cồn,Đồ uống có cồn,2
+746,746,SKU-000746,CP Nước giặt Hộp 6 cái,CP,99,Lon,ACTIVE,Nước giặt,Vệ sinh nhà cửa,2
+747,747,SKU-000747,OMO Củ quả Loại 1,OMO,26,Túi,ACTIVE,Củ quả,Rau củ quả,2
+748,748,SKU-000748,Highlands Nước ép trái cây 250ml,Highlands,45,Lốc,ACTIVE,Nước ép trái cây,Đồ uống,2
+749,749,SKU-000749,Coca-Cola Củ quả 330ml,Coca-Cola,26,Gói,ACTIVE,Củ quả,Rau củ quả,2
+750,750,SKU-000750,Habeco Sữa trái cây Gia đình,Habeco,50,Hộp,ACTIVE,Sữa trái cây,Đồ uống,2
+751,751,SKU-000751,TH True Milk Rượu trắng Hộp 6 cái,TH True Milk,145,Thùng,ACTIVE,Rượu trắng,Đồ uống có cồn,2
+752,752,SKU-000752,TH True Milk Cà phê hòa tan 250ml,TH True Milk,47,Thùng,ACTIVE,Cà phê hòa tan,Đồ uống,2
+753,753,SKU-000753,Sunlight Nước giặt Loại 1,Sunlight,99,Gói,ACTIVE,Nước giặt,Vệ sinh nhà cửa,2
+754,754,SKU-000754,Acecook Xịt phòng Hộp 6 cái,Acecook,104,Vỉ,ACTIVE,Xịt phòng,Vệ sinh nhà cửa,2
+755,755,SKU-000755,Highlands Sốt các loại Loại 1,Highlands,130,Lon,ACTIVE,Sốt các loại,Gia vị,2
+756,756,SKU-000756,Nutifood Ly - Chén - Đĩa 330ml,Nutifood,89,Bó,ACTIVE,Ly - Chén - Đĩa,Đồ gia dụng,2
+757,757,SKU-000757,Lavie Bút viết Loại 1,Lavie,133,Bó,ACTIVE,Bút viết,Văn phòng phẩm,2
+758,758,SKU-000758,Kotex Kẹo cao su Hộp 6 cái,Kotex,67,Bó,ACTIVE,Kẹo cao su,Bánh kẹo,2
+759,759,SKU-000759,OMO Nồi - Chảo 1L,OMO,88,Kg,ACTIVE,Nồi - Chảo,Đồ gia dụng,2
+760,760,SKU-000760,Bibica Sữa tươi Gia đình,Bibica,52,Bó,ACTIVE,Sữa tươi,Sữa và sản phẩm từ sữa,2
+761,761,SKU-000761,Aquafina Salad trộn sẵn 330ml,Aquafina,29,Thùng,ACTIVE,Salad trộn sẵn,Rau củ quả,2
+762,762,SKU-000762,Highlands Hải sản đông lạnh 330ml,Highlands,116,Chai 1L,ACTIVE,Hải sản đông lạnh,Đông lạnh,2
+763,763,SKU-000763,Sabeco Bột nêm - Hạt nêm 330ml,Sabeco,129,Lon,INACTIVE,Bột nêm - Hạt nêm,Gia vị,2
+764,764,SKU-000764,Nam Ngư Nước lau sàn 1L,Nam Ngư,98,Chai,ACTIVE,Nước lau sàn,Vệ sinh nhà cửa,2
+765,765,SKU-000765,Trung Nguyên Rau mầm Cao cấp,Trung Nguyên,33,Chai 1L,ACTIVE,Rau mầm,Rau củ quả,2
+766,766,SKU-000766,Diana Thớt các loại Combo 2,Diana,94,Lon,ACTIVE,Thớt các loại,Đồ gia dụng,2
+767,767,SKU-000767,Pampers Rượu ngoại Gia đình,Pampers,146,Vỉ,ACTIVE,Rượu ngoại,Đồ uống có cồn,2
+768,768,SKU-000768,OMO Trái cây theo mùa Cao cấp,OMO,32,Vỉ,DISCONTINUED,Trái cây theo mùa,Rau củ quả,2
+769,769,SKU-000769,Vifon Dung dịch vệ sinh 1kg,Vifon,83,Chai,ACTIVE,Dung dịch vệ sinh,Chăm sóc cá nhân,2
+770,770,SKU-000770,Trung Nguyên Sữa đậu nành 1L,Trung Nguyên,48,Thùng,ACTIVE,Sữa đậu nành,Đồ uống,2
+771,771,SKU-000771,Vinamilk Rượu vang nổ Gói 100g,Vinamilk,148,Thùng,ACTIVE,Rượu vang nổ,Đồ uống có cồn,2
+772,772,SKU-000772,Pepsi Bình giữ nhiệt Gói 100g,Pepsi,92,Thùng,ACTIVE,Bình giữ nhiệt,Đồ gia dụng,2
+773,773,SKU-000773,Comfort Bánh bông lan 500g,Comfort,64,Hộp,ACTIVE,Bánh bông lan,Bánh kẹo,2
+774,774,SKU-000774,Kinh Đô Lăn khử mùi Túi 5kg,Kinh Đô,78,Lốc,ACTIVE,Lăn khử mùi,Hóa mỹ phẩm,2
+775,775,SKU-000775,Lifebuoy Rau củ đông lạnh Hộp 6 cái,Lifebuoy,119,Chai 1L,ACTIVE,Rau củ đông lạnh,Đông lạnh,2
+776,776,SKU-000776,WinEco Đậu - Ngũ cốc khô 500g,WinEco,40,Chai,ACTIVE,Đậu - Ngũ cốc khô,Thực phẩm khô,2
+777,777,SKU-000777,Dove Sữa tắm Gia đình,Dove,71,Bó,ACTIVE,Sữa tắm,Hóa mỹ phẩm,2
+778,778,SKU-000778,CP Đồ dùng văn phòng khác Cao cấp,CP,141,Bó,ACTIVE,Đồ dùng văn phòng khác,Văn phòng phẩm,2
+779,779,SKU-000779,Vinamilk Chả giò đông lạnh 250ml,Vinamilk,120,Chai 1L,ACTIVE,Chả giò đông lạnh,Đông lạnh,2
+780,780,SKU-000780,Vifon Lăn khử mùi Gia đình,Vifon,78,Bó,ACTIVE,Lăn khử mùi,Hóa mỹ phẩm,2
+781,781,SKU-000781,Pepsi Rau củ đông lạnh Hộp 6 cái,Pepsi,119,Chai 1L,ACTIVE,Rau củ đông lạnh,Đông lạnh,2
+782,782,SKU-000782,Colgate Dao - Kéo 500g,Colgate,90,Thùng,ACTIVE,Dao - Kéo,Đồ gia dụng,2
+783,783,SKU-000783,Knorr Khăn giấy 330ml,Knorr,81,Thùng,ACTIVE,Khăn giấy,Chăm sóc cá nhân,2
+784,784,SKU-000784,Acecook Máy tính cầm tay Túi 5kg,Acecook,140,Túi,INACTIVE,Máy tính cầm tay,Văn phòng phẩm,2
+785,785,SKU-000785,Trung Nguyên Nước mắm Cao cấp,Trung Nguyên,124,Vỉ,ACTIVE,Nước mắm,Gia vị,2
+786,786,SKU-000786,Omachi Túi rác 330ml,Omachi,101,Chai 1L,ACTIVE,Túi rác,Vệ sinh nhà cửa,2
+787,787,SKU-000787,Colgate Đậu hũ - Chả 330ml,Colgate,21,Thùng,ACTIVE,Đậu hũ - Chả,Thực phẩm tươi sống,2
+788,788,SKU-000788,Dove Sữa trái cây Gia đình,Dove,50,Kg,ACTIVE,Sữa trái cây,Đồ uống,2
+789,789,SKU-000789,Kotex Đậu - Ngũ cốc khô 330ml,Kotex,40,Hộp,ACTIVE,Đậu - Ngũ cốc khô,Thực phẩm khô,2
+790,790,SKU-000790,Aquafina Dao cạo - Kem cạo Gói 100g,Aquafina,86,Vỉ,ACTIVE,Dao cạo - Kem cạo,Chăm sóc cá nhân,2
+791,791,SKU-000791,Diana Ngũ cốc - Yến mạch Hộp 6 cái,Diana,37,Bó,ACTIVE,Ngũ cốc - Yến mạch,Thực phẩm khô,2
+792,792,SKU-000792,Sabeco Bột nêm - Hạt nêm 1kg,Sabeco,129,Chai,DISCONTINUED,Bột nêm - Hạt nêm,Gia vị,2
+793,793,SKU-000793,TH True Milk Khăn ướt trẻ em Cao cấp,TH True Milk,112,Lốc,ACTIVE,Khăn ướt trẻ em,Mẹ và bé,2
+794,794,SKU-000794,Lavie Thịt heo 250ml,Lavie,16,Thùng,ACTIVE,Thịt heo,Thực phẩm tươi sống,2
+795,795,SKU-000795,P/S Nước ngọt 330ml,P/S,43,Thùng,ACTIVE,Nước ngọt,Đồ uống,2
+796,796,SKU-000796,Nam Ngư Dầu ăn Gói 100g,Nam Ngư,126,Hộp,ACTIVE,Dầu ăn,Gia vị,2
+797,797,SKU-000797,Bibica Băng keo - Hồ dán Gói 100g,Bibica,137,Thùng,ACTIVE,Băng keo - Hồ dán,Văn phòng phẩm,2
+798,798,SKU-000798,Vissan Dụng cụ vệ sinh 250ml,Vissan,102,Lon,ACTIVE,Dụng cụ vệ sinh,Vệ sinh nhà cửa,2
+799,799,SKU-000799,Dove Thịt đông lạnh 250ml,Dove,115,Kg,ACTIVE,Thịt đông lạnh,Đông lạnh,2
+800,800,SKU-000800,Kinh Đô Kẹo các loại 500g,Kinh Đô,62,Thùng,ACTIVE,Kẹo các loại,Bánh kẹo,2

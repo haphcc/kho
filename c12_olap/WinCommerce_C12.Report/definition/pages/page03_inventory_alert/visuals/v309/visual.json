@@ -1,0 +1,449 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "v309",
+  "position": {
+    "x": 12,
+    "y": 426,
+    "z": 9,
+    "height": 284,
+    "width": 1256,
+    "tabOrder": 9
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_warehouse"
+                    }
+                  },
+                  "Property": "warehouse_name"
+                }
+              },
+              "queryRef": "dim_warehouse.warehouse_name",
+              "nativeQueryRef": "warehouse_name",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_product"
+                    }
+                  },
+                  "Property": "product_name"
+                }
+              },
+              "queryRef": "dim_product.product_name",
+              "nativeQueryRef": "product_name",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventory_daily_snapshot"
+                    }
+                  },
+                  "Property": "batch_no_raw"
+                }
+              },
+              "queryRef": "fact_inventory_daily_snapshot.batch_no_raw",
+              "nativeQueryRef": "batch_no_raw",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventory_daily_snapshot"
+                    }
+                  },
+                  "Property": "Tổng lượng tồn thực tế"
+                }
+              },
+              "queryRef": "fact_inventory_daily_snapshot.Tổng lượng tồn thực tế",
+              "nativeQueryRef": "Tổng lượng tồn thực tế",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventory_daily_snapshot"
+                    }
+                  },
+                  "Property": "Tổng lượng đặt giữ"
+                }
+              },
+              "queryRef": "fact_inventory_daily_snapshot.Tổng lượng đặt giữ",
+              "nativeQueryRef": "Tổng lượng đặt giữ",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventory_daily_snapshot"
+                    }
+                  },
+                  "Property": "Tổng lượng tồn khả dụng"
+                }
+              },
+              "queryRef": "fact_inventory_daily_snapshot.Tổng lượng tồn khả dụng",
+              "nativeQueryRef": "Tổng lượng tồn khả dụng",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventory_daily_snapshot"
+                    }
+                  },
+                  "Property": "Tổng mức đặt lại"
+                }
+              },
+              "queryRef": "fact_inventory_daily_snapshot.Tổng mức đặt lại",
+              "nativeQueryRef": "Tổng mức đặt lại",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventory_daily_snapshot"
+                    }
+                  },
+                  "Property": "Độ hụt ngưỡng"
+                }
+              },
+              "queryRef": "fact_inventory_daily_snapshot.Độ hụt ngưỡng",
+              "nativeQueryRef": "Độ hụt ngưỡng",
+              "active": true
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_inventory_daily_snapshot"
+                  }
+                },
+                "Property": "Độ hụt ngưỡng"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#CBD5E1'"
+                    }
+                  }
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bảng chi tiết các lô hàng chạm hoặc thấp hơn ngưỡng đặt bổ sung'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10.5D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sắp xếp theo mức độ thiếu hụt (below_reorder_flag = 1) để xử lý theo từng mã lô'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#605E5C'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8.5D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "flt_v309_alert",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventory_daily_snapshot"
+              }
+            },
+            "Property": "below_reorder_flag"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "t",
+              "Entity": "fact_inventory_daily_snapshot",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "t"
+                          }
+                        },
+                        "Property": "below_reorder_flag"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "1L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      },
+      {
+        "name": "299b76235f1287711bea",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_warehouse"
+              }
+            },
+            "Property": "warehouse_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "8bb3c1ef101db1ae364d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_product"
+              }
+            },
+            "Property": "product_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "0ae8790de44c0d881848",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventory_daily_snapshot"
+              }
+            },
+            "Property": "batch_no_raw"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "50a9d0d6b7eaebeb74aa",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventory_daily_snapshot"
+              }
+            },
+            "Property": "Tổng lượng tồn thực tế"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "63f207697680ede708b4",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventory_daily_snapshot"
+              }
+            },
+            "Property": "Tổng lượng đặt giữ"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "18798d9cf42a24e3b57f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventory_daily_snapshot"
+              }
+            },
+            "Property": "Tổng lượng tồn khả dụng"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7c67b50f455a06664717",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventory_daily_snapshot"
+              }
+            },
+            "Property": "Tổng mức đặt lại"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "8090bdf2800362510314",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventory_daily_snapshot"
+              }
+            },
+            "Property": "Độ hụt ngưỡng"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

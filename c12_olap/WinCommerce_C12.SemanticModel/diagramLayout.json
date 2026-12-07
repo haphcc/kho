@@ -1,0 +1,178 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 210.80869935819925,
+            "y": 545.54614557677928
+          },
+          "nodeIndex": "dim_batch",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1919.0423732857855,
+            "y": 569.76115614735556
+          },
+          "nodeIndex": "dim_customer",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1207.0028046598936,
+            "y": 463.4066153869606
+          },
+          "nodeIndex": "dim_date",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1253.5352185223296,
+            "y": 102.61310968821226
+          },
+          "nodeIndex": "dim_product",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1980.6555510481762,
+            "y": 263.57666754838465
+          },
+          "nodeIndex": "dim_promotion",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1632.3061745088341,
+            "y": 620.48167743915837
+          },
+          "nodeIndex": "dim_store",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 213.89180950740661
+          },
+          "nodeIndex": "dim_supplier",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1772.496276213355,
+            "y": -19.2697478827763
+          },
+          "nodeIndex": "dim_time",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 731.97577709456436,
+            "y": -50
+          },
+          "nodeIndex": "dim_warehouse",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 503.57021921329289,
+            "y": 256.10260044376696
+          },
+          "nodeIndex": "fact_goods_receipt_line",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 914.2071246641201,
+            "y": 258.05682909676239
+          },
+          "nodeIndex": "fact_inventory_daily_snapshot",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1340.8294838628115,
+            "y": 835.30009166797731
+          },
+          "nodeIndex": "fact_retail_daily",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1540.1801053691654,
+            "y": 264.42240628461616
+          },
+          "nodeIndex": "fact_sales_transaction",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
